@@ -24,6 +24,8 @@ A language model needs a starting point, or every app comes out looking the same
 
 The two health screens hold the same content. Only the subject changed.
 
+Try it in the browser first: https://stokic.ai/nature. Pick a photo, say what you are building, and get the sheet and a first screen.
+
 ## Install
 
 ```
