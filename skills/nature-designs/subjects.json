@@ -324,6 +324,102 @@
   }
  },
  {
+  "name": "Wheat",
+  "kind": "plant",
+  "habitat": "Fields",
+  "wikipedia": "Wheat",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Vehn%C3%A4pelto_6.jpg?width=960",
+  "credit": {
+   "author": "kallerna",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg"
+  }
+ },
+ {
+  "name": "Foxglove",
+  "kind": "plant",
+  "habitat": "Fields",
+  "wikipedia": "Digitalis purpurea",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Digitalis_purpurea_LC0101.jpg?width=960",
+  "credit": {
+   "author": "Jörg Hempel",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_LC0101.jpg"
+  }
+ },
+ {
+  "name": "Peacock butterfly",
+  "kind": "animal",
+  "habitat": "Fields",
+  "wikipedia": "Aglais io",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Peacock_butterfly_(Aglais_io)_2.jpg?width=960",
+  "credit": {
+   "author": "Charles J. Sharp",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg"
+  }
+ },
+ {
+  "name": "White stork",
+  "kind": "animal",
+  "habitat": "Fields",
+  "wikipedia": "White stork",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg?width=960",
+  "credit": {
+   "author": "Charles J. Sharp",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg"
+  }
+ },
+ {
+  "name": "Bumblebee",
+  "kind": "animal",
+  "habitat": "Fields",
+  "wikipedia": "Bombus terrestris",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bombus_terrestris.jpg?width=960",
+  "credit": {
+   "author": "Marco Almbauer",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris.jpg"
+  }
+ },
+ {
+  "name": "Wild teasel",
+  "kind": "plant",
+  "habitat": "Fields",
+  "wikipedia": "Dipsacus fullonum",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dipsacus_fullonum1.jpg?width=960",
+  "credit": {
+   "author": "MPF",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dipsacus_fullonum1.jpg"
+  }
+ },
+ {
+  "name": "Wild carrot",
+  "kind": "plant",
+  "habitat": "Fields",
+  "wikipedia": "Daucus carota",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Daucus_carota_Aberystwyth_2024_Far.jpg?width=960",
+  "credit": {
+   "author": "Kieran Roy Powell",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Daucus_carota_Aberystwyth_2024_Far.jpg"
+  }
+ },
+ {
+  "name": "Mute swan",
+  "kind": "animal",
+  "habitat": "Fields",
+  "wikipedia": "Mute swan",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/CygneVaires.jpg?width=960",
+  "credit": {
+   "author": "Sanchezn",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg"
+  }
+ },
+ {
   "name": "Common octopus",
   "kind": "animal",
   "habitat": "Underwater",
@@ -681,6 +777,102 @@
    "author": "Supertoff",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Tetiaroa_from_sky.JPG"
+  }
+ },
+ {
+  "name": "Blue whale",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Blue whale",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?width=960",
+  "credit": {
+   "author": "NOAA Photo Library",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+  }
+ },
+ {
+  "name": "Whale shark",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Whale shark",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Similan_Dive_Center_-_great_whale_shark.jpg?width=960",
+  "credit": {
+   "author": "Abe Khao Lak",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+  }
+ },
+ {
+  "name": "Sea otter",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Sea otter",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg?width=960",
+  "credit": {
+   "author": "Marshal Hedin from San Diego",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg"
+  }
+ },
+ {
+  "name": "Brain coral",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Brain coral",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Favites_abdita.jpg?width=960",
+  "credit": {
+   "author": "NPS - Larry Basch",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Favites_abdita.jpg"
+  }
+ },
+ {
+  "name": "Common starfish",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Common starfish",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Asterias_rubens.jpg?width=960",
+  "credit": {
+   "author": "Hans Hillewaert",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg"
+  }
+ },
+ {
+  "name": "Giant clam",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Giant clam",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant_clam_(Tridacna_gigas)_Michaelmas_Cay.jpg?width=960",
+  "credit": {
+   "author": "Charles J. Sharp",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Giant_clam_(Tridacna_gigas)_Michaelmas_Cay.jpg"
+  }
+ },
+ {
+  "name": "Beluga whale",
+  "kind": "animal",
+  "habitat": "Underwater",
+  "wikipedia": "Beluga whale",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Oceanogr%C3%A0fic_29102004.jpg?width=960",
+  "credit": {
+   "author": "Javier Yaya Tur / CIUDAD DE LAS ARTES Y LAS CI…",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg"
+  }
+ },
+ {
+  "name": "Diatom",
+  "kind": "alga",
+  "habitat": "Underwater",
+  "wikipedia": "Diatom",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Diatoms_through_the_microscope.jpg?width=960",
+  "credit": {
+   "author": "Prof. Gordon T. Taylor, Stony Brook University",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg"
   }
  },
  {
@@ -1080,6 +1272,114 @@
   }
  },
  {
+  "name": "Pine cone",
+  "kind": "plant",
+  "habitat": "Forest",
+  "wikipedia": "Cone (botany)",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinus_coulteri_MHNT_Cone.jpg?width=960",
+  "credit": {
+   "author": "Didier Descouens",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pinus_coulteri_MHNT_Cone.jpg"
+  }
+ },
+ {
+  "name": "Eurasian lynx",
+  "kind": "animal",
+  "habitat": "Forest",
+  "wikipedia": "Eurasian lynx",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lynx_Nationalpark_Bayerischer_Wald_01.jpg?width=960",
+  "credit": {
+   "author": "Aconcagua (talk)",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg"
+  }
+ },
+ {
+  "name": "Moose",
+  "kind": "animal",
+  "habitat": "Forest",
+  "wikipedia": "Moose",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alaska_moose.jpg?width=960",
+  "credit": {
+   "author": "Paxson Woelber",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg"
+  }
+ },
+ {
+  "name": "Great grey owl",
+  "kind": "animal",
+  "habitat": "Forest",
+  "wikipedia": "Great grey owl",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0%D1%8F_%D0%BD%D0%B5%D1%8F%D1%81%D1%8B%D1%82%D1%8C_(Strix_nebulosa%2C_m)%2C_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4.jpg?width=960",
+  "credit": {
+   "author": "Dion Art",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0%D1%8F_%D0%BD%D0%B5%D1%8F%D1%81%D1%8B%D1%82%D1%8C_(Strix_nebulosa,_m),_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4.jpg"
+  }
+ },
+ {
+  "name": "Luna moth",
+  "kind": "animal",
+  "habitat": "Forest",
+  "wikipedia": "Luna moth",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Actias_luna-male.jpg?width=960",
+  "credit": {
+   "author": "David notMD",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Actias_luna-male.jpg"
+  }
+ },
+ {
+  "name": "Bluebell",
+  "kind": "plant",
+  "habitat": "Forest",
+  "wikipedia": "Hyacinthoides non-scripta",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyacinthoides_non-scripta_(Common_Bluebell).jpg?width=960",
+  "credit": {
+   "author": "MichaelMaggs",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hyacinthoides_non-scripta_(Common_Bluebell).jpg"
+  }
+ },
+ {
+  "name": "Tree rings",
+  "kind": "plant",
+  "habitat": "Forest",
+  "wikipedia": "Dendrochronology",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tree.ring.arp.jpg?width=960",
+  "credit": {
+   "author": "Arpingstone",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg"
+  }
+ },
+ {
+  "name": "Japanese maple",
+  "kind": "plant",
+  "habitat": "Forest",
+  "wikipedia": "Acer palmatum",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Acer_palmatum0.jpg?width=960",
+  "credit": {
+   "author": "Kurt Stüber [1]",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acer_palmatum0.jpg"
+  }
+ },
+ {
+  "name": "Slime mould",
+  "kind": "fungus",
+  "habitat": "Forest",
+  "wikipedia": "Physarum polycephalum",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Physarum_polycephalum_plasmodium.jpg?width=960",
+  "credit": {
+   "author": "frankenstoen",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg"
+  }
+ },
+ {
   "name": "Blue morpho",
   "kind": "animal",
   "habitat": "Jungle",
@@ -1476,6 +1776,102 @@
   }
  },
  {
+  "name": "Okapi",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Okapi",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Aignan_(Loir-et-Cher)._Okapi.jpg?width=960",
+  "credit": {
+   "author": "Daniel Jolivet",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+  }
+ },
+ {
+  "name": "Mandrill",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Mandrill",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg?width=960",
+  "credit": {
+   "author": "Katma0601",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg"
+  }
+ },
+ {
+  "name": "Resplendent quetzal",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Resplendent quetzal",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg?width=960",
+  "credit": {
+   "author": "lwolfartist",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg"
+  }
+ },
+ {
+  "name": "Glasswing butterfly",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Greta oto",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greta_oto.jpg?width=960",
+  "credit": {
+   "author": "David Tiller",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Greta_oto.jpg"
+  }
+ },
+ {
+  "name": "Orchid mantis",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Hymenopus coronatus",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg?width=960",
+  "credit": {
+   "author": "Luc Viatour",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg"
+  }
+ },
+ {
+  "name": "Banyan",
+  "kind": "plant",
+  "habitat": "Jungle",
+  "wikipedia": "Banyan",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_Banyan_Tree_at_Bangalore.jpg?width=960",
+  "credit": {
+   "author": "Kiran Gopi",
+   "licence": "CC BY-SA 2.5 in",
+   "source": "https://commons.wikimedia.org/wiki/File:Big_Banyan_Tree_at_Bangalore.jpg"
+  }
+ },
+ {
+  "name": "Clouded leopard",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Clouded leopard",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Neofelis_nebulosa%2C_Clouded_leopard.jpg?width=960",
+  "credit": {
+   "author": "Rushenb",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa,_Clouded_leopard.jpg"
+  }
+ },
+ {
+  "name": "Philippine tarsier",
+  "kind": "animal",
+  "habitat": "Jungle",
+  "wikipedia": "Philippine tarsier",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg?width=960",
+  "credit": {
+   "author": "Charles J. Sharp",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg"
+  }
+ },
+ {
   "name": "African elephant",
   "kind": "animal",
   "habitat": "Savannah",
@@ -1761,6 +2157,90 @@
    "author": "André Karwath aka Aka",
    "licence": "CC BY-SA 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:Echinocactus_grusonii_(aka).jpg"
+  }
+ },
+ {
+  "name": "African wild dog",
+  "kind": "animal",
+  "habitat": "Savannah",
+  "wikipedia": "African wild dog",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/African_Wild_Dog_at_Working_with_Wildlife.jpg?width=960",
+  "credit": {
+   "author": "AfricanConservation",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_at_Working_with_Wildlife.jpg"
+  }
+ },
+ {
+  "name": "White rhinoceros",
+  "kind": "animal",
+  "habitat": "Savannah",
+  "wikipedia": "White rhinoceros",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?width=960",
+  "credit": {
+   "author": "Giles Laurent",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg"
+  }
+ },
+ {
+  "name": "Termite mound",
+  "kind": "animal",
+  "habitat": "Savannah",
+  "wikipedia": "Mound-building termites",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Litchfield_National_Park-03.jpg?width=960",
+  "credit": {
+   "author": "Hansjoerg Morandell from Bolzano, Italy",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Litchfield_National_Park-03.jpg"
+  }
+ },
+ {
+  "name": "Fennec fox",
+  "kind": "animal",
+  "habitat": "Savannah",
+  "wikipedia": "Fennec fox",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fennec_Fox_Vulpes_zerda.jpg?width=960",
+  "credit": {
+   "author": "Drew Avery",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg"
+  }
+ },
+ {
+  "name": "Joshua tree",
+  "kind": "plant",
+  "habitat": "Savannah",
+  "wikipedia": "Yucca brevifolia",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joshua_Tree_01.jpg?width=960",
+  "credit": {
+   "author": "Bernard Gagnon",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_01.jpg"
+  }
+ },
+ {
+  "name": "Grey crowned crane",
+  "kind": "animal",
+  "habitat": "Savannah",
+  "wikipedia": "Grey crowned crane",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Grey_crowned_crane_(Balearica_regulorum_gibbericeps).jpg?width=960",
+  "credit": {
+   "author": "Charles J. Sharp",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grey_crowned_crane_(Balearica_regulorum_gibbericeps).jpg"
+  }
+ },
+ {
+  "name": "Oasis",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Oasis",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-64_Jubba_with_Nefud_Desert%2C_Saudi_Arabia.jpg?width=960",
+  "credit": {
+   "author": "NASA",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS-64_Jubba_with_Nefud_Desert,_Saudi_Arabia.jpg"
   }
  },
  {
@@ -2061,6 +2541,126 @@
    "author": "United States Air Force photo by Senior Airman…",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
+  }
+ },
+ {
+  "name": "Arctic fox",
+  "kind": "animal",
+  "habitat": "Mountains",
+  "wikipedia": "Arctic fox",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes_lagopus_in_Iceland_(cropped_3).jpg?width=960",
+  "credit": {
+   "author": "Jonatan Pie (unsplash.com/@r3dmax)",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped_3).jpg"
+  }
+ },
+ {
+  "name": "Reindeer",
+  "kind": "animal",
+  "habitat": "Mountains",
+  "wikipedia": "Reindeer",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg?width=960",
+  "credit": {
+   "author": "Are G Nilsen",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg"
+  }
+ },
+ {
+  "name": "Walrus",
+  "kind": "animal",
+  "habitat": "Mountains",
+  "wikipedia": "Walrus",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg?width=960",
+  "credit": {
+   "author": "Nixette",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+  }
+ },
+ {
+  "name": "Snowflake",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Snowflake",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Snowflake_(lumehelves).jpg?width=960",
+  "credit": {
+   "author": "Janek Lass",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg"
+  }
+ },
+ {
+  "name": "Lightning",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Lightning",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?width=960",
+  "credit": {
+   "author": "Maxime Raynal from France",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
+  }
+ },
+ {
+  "name": "Geyser",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Geyser",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yellowstone_National_Park_(WY%2C_USA)%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg?width=960",
+  "credit": {
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Old_Faithful_Geyser_--_2022_--_2599.jpg"
+  }
+ },
+ {
+  "name": "Thundercloud",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Cumulonimbus cloud",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumulonimbus_incus_over_Warsaw%2C_Poland.jpg?width=960",
+  "credit": {
+   "author": "Kamil Nowacki",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_over_Warsaw,_Poland.jpg"
+  }
+ },
+ {
+  "name": "Pyrite",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Pyrite",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyrite_-_Huanzala_mine%2C_Huallanca%2C_Bolognesi%2C_Ancash%2C_Peru.jpg?width=960",
+  "credit": {
+   "author": "Ivar Leidus",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg"
+  }
+ },
+ {
+  "name": "Geode",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Geode",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Geode_inside_outside.jpg?width=960",
+  "credit": {
+   "author": "Manfred Heyde",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Geode_inside_outside.jpg"
+  }
+ },
+ {
+  "name": "Ice cave",
+  "kind": "place",
+  "habitat": "Places",
+  "wikipedia": "Ice cave",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dachstein_Rieseneish%C3%B6hle_Parzifaldom_20210918.jpg?width=960",
+  "credit": {
+   "author": "Tigerente",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dachstein_Rieseneish%C3%B6hle_Parzifaldom_20210918.jpg"
   }
  }
 ]

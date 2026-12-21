@@ -47,7 +47,7 @@ Three text files in `skills/nature-designs/`. No code, no service, no account.
 
 - `SKILL.md`: the steps your agent follows.
 - `sheet-rules.md`: the method and the exact form of a nature sheet.
-- `subjects.json`: 172 subjects (animals, plants, fungi, places), each with its Wikipedia page and a photo on Wikimedia Commons.
+- `subjects.json`: 222 subjects (animals, plants, fungi, places), each with its Wikipedia page and a photo on Wikimedia Commons.
 
 Your agent fetches one photo and one Wikipedia text for each subject it picks. Nothing else leaves your machine because of this skill.
 
