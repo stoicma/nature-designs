@@ -1,0 +1,75 @@
+{
+ "name": "Shaggy ink cap",
+ "kind": "fungus",
+ "habitat": "Fields",
+ "line": "A cap that goes from white to pink to black and then melts within hours gives a design stages and a hard end.",
+ "structures": [
+  {
+   "part": "gills turning white, then pink, then black",
+   "holds": "Ordered stages shown by a colour change.",
+   "use": "A freshness bar from white to pink to black, a shared link with an expiry state, an order's age stages."
+  },
+  {
+   "part": "cap that dissolves into black liquid within hours",
+   "holds": "A value that runs down to zero.",
+   "use": "A disappearing message, a timed offer, a ticking limit."
+  },
+  {
+   "part": "shaggy scales in rows down the cap",
+   "holds": "Parts stacked in order.",
+   "use": "Layered tiers of a list, replies stacked in a thread, time rows with small offsets."
+  }
+ ],
+ "look": "Shaggy white and cream scales with brown tips and black inky rims on green grass and pale gravel, in soft overcast light.",
+ "colours": [
+  {
+   "hex": "#28371F",
+   "share": "15%"
+  },
+  {
+   "hex": "#868A77",
+   "share": "13%"
+  },
+  {
+   "hex": "#161913",
+   "share": "12%"
+  },
+  {
+   "hex": "#3E5C2B",
+   "share": "11%"
+  },
+  {
+   "hex": "#6C6E65",
+   "share": "11%"
+  },
+  {
+   "hex": "#A6A69B",
+   "share": "11%"
+  },
+  {
+   "hex": "#C8C8C2",
+   "share": "10%"
+  },
+  {
+   "hex": "#EAE9E5",
+   "share": "10%"
+  },
+  {
+   "hex": "#4C4D47",
+   "share": "8%"
+  }
+ ],
+ "motion": "It turns black and dissolves in a matter of hours, so use a slow dissolve over hours or a progress that ends in a clear final state.",
+ "fits": [
+  "disappearing message apps",
+  "expiry and freshness trackers",
+  "timed offers and auctions"
+ ],
+ "careful": "Black dripping liquid reads as decay or mess, so it suits a product about expiry but looks dirty in a clean one.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus,_the_shaggy_ink_cap,_lawyer%27s_wig,_or_shaggy_mane_mushroom.jpg",
+  "author": "Bigredwine1",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Coprinus comatus"
+}

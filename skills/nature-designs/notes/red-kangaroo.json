@@ -1,0 +1,75 @@
+{
+ "name": "Red kangaroo",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "A jump on two strong hind legs and a tail used as a tripod, with a body that holds a steady 36 degrees.",
+ "structures": [
+  {
+   "part": "a hop on two muscular hind legs",
+   "holds": "A path that rises and falls in repeated arcs.",
+   "use": "A jump chart of a workout, a rising and falling pace line, a savings bounce chart."
+  },
+  {
+   "part": "body temperature held near 36 °C",
+   "holds": "One thing kept near a baseline despite outside change.",
+   "use": "A thermostat dial with a target, a steady heart rate zone, a balance that returns to a set level."
+  },
+  {
+   "part": "males and females of different size and colour",
+   "holds": "Two groups compared on the same measures.",
+   "use": "A male and female split chart, a two-cohort comparison, a before and after pair."
+  }
+ ],
+ "look": "Rust red fur on a tan sandy bank with pale pebbles, even, soft daylight with a flat grey tone.",
+ "colours": [
+  {
+   "hex": "#B6977A",
+   "share": "22%"
+  },
+  {
+   "hex": "#C3A98D",
+   "share": "20%"
+  },
+  {
+   "hex": "#834D3A",
+   "share": "12%"
+  },
+  {
+   "hex": "#A28468",
+   "share": "10%"
+  },
+  {
+   "hex": "#CFC0AB",
+   "share": "10%"
+  },
+  {
+   "hex": "#90694E",
+   "share": "10%"
+  },
+  {
+   "hex": "#653C32",
+   "share": "9%"
+  },
+  {
+   "hex": "#E8E2D5",
+   "share": "5%"
+  },
+  {
+   "hex": "#382521",
+   "share": "1%"
+  }
+ ],
+ "motion": "It hops, so use quick launch and a soft landing, and keep cooling behaviour such as panting as a slow background rhythm.",
+ "fits": [
+  "fitness and jump trackers",
+  "climate and thermostat apps",
+  "outback and outdoor travel"
+ ],
+ "careful": "A strong red body on a red ground can swamp a screen with one hue.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Red_kangaroo_-_melbourne_zoo.jpg",
+  "author": "fir0002 flagstaffotos [at] gmail.com Canon 20D…",
+  "licence": "GFDL 1.2"
+ },
+ "wikipedia": "Red kangaroo"
+}

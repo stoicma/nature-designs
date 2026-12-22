@@ -1,0 +1,75 @@
+{
+ "name": "Bumblebee",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "A colony with a queen, workers of very different size and a ranked order shows how one group can split its work by size and by position.",
+ "structures": [
+  {
+   "part": "workers from 68 to 754 mg",
+   "holds": "A wide range of sizes inside one kind of member, each size suited to a different task.",
+   "use": "Task cards sized by effort, a team view that sends big jobs to senior people, a delivery fleet with small and large vehicles."
+  },
+  {
+   "part": "a dominance ladder from new worker to queen",
+   "holds": "A ranked ladder where members move up as they age.",
+   "use": "A loyalty tier ladder, a game leaderboard that rises over time, a forum with badges from newcomer to senior."
+  },
+  {
+   "part": "foragers who run back and recruit others",
+   "holds": "A signal sent out from a source that pulls in more of the group, with a response that depends on how low the stock is.",
+   "use": "A low-stock alert that triggers a restock push, a notification that grows louder when supplies are short, a referral prompt shown only when the team needs more people."
+  }
+ ],
+ "look": "Black fur with an orange band and a yellow-orange band, a pale cream tail and tan see-through wings, on a plain white ground in bright soft light.",
+ "colours": [
+  {
+   "hex": "#E8E6E8",
+   "share": "49%"
+  },
+  {
+   "hex": "#150E0B",
+   "share": "9%"
+  },
+  {
+   "hex": "#988478",
+   "share": "7%"
+  },
+  {
+   "hex": "#D0CAC9",
+   "share": "7%"
+  },
+  {
+   "hex": "#33251D",
+   "share": "7%"
+  },
+  {
+   "hex": "#B9A698",
+   "share": "7%"
+  },
+  {
+   "hex": "#543E31",
+   "share": "6%"
+  },
+  {
+   "hex": "#756258",
+   "share": "5%"
+  },
+  {
+   "hex": "#985B16",
+   "share": "2%"
+  }
+ ],
+ "motion": "Foragers peak at about 7 to 8 am and run around frantically after a good find, so motion in an interface can stay calm by default with short bursts of activity when something worth sharing arrives.",
+ "fits": [
+  "team and task tools",
+  "supply and stock apps",
+  "community and loyalty programmes"
+ ],
+ "careful": "Black and yellow bands read as a warning, so keep the animal off health and finance screens and use the banded colour as a small accent instead.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris.jpg",
+  "author": "Marco Almbauer",
+  "licence": "CC0"
+ },
+ "wikipedia": "Bombus terrestris"
+}

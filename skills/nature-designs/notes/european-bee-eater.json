@@ -1,0 +1,79 @@
+{
+ "name": "European bee-eater",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "A perch to dart out from, a diet led by bees and a bold range of colours give a design a base to return to and one big share.",
+ "structures": [
+  {
+   "part": "bees as most of the diet",
+   "holds": "One large share of a whole.",
+   "use": "A diet ring with one big slice, income by client, traffic by source."
+  },
+  {
+   "part": "sorties from an open perch",
+   "holds": "Repeated trips out from one fixed point.",
+   "use": "A daily loop of trips from home on a map, a rep's visits from a base, task bursts from one home screen."
+  },
+  {
+   "part": "a mixed diet of bees and dragonflies",
+   "holds": "A mix compared against each single part.",
+   "use": "A blend chart against single sources, A against B against the mix, a balanced portfolio view."
+  }
+ ],
+ "look": "Chestnut, yellow, turquoise and green plumage with a red eye on a warm sand-orange ground, in bright warm sun.",
+ "colours": [
+  {
+   "hex": "#DEA562",
+   "share": "59%"
+  },
+  {
+   "hex": "#C49153",
+   "share": "11%"
+  },
+  {
+   "hex": "#967B3A",
+   "share": "9%"
+  },
+  {
+   "hex": "#6B5D29",
+   "share": "5%"
+  },
+  {
+   "hex": "#4A3C28",
+   "share": "4%"
+  },
+  {
+   "hex": "#8C3F0E",
+   "share": "4%"
+  },
+  {
+   "hex": "#386864",
+   "share": "3%"
+  },
+  {
+   "hex": "#72948C",
+   "share": "2%"
+  },
+  {
+   "hex": "#261D13",
+   "share": "2%"
+  },
+  {
+   "hex": "#EDA71E",
+   "share": "1%"
+  }
+ ],
+ "motion": "It waits still on a perch, darts out after an insect and returns, so use a still hold, a quick dart and a return to the same spot.",
+ "fits": [
+  "finance and portfolio dashboards",
+  "sales and visit trackers",
+  "travel and holiday brands"
+ ],
+ "careful": "Five or six bright hues on a sandy ground read as a holiday brochure, so draw only two or three from the bird.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bee-eater_(19270331108).jpg",
+  "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "European bee-eater"
+}

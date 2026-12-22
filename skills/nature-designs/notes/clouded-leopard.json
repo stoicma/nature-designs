@@ -1,0 +1,75 @@
+{
+ "name": "Clouded leopard",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "Cloud-shaped blotches edged by looped stripes show how irregular marks of unequal size can give a surface rhythm without a grid.",
+ "structures": [
+  {
+   "part": "blotches and looped stripes on the flanks",
+   "holds": "Many irregular shapes of different size over one base, with no grid.",
+   "use": "A moodboard with uneven tiles, a photo wall with mixed sizes, a background texture on a nature app."
+  },
+  {
+   "part": "home ranges of 23 to 49 km2 with a small core",
+   "holds": "Territories of known size with a core area inside.",
+   "use": "A map with a core zone and an outer zone, a delivery area with a priority centre, a team coverage chart."
+  },
+  {
+   "part": "rest in trees by day and hunting on the ground by night",
+   "holds": "Two zones of one place, used at different times.",
+   "use": "A light and dark mode that follows the hour, a work and home profile that switches by time, a shop with a day menu and a night menu."
+  }
+ ],
+ "look": "Golden tan fur with black spots and blotches, a pale cream chest and a pink nose, lit sharply against a near-black green forest.",
+ "colours": [
+  {
+   "hex": "#0B0B06",
+   "share": "28%"
+  },
+  {
+   "hex": "#201F12",
+   "share": "17%"
+  },
+  {
+   "hex": "#3D311D",
+   "share": "12%"
+  },
+  {
+   "hex": "#574C2E",
+   "share": "12%"
+  },
+  {
+   "hex": "#7F6C47",
+   "share": "9%"
+  },
+  {
+   "hex": "#A59062",
+   "share": "8%"
+  },
+  {
+   "hex": "#193A12",
+   "share": "7%"
+  },
+  {
+   "hex": "#D2C5AF",
+   "share": "4%"
+  },
+  {
+   "hex": "#4B6E2D",
+   "share": "3%"
+  }
+ ],
+ "motion": "It climbs down tree trunks head first and balances with its tail, so motion in an interface can be careful and controlled, with slow downward reveals and no sudden bursts.",
+ "fits": [
+  "wildlife and conservation sites",
+  "night mode and sleep apps",
+  "photography portfolios"
+ ],
+ "careful": "It has the largest canines for its body size and a hard stare, so it reads as a predator, so keep the face off friendly screens and use the blotch pattern alone.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa,_Clouded_leopard.jpg",
+  "author": "Rushenb",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Clouded leopard"
+}

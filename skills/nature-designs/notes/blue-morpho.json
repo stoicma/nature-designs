@@ -1,0 +1,79 @@
+{
+ "name": "Blue morpho",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "Wings that flash bright blue from above and plain brown below, with a slow flight and two short seasons of appearing.",
+ "structures": [
+  {
+   "part": "bright blue top, brown underside",
+   "holds": "One thing with two faces, a bold one and a plain one.",
+   "use": "A card with a bright front for the headline and a plain back for the detail, an on and off state as blue and brown, a before and after pair."
+  },
+  {
+   "part": "colour from wing nanostructure",
+   "holds": "One reading that looks stronger or weaker depending on the angle it is seen from.",
+   "use": "A balance card whose sheen shifts as the phone tilts, a metric that glows on hover, a premium badge with a moving highlight."
+  },
+  {
+   "part": "two emergences each wet season",
+   "holds": "A year with two busy peaks and a quiet middle.",
+   "use": "A yearly chart with two high periods, a booking calendar with shoulder seasons, an allergy tracker with a mid-year gap."
+  }
+ ],
+ "look": "Electric blue wings with black-brown edges on a plain white ground, in bright, clean, even light.",
+ "colours": [
+  {
+   "hex": "#FFFFFF",
+   "share": "50%"
+  },
+  {
+   "hex": "#3C486C",
+   "share": "9%"
+  },
+  {
+   "hex": "#3F5F88",
+   "share": "8%"
+  },
+  {
+   "hex": "#59A3C1",
+   "share": "8%"
+  },
+  {
+   "hex": "#69C4D9",
+   "share": "7%"
+  },
+  {
+   "hex": "#4A80A7",
+   "share": "6%"
+  },
+  {
+   "hex": "#3B291F",
+   "share": "5%"
+  },
+  {
+   "hex": "#594636",
+   "share": "4%"
+  },
+  {
+   "hex": "#7E726B",
+   "share": "1%"
+  },
+  {
+   "hex": "#C5C2C1",
+   "share": "1%"
+  }
+ ],
+ "motion": "It has a slow and floppy flight, so screens should move with long, soft easing and no snap.",
+ "fits": [
+  "fashion and beauty shops",
+  "season and weather apps",
+  "premium brand sites"
+ ],
+ "careful": "The blue is so strong that it drowns out small text and data, and the brown underside looks dull next to it.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Morpho_menelaus_huebneri_MHNT_Male_Dos.jpg",
+  "author": "Didier Descouens",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Morpho menelaus"
+}

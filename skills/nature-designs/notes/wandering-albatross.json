@@ -1,0 +1,79 @@
+{
+ "name": "Wandering albatross",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "The widest wingspan of any bird and a route round the whole ocean give a design one very long path with big numbers.",
+ "structures": [
+  {
+   "part": "circling the Southern Ocean three times in a year",
+   "holds": "A very long loop with a count of laps.",
+   "use": "A lap counter on a year-in-review, a global shipping route, a total distance on a run tracker."
+  },
+  {
+   "part": "6,000 km in twelve days",
+   "holds": "A distance over a short time, as a rate.",
+   "use": "A speed and distance card, a daily average on a trip screen, a pace chart for a long ride."
+  },
+  {
+   "part": "plumage that whitens with age",
+   "holds": "One colour that changes in step with age.",
+   "use": "A profile ring that lightens with level, a plant or pet age strip, a trust score that rises over time."
+  }
+ ],
+ "look": "White body with brown and black wing patches and a pale pink bill on deep blue water, in bright, high-contrast daylight.",
+ "colours": [
+  {
+   "hex": "#194D7A",
+   "share": "23%"
+  },
+  {
+   "hex": "#265C89",
+   "share": "22%"
+  },
+  {
+   "hex": "#113E67",
+   "share": "17%"
+  },
+  {
+   "hex": "#3C6E97",
+   "share": "10%"
+  },
+  {
+   "hex": "#0F2D4C",
+   "share": "9%"
+  },
+  {
+   "hex": "#E9E8E8",
+   "share": "6%"
+  },
+  {
+   "hex": "#747F8D",
+   "share": "4%"
+  },
+  {
+   "hex": "#C6C4C4",
+   "share": "3%"
+  },
+  {
+   "hex": "#9FA0A3",
+   "share": "3%"
+  },
+  {
+   "hex": "#5A5C62",
+   "share": "3%"
+  }
+ ],
+ "motion": "It spends most of its life in flight and lands only to breed and feed, so motion can be long and continuous, with rare, short stops.",
+ "fits": [
+  "travel and distance trackers",
+  "shipping and logistics tools",
+  "big-number report sites"
+ ],
+ "careful": "Its link with an albatross around the neck means a burden, so avoid it for a product that sells ease.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg",
+  "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Snowy albatross"
+}

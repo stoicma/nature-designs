@@ -1,0 +1,79 @@
+{
+ "name": "Mangrove forest",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Tangled stilt roots slow the water and hold the ground at the edge between land and sea.",
+ "structures": [
+  {
+   "part": "stilt roots that slow tidal water",
+   "holds": "A buffer between a strong flow and a calm place.",
+   "use": "A notification filter that slows a stream, a spending guard before a payment, a rate limit drawn as roots."
+  },
+  {
+   "part": "five countries holding 49% of the area",
+   "holds": "A ranking where a few top items hold half the whole.",
+   "use": "A ranked bar list of the top five, a map with five shaded regions, a share of total chart."
+  },
+  {
+   "part": "the meeting of land, ocean and atmosphere",
+   "holds": "Three zones that overlap at one place.",
+   "use": "A home screen of three overlapping areas, a three-layer view of sky, surface and ground, a profile where three goals meet."
+  }
+ ],
+ "look": "Soft peach and blue-grey sky over shallow water, with green leaves above dark tangled roots, in warm low sunset light.",
+ "colours": [
+  {
+   "hex": "#91A2B8",
+   "share": "19%"
+  },
+  {
+   "hex": "#777478",
+   "share": "15%"
+  },
+  {
+   "hex": "#8E8A8F",
+   "share": "13%"
+  },
+  {
+   "hex": "#5F5B51",
+   "share": "12%"
+  },
+  {
+   "hex": "#ADB0BC",
+   "share": "11%"
+  },
+  {
+   "hex": "#41412C",
+   "share": "10%"
+  },
+  {
+   "hex": "#B89C93",
+   "share": "9%"
+  },
+  {
+   "hex": "#211F19",
+   "share": "5%"
+  },
+  {
+   "hex": "#DCDFE3",
+   "share": "3%"
+  },
+  {
+   "hex": "#EEC09E",
+   "share": "3%"
+  }
+ ],
+ "motion": "Roots slow the movement of tidal water so that sediment settles, so motion can be damped, with a gentle settle at the end of each move.",
+ "fits": [
+  "carbon and environment reports",
+  "coastal and travel guides",
+  "filter and safety tools"
+ ],
+ "careful": "The root tangle is dense, so used as a pattern it adds noise and hurts text, and works best as one thin edge detail.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Mangroves_at_sunset.jpg",
+  "author": "Pat Josse",
+  "licence": "CC0"
+ },
+ "wikipedia": "Mangrove forest"
+}

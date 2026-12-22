@@ -1,0 +1,75 @@
+{
+ "name": "Dragon blood tree",
+ "kind": "plant",
+ "habitat": "Savannah",
+ "line": "An umbrella crown on a thick trunk, branches that split in two again and again, and a deep red resin.",
+ "structures": [
+  {
+   "part": "branches that repeatedly divide in two",
+   "holds": "A tree of parents and children with two children each.",
+   "use": "A binary decision tree, an org chart that splits, a version history that branches."
+  },
+  {
+   "part": "growth zones like tree rings",
+   "holds": "Time marked as rings from the centre outward.",
+   "use": "A reading streak as rings, years of use as growth rings, a long project as bands of progress."
+  },
+  {
+   "part": "leaves shed every three or four years",
+   "holds": "A very slow cycle with a long gap.",
+   "use": "A renewal reminder every three years, a long-term subscription cycle, a major release timeline."
+  }
+ ],
+ "look": "A dense green crown over a lattice of orange-brown branches against bright white cloud and deep blue sky, hard, clear light.",
+ "colours": [
+  {
+   "hex": "#DEDDE2",
+   "share": "17%"
+  },
+  {
+   "hex": "#A47244",
+   "share": "16%"
+  },
+  {
+   "hex": "#306EBF",
+   "share": "14%"
+  },
+  {
+   "hex": "#7A5A42",
+   "share": "11%"
+  },
+  {
+   "hex": "#473423",
+   "share": "11%"
+  },
+  {
+   "hex": "#B8B2BA",
+   "share": "10%"
+  },
+  {
+   "hex": "#271910",
+   "share": "9%"
+  },
+  {
+   "hex": "#6386C4",
+   "share": "7%"
+  },
+  {
+   "hex": "#474B14",
+   "share": "5%"
+  }
+ ],
+ "motion": "It branches only when the bud stops growing, and sheds leaves every few years, so use slow growth with rare, clear steps.",
+ "fits": [
+  "decision and planning tools",
+  "reading and learning streak apps",
+  "genealogy and history products"
+ ],
+ "careful": "The blood-red resin and the name can feel violent, and the dense crown can look heavy on a light screen.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg",
+  "author": "Alex38",
+  "licence": "CC BY 4.0"
+ },
+ "wikipedia": "Dracaena cinnabari"
+}

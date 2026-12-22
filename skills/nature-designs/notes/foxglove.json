@@ -1,0 +1,79 @@
+{
+ "name": "Foxglove",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "One tall stem carries a long cluster of tubular flowers, open at the bottom and still in bud at the tip, so a whole sequence reads in one line.",
+ "structures": [
+  {
+   "part": "a tall flowering stem with flowers along it",
+   "holds": "An ordered list read from one end to the other, with the oldest items at the base and the newest at the tip.",
+   "use": "A progress tracker as a vertical stem of stages, an order timeline from placed to delivered, a changelog with the newest entry at the tip."
+  },
+  {
+   "part": "spots on the inside of the flower tube",
+   "holds": "A hidden detail that shows only when you go inside.",
+   "use": "A card that shows its detail on open, a form that reveals extra fields after a choice, a product tile with its specs inside the lid."
+  },
+  {
+   "part": "a leaf rosette in year one and a flowering stem in year two",
+   "holds": "Two phases of one life, a quiet build followed by a single peak.",
+   "use": "An onboarding flow with a quiet set-up before the main screen, a course that builds towards one final project, a savings goal with a long build and one payout."
+  }
+ ],
+ "look": "Soft pink-purple bells on a green stem with grey-green leaves, set against dry straw-coloured grass and dark forest green in warm, dappled summer light.",
+ "colours": [
+  {
+   "hex": "#677239",
+   "share": "19%"
+  },
+  {
+   "hex": "#858553",
+   "share": "18%"
+  },
+  {
+   "hex": "#545C30",
+   "share": "13%"
+  },
+  {
+   "hex": "#A49B69",
+   "share": "11%"
+  },
+  {
+   "hex": "#373E26",
+   "share": "11%"
+  },
+  {
+   "hex": "#202314",
+   "share": "9%"
+  },
+  {
+   "hex": "#786E5C",
+   "share": "8%"
+  },
+  {
+   "hex": "#C5BC86",
+   "share": "5%"
+  },
+  {
+   "hex": "#9A9FB2",
+   "share": "3%"
+  },
+  {
+   "hex": "#E1E2EA",
+   "share": "3%"
+  }
+ ],
+ "motion": "The plant sits low as a leaf rosette for a year and then sends up one stem that flowers in early summer, so motion in an interface can be a slow upward reveal, one item after another from the bottom.",
+ "fits": [
+  "progress and timeline tools",
+  "garden and plant shops",
+  "wellness and pharmacy brands"
+ ],
+ "careful": "The plant is toxic and is the source of a heart medicine, so keep the flower out of food, drink and children's products and use only the stem structure there.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_LC0101.jpg",
+  "author": "Jörg Hempel",
+  "licence": "CC BY-SA 3.0 de"
+ },
+ "wikipedia": "Digitalis purpurea"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Slime mould",
+ "kind": "fungus",
+ "habitat": "Forest",
+ "line": "A yellow network of tubes finds the shortest route between food sources with no nervous system, so it teaches route-finding and efficient networks.",
+ "structures": [
+  {
+   "part": "a network of interlaced tubes",
+   "holds": "A graph of nodes and links with several routes between points.",
+   "use": "A transit or road map, a team network of who works with whom, a link map of a site."
+  },
+  {
+   "part": "retracting from everywhere except the shortest route",
+   "holds": "A set of options pruned down to the shortest path.",
+   "use": "A route planner that fades the slow routes, a checkout that drops unused steps, a navigation that hides pages nobody visits."
+  },
+  {
+   "part": "a life cycle from amoeba to plasmodium to spore",
+   "holds": "A cycle of stages, with a trigger for each change.",
+   "use": "A subscription that goes dormant and wakes again, an account with states for each step, a content calendar with draft, live and archive stages."
+  }
+ ],
+ "look": "Bright yellow veins and a yellow-green film spread over dark brown and grey weathered wood, with green grass blades and leaves around, in soft natural light.",
+ "colours": [
+  {
+   "hex": "#1C0F10",
+   "share": "16%"
+  },
+  {
+   "hex": "#3C2E3A",
+   "share": "14%"
+  },
+  {
+   "hex": "#584E57",
+   "share": "13%"
+  },
+  {
+   "hex": "#777977",
+   "share": "11%"
+  },
+  {
+   "hex": "#7C7B36",
+   "share": "9%"
+  },
+  {
+   "hex": "#585A28",
+   "share": "9%"
+  },
+  {
+   "hex": "#9E9B52",
+   "share": "9%"
+  },
+  {
+   "hex": "#2D3A1B",
+   "share": "7%"
+  },
+  {
+   "hex": "#ACA2AA",
+   "share": "7%"
+  },
+  {
+   "hex": "#CAC577",
+   "share": "4%"
+  }
+ ],
+ "motion": "It grows outward as a network and then pulls back from everything except the best route, so motion in an interface can be slow spreading lines that thin out to one path.",
+ "fits": [
+  "maps and route planners",
+  "network and org charts",
+  "logistics tools"
+ ],
+ "careful": "Bright yellow slime on rotting wood can read as sickly or messy, so keep the line work thin and the base clean and take the network idea more than the texture.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg",
+  "author": "frankenstoen",
+  "licence": "CC BY 2.5"
+ },
+ "wikipedia": "Physarum polycephalum"
+}

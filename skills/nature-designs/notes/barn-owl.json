@@ -1,0 +1,67 @@
+{
+ "name": "Barn owl",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "A heart-shaped face, hearing that finds prey on the ground and a clutch of about four give a design one focus and a quiet pulse.",
+ "structures": [
+  {
+   "part": "large heart-shaped facial disc",
+   "holds": "One focal item framed by a clear shape.",
+   "use": "A single top answer in a search result, a profile header with one framed summary, a hero card with a soft heart or arch outline."
+  },
+  {
+   "part": "finding prey by sound alone",
+   "holds": "A hidden target found by one signal.",
+   "use": "A lost-device finder as a pulse, a search that listens, an alert that points to one item among many."
+  },
+  {
+   "part": "a clutch of about four eggs",
+   "holds": "A small set of equal items held in one place.",
+   "use": "A four-step onboarding as four eggs in a nest, a weekly goal of four sessions as four dots, a set of four saved cards."
+  }
+ ],
+ "look": "Warm gold and cream feathers with grey speckle and a white face, against a soft brown-green blur, in low warm sun.",
+ "colours": [
+  {
+   "hex": "#63543F",
+   "share": "61%"
+  },
+  {
+   "hex": "#443530",
+   "share": "11%"
+  },
+  {
+   "hex": "#8A6F5D",
+   "share": "7%"
+  },
+  {
+   "hex": "#C5A98B",
+   "share": "6%"
+  },
+  {
+   "hex": "#B38759",
+   "share": "6%"
+  },
+  {
+   "hex": "#A38E81",
+   "share": "5%"
+  },
+  {
+   "hex": "#D9CCBE",
+   "share": "4%"
+  }
+ ],
+ "motion": "Its flight undulates, so a slow rise and fall suits a waiting state or a hover.",
+ "fits": [
+  "audio and listening apps",
+  "night and sleep tools",
+  "search and discovery tools"
+ ],
+ "careful": "The eerie screech and night habit can pull a design towards spooky, so keep the warm gold and avoid dark pages with glowing eyes.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Barn_Owl,_Lancashire.jpg",
+  "author": "Steven Ward",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Western barn owl"
+}

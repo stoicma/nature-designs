@@ -1,0 +1,79 @@
+{
+ "name": "Bornean orangutan",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A tree dweller with long reaching arms, a nest built daily and body weights that sit in clear ranges.",
+ "structures": [
+  {
+   "part": "arms up to 1.5 m long",
+   "holds": "One centre with links that reach far out.",
+   "use": "A contact card with links to distant related items, a timeline with long arcs, a map with long connecting lines."
+  },
+  {
+   "part": "weight ranges for males and females",
+   "holds": "An average with a minimum and maximum around it.",
+   "use": "A weight or price shown as a range bar, a sleep goal with a normal band, test scores with their spread."
+  },
+  {
+   "part": "nest built each night",
+   "holds": "A cycle that repeats every day.",
+   "use": "A daily ritual tracker as rings, a bedtime checklist that resets each evening, a habit passed from one profile to another."
+  }
+ ],
+ "look": "A deep red-orange shaggy coat and dark grey face among brown trunks and green leaves, in warm, dim canopy light.",
+ "colours": [
+  {
+   "hex": "#6F4D43",
+   "share": "17%"
+  },
+  {
+   "hex": "#846C61",
+   "share": "16%"
+  },
+  {
+   "hex": "#261717",
+   "share": "14%"
+  },
+  {
+   "hex": "#503231",
+   "share": "14%"
+  },
+  {
+   "hex": "#A78A79",
+   "share": "12%"
+  },
+  {
+   "hex": "#264A0B",
+   "share": "9%"
+  },
+  {
+   "hex": "#527329",
+   "share": "7%"
+  },
+  {
+   "hex": "#619C37",
+   "share": "5%"
+  },
+  {
+   "hex": "#C9B9A6",
+   "share": "4%"
+  },
+  {
+   "hex": "#97D155",
+   "share": "3%"
+  }
+ ],
+ "motion": "Its long arms and grasping hands move from hold to hold, so transitions can reach from one anchor point to the next.",
+ "fits": [
+  "wildlife and conservation sites",
+  "family and parenting apps",
+  "learning and education tools"
+ ],
+ "careful": "The very human face can pull a product toward sentimental charity appeals, and red-brown on green gives weak text contrast.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg",
+  "author": "Nanosanchez",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Bornean orangutan"
+}

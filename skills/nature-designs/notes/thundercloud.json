@@ -1,0 +1,79 @@
+{
+ "name": "Thundercloud",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A tall tower topped by a flat anvil, with small clouds at its feet, shows one dominant shape that sets the scale for everything near it.",
+ "structures": [
+  {
+   "part": "a tower from a base at 200 to 4,000 m up to peaks near 12,000 m",
+   "holds": "A tall stack of bands from low to high.",
+   "use": "A vertical level chart, a ranking of floors in a building, a progress tower."
+  },
+  {
+   "part": "developing, mature and dissipation stages in about 30 minutes",
+   "holds": "A cycle of three phases with the peak in the middle.",
+   "use": "A usage graph with rise, peak and fall, a campaign launch flow, a live event timeline."
+  },
+  {
+   "part": "small cumulus clouds beside one huge cloud",
+   "holds": "One large item with many small satellites around it.",
+   "use": "A hero card with small cards around it, a main metric with sub-metrics, a feature story with small teasers."
+  }
+ ],
+ "look": "A white and peach tower with pink-lit lower puffs and a flat top against a deep teal-blue sky, over yellow-lit buildings in low evening light.",
+ "colours": [
+  {
+   "hex": "#58636D",
+   "share": "25%"
+  },
+  {
+   "hex": "#316581",
+   "share": "19%"
+  },
+  {
+   "hex": "#4A535B",
+   "share": "13%"
+  },
+  {
+   "hex": "#627481",
+   "share": "12%"
+  },
+  {
+   "hex": "#0B0B08",
+   "share": "8%"
+  },
+  {
+   "hex": "#B4A195",
+   "share": "7%"
+  },
+  {
+   "hex": "#908F91",
+   "share": "6%"
+  },
+  {
+   "hex": "#8C7469",
+   "share": "5%"
+  },
+  {
+   "hex": "#DEB48C",
+   "share": "4%"
+  },
+  {
+   "hex": "#342F2C",
+   "share": "1%"
+  }
+ ],
+ "motion": "The cloud builds upward on powerful air currents and runs through its life in about 30 minutes, so motion in an interface can be fast upward growth, then a spread at the top and a quick fade.",
+ "fits": [
+  "weather and forecast apps",
+  "live data and event dashboards",
+  "news and alert tools"
+ ],
+ "careful": "Thunderstorms bring lightning, hail and tornadoes, so the cloud reads as danger, so keep it off calm and health screens and use the anvil shape in a soft palette.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_over_Warsaw,_Poland.jpg",
+  "author": "Kamil Nowacki",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Cumulonimbus cloud"
+}

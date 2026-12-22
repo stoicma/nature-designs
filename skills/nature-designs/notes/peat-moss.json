@@ -1,0 +1,75 @@
+{
+ "name": "Peat moss",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "Moss that holds 16 to 26 times its dry weight in water gives a design a sponge-like store and slow layered build-up.",
+ "structures": [
+  {
+   "part": "water held at 16 to 26 times weight",
+   "holds": "One amount measured against a base weight.",
+   "use": "A storage meter of used against capacity, a hydration tracker as a sponge, a ratio of data kept to raw size."
+  },
+  {
+   "part": "peat that builds up over metres",
+   "holds": "Slow accumulation in layers.",
+   "use": "A savings balance as layers piling up, a long-term log showing depth per year, a layered sediment chart."
+  },
+  {
+   "part": "a main stem with clusters of branches",
+   "holds": "A stem with groups of branches.",
+   "use": "A folder tree, a menu with grouped branches, a skills map."
+  }
+ ],
+ "look": "Yellow-green shoots with golden tips in glossy, wet light over a dark brown ground.",
+ "colours": [
+  {
+   "hex": "#80771D",
+   "share": "18%"
+  },
+  {
+   "hex": "#675F14",
+   "share": "18%"
+  },
+  {
+   "hex": "#949222",
+   "share": "16%"
+  },
+  {
+   "hex": "#50460E",
+   "share": "12%"
+  },
+  {
+   "hex": "#392E0D",
+   "share": "11%"
+  },
+  {
+   "hex": "#B0B12F",
+   "share": "10%"
+  },
+  {
+   "hex": "#1C170A",
+   "share": "9%"
+  },
+  {
+   "hex": "#A59C5B",
+   "share": "4%"
+  },
+  {
+   "hex": "#D0CD7D",
+   "share": "3%"
+  }
+ ],
+ "motion": "It slowly spreads into drier conditions as it grows, so motion is a slow creeping fill outward.",
+ "fits": [
+  "hydration and water trackers",
+  "long-term savings tools",
+  "garden and environment apps"
+ ],
+ "careful": "A close macro of yellow-green stems looks like a texture swatch with no clear focus, so crop to one rosette and give it space.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sphagnum.flexuosum.jpg",
+  "author": "James K. Lindsey",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Sphagnum"
+}

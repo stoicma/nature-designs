@@ -1,0 +1,79 @@
+{
+ "name": "Leafcutter ant",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A colony of up to five million with fixed jobs by caste, trails laid by scent and a rubbish dump kept apart.",
+ "structures": [
+  {
+   "part": "minims, medias and majors",
+   "holds": "A team split into roles, each with a set job.",
+   "use": "A team by role as stacked bars, a task board where each lane has one job, an access level model."
+  },
+  {
+   "part": "scent trails to food",
+   "holds": "A path that others follow to a found source.",
+   "use": "Popular routes in a map app, the most used path through a docs site, a recommended trail through a shop."
+  },
+  {
+   "part": "rubbish dump kept apart",
+   "holds": "One part of a system kept separate from the rest.",
+   "use": "An archive area apart from active items, a trash folder with its own rules, a quarantine for flagged files."
+  }
+ ],
+ "look": "Glossy red-brown ants with thin legs carrying a green leaf piece on a dark twig, on a flat grey ground in even, soft light.",
+ "colours": [
+  {
+   "hex": "#888483",
+   "share": "22%"
+  },
+  {
+   "hex": "#797676",
+   "share": "21%"
+  },
+  {
+   "hex": "#6B6868",
+   "share": "18%"
+  },
+  {
+   "hex": "#5C5958",
+   "share": "16%"
+  },
+  {
+   "hex": "#5D4033",
+   "share": "7%"
+  },
+  {
+   "hex": "#452C21",
+   "share": "5%"
+  },
+  {
+   "hex": "#291813",
+   "share": "4%"
+  },
+  {
+   "hex": "#536639",
+   "share": "4%"
+  },
+  {
+   "hex": "#925839",
+   "share": "3%"
+  },
+  {
+   "hex": "#D79456",
+   "share": "2%"
+  }
+ ],
+ "motion": "Many small units follow one trail, so lists and progress can run as a steady stream at one even pace.",
+ "fits": [
+  "team and workflow tools",
+  "logistics and supply tools",
+  "waste and recycling apps"
+ ],
+ "careful": "A swarm of insects can give a feeling of infestation, so keep ant imagery off clean consumer products.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Atta_cephalotes-pjt.jpg",
+  "author": "Pjt56",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Atta cephalotes"
+}

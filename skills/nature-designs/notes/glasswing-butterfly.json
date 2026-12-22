@@ -1,0 +1,79 @@
+{
+ "name": "Glasswing butterfly",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "Clear wings edged by a thin orange-brown frame and fine veins show how a surface can hide almost everything and still keep a strong outline.",
+ "structures": [
+  {
+   "part": "transparent wings",
+   "holds": "A layer you see through to the background behind it.",
+   "use": "A glass overlay that shows the map below, a transparent toolbar over a photo, an onboarding hint that lets the screen show through."
+  },
+  {
+   "part": "carrying up to 40 times its own weight",
+   "holds": "One value shown as a multiple of a base value.",
+   "use": "A storage meter with use against capacity, a parcel weight against a vehicle limit, a strength score against a starting point."
+  },
+  {
+   "part": "sightings from Texas to Chile",
+   "holds": "A band of places along one long north to south line.",
+   "use": "A route map for long trips, a delivery coverage line from first to last stop, a range slider across a long distance."
+  }
+ ],
+ "look": "Glass-clear wings framed in burnt orange and dark brown, with small white patches near the wing tips, on blurred leaf green in soft light.",
+ "colours": [
+  {
+   "hex": "#BED0BB",
+   "share": "14%"
+  },
+  {
+   "hex": "#9DB5A0",
+   "share": "14%"
+  },
+  {
+   "hex": "#789770",
+   "share": "13%"
+  },
+  {
+   "hex": "#93B674",
+   "share": "12%"
+  },
+  {
+   "hex": "#305D1E",
+   "share": "11%"
+  },
+  {
+   "hex": "#5A7057",
+   "share": "10%"
+  },
+  {
+   "hex": "#3F4D3B",
+   "share": "9%"
+  },
+  {
+   "hex": "#508629",
+   "share": "9%"
+  },
+  {
+   "hex": "#33281F",
+   "share": "5%"
+  },
+  {
+   "hex": "#79311D",
+   "share": "2%"
+  }
+ ],
+ "motion": "It blends into the background in flight and makes long migrations, so motion in an interface can be quiet, with panels that fade into the scene and slow long moves across a map.",
+ "fits": [
+  "map and travel apps",
+  "photo and editing tools",
+  "privacy and transparency pages"
+ ],
+ "careful": "Clear panels lose text contrast against a busy background, so put key words on a solid area and keep the see-through layer for decoration.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Greta_oto.jpg",
+  "author": "David Tiller",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Greta oto"
+}

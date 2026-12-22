@@ -1,0 +1,79 @@
+{
+ "name": "Baobab",
+ "kind": "plant",
+ "habitat": "Savannah",
+ "line": "A huge trunk that stores and holds, bare for about eight months, with a hollow core and rings of fused stems.",
+ "structures": [
+  {
+   "part": "a very broad trunk of fused stems",
+   "holds": "Several equal parts joined into one large whole.",
+   "use": "A shared wallet made of several accounts, a team made of members, a bundle of products as one stem."
+  },
+  {
+   "part": "leafless for about eight months a year",
+   "holds": "A cycle with a long bare period and a short full one.",
+   "use": "A seasonal income chart, a subscription with an active and a dormant stage, a year of usage by month."
+  },
+  {
+   "part": "age measured over more than a thousand years",
+   "holds": "A very long timeline with one point marked as the present.",
+   "use": "A history timeline, a long-term savings projection, an archive with a deep date axis."
+  }
+ ],
+ "look": "Grey bark and green leaves against deep blue sky and pale gold grass, bright, dry and sharp light.",
+ "colours": [
+  {
+   "hex": "#7B9AD7",
+   "share": "16%"
+  },
+  {
+   "hex": "#94AED3",
+   "share": "13%"
+  },
+  {
+   "hex": "#AAC4DF",
+   "share": "12%"
+  },
+  {
+   "hex": "#716C5F",
+   "share": "11%"
+  },
+  {
+   "hex": "#89866B",
+   "share": "11%"
+  },
+  {
+   "hex": "#899098",
+   "share": "10%"
+  },
+  {
+   "hex": "#A8A588",
+   "share": "10%"
+  },
+  {
+   "hex": "#DECB9D",
+   "share": "6%"
+  },
+  {
+   "hex": "#544D41",
+   "share": "6%"
+  },
+  {
+   "hex": "#302B26",
+   "share": "5%"
+  }
+ ],
+ "motion": "It sheds its leaves in the dry season and stays bare for about eight months, so use long rests between changes and let one big change arrive slowly.",
+ "fits": [
+  "savings and long-term planning",
+  "archives and timelines",
+  "community hubs"
+ ],
+ "careful": "A wide heavy trunk draws all the weight to the middle and can crowd small screens.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Baobab_and_elephant,_Tanzania.jpg",
+  "author": "Ferdinand Reus from Arnhem, Holland",
+  "licence": "CC BY-SA 2.0"
+ },
+ "wikipedia": "Adansonia digitata"
+}

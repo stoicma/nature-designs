@@ -1,0 +1,75 @@
+{
+ "name": "Honey fungus",
+ "kind": "fungus",
+ "habitat": "Forest",
+ "line": "Most of this fungus lives underground with mushrooms only in autumn, so it gives a design a small top over a vast network.",
+ "structures": [
+  {
+   "part": "mushrooms in autumn over a hidden body",
+   "holds": "A small visible summary of a large hidden mass.",
+   "use": "A headline count above a huge data set, a search result with the full archive behind it, a profile with a deep history under it."
+  },
+  {
+   "part": "black cords that spread between trees",
+   "holds": "A network of links between nodes.",
+   "use": "A map of connections between people, a graph of linked notes, a supply network."
+  },
+  {
+   "part": "one organism over 2,200 acres",
+   "holds": "One record against a scale.",
+   "use": "A biggest-of-all leaderboard, a size comparison bar, one huge number ranked above the rest."
+  }
+ ],
+ "look": "Warm brown caps on pale stems in a tight cluster against a near-black background, in strong side light.",
+ "colours": [
+  {
+   "hex": "#1B0E12",
+   "share": "48%"
+  },
+  {
+   "hex": "#321518",
+   "share": "11%"
+  },
+  {
+   "hex": "#48201E",
+   "share": "10%"
+  },
+  {
+   "hex": "#7B4737",
+   "share": "7%"
+  },
+  {
+   "hex": "#5F332B",
+   "share": "7%"
+  },
+  {
+   "hex": "#965B46",
+   "share": "7%"
+  },
+  {
+   "hex": "#AD7760",
+   "share": "4%"
+  },
+  {
+   "hex": "#F3D4C9",
+   "share": "3%"
+  },
+  {
+   "hex": "#CAA091",
+   "share": "2%"
+  }
+ ],
+ "motion": "The organism keeps growing and the mushrooms show only in autumn, so motion is a slow spread that is seen at long intervals.",
+ "fits": [
+  "knowledge and note graphs",
+  "analytics dashboards",
+  "network and team maps"
+ ],
+ "careful": "It is a pathogenic fungus that invades trees, so its parasite habit can read as disease in a health product.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Armillaria_ostoyae.jpg",
+  "author": "W.J.Pilsak (Walter J. Pilsak, Waldsassen) at d…",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Armillaria ostoyae"
+}

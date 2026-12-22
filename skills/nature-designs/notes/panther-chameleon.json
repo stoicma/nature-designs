@@ -1,0 +1,75 @@
+{
+ "name": "Panther chameleon",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "Colour that changes with status, one colour family per region and a tongue that shoots out and snaps back.",
+ "structures": [
+  {
+   "part": "colour change in contests",
+   "holds": "One state shown as a colour that can change.",
+   "use": "A status chip that shifts colour with progress, an energy or mood indicator, a live score tile that dims when behind."
+  },
+  {
+   "part": "colour locales by region",
+   "holds": "A set of places, each with its own colour.",
+   "use": "A map with one colour per region, a product line by market, sales areas as coloured zones."
+  },
+  {
+   "part": "tongue longer than the body",
+   "holds": "A fast reach out to one target and a return with the result.",
+   "use": "A pull to refresh that snaps back, a lookup that reaches out and returns, a swipe action that stretches and returns."
+  }
+ ],
+ "look": "A green body banded with black and a white side stripe on a bare branch, against a dark blurred leaf ground in dim light.",
+ "colours": [
+  {
+   "hex": "#050603",
+   "share": "54%"
+  },
+  {
+   "hex": "#151A07",
+   "share": "11%"
+  },
+  {
+   "hex": "#252B0D",
+   "share": "9%"
+  },
+  {
+   "hex": "#71B185",
+   "share": "6%"
+  },
+  {
+   "hex": "#39431C",
+   "share": "6%"
+  },
+  {
+   "hex": "#566545",
+   "share": "5%"
+  },
+  {
+   "hex": "#588C65",
+   "share": "5%"
+  },
+  {
+   "hex": "#B0D7B3",
+   "share": "3%"
+  },
+  {
+   "hex": "#9F8872",
+   "share": "3%"
+  }
+ ],
+ "motion": "Colour shifts mark a change of mood and the tongue snaps out and back, so colour changes can carry meaning and quick actions can return fast.",
+ "fits": [
+  "mood and wellbeing trackers",
+  "map and region dashboards",
+  "weather and climate tools"
+ ],
+ "careful": "Constant colour changes make a screen unstable, and colour stops working as a status signal if everything shifts at once.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Panther chameleon"
+}

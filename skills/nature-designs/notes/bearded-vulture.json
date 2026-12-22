@@ -1,0 +1,67 @@
+{
+ "name": "Bearded vulture",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A diet of bone and a long, narrow wing give a design a narrow focus with a long reach.",
+ "structures": [
+  {
+   "part": "a diet of 70 to 90 percent bone",
+   "holds": "One part that holds most of the whole.",
+   "use": "A pie where one slice dominates, a budget with one main category, a storage view led by one file type."
+  },
+  {
+   "part": "five to seven years to full plumage",
+   "holds": "A path of stages in time order.",
+   "use": "An onboarding track in stages, a skill ladder, a child growth chart."
+  },
+  {
+   "part": "a rust colour from iron-rich mud",
+   "holds": "A tint applied on top of a base.",
+   "use": "A tag colour on a card, a category colour on a neutral list, a status stain on a header."
+  }
+ ],
+ "look": "Slate grey wings and cream underside with orange-rust head and a pink-red eye ring, on a warm grey blurred rock, in soft bright light.",
+ "colours": [
+  {
+   "hex": "#969187",
+   "share": "49%"
+  },
+  {
+   "hex": "#7B7A75",
+   "share": "25%"
+  },
+  {
+   "hex": "#AFA89C",
+   "share": "12%"
+  },
+  {
+   "hex": "#C0B8AA",
+   "share": "6%"
+  },
+  {
+   "hex": "#5E5953",
+   "share": "4%"
+  },
+  {
+   "hex": "#EADAC0",
+   "share": "2%"
+  },
+  {
+   "hex": "#403B36",
+   "share": "2%"
+  }
+ ],
+ "motion": "It is silent apart from whistles in breeding displays, so motion can be quiet, long and level, with a rare sharp accent.",
+ "fits": [
+  "editorial and long-read sites",
+  "finance and budget dashboards",
+  "outdoor and wildlife brands"
+ ],
+ "careful": "A scavenger that eats bone can read as grim, so use the wing form and the warm tint and keep the head and beak small.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:010e_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+  "author": "Giles Laurent",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Bearded vulture"
+}

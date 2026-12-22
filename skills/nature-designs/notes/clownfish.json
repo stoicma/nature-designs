@@ -1,0 +1,79 @@
+{
+ "name": "Clownfish",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A strict social ladder, a body in three bands, and a life that ends at one home.",
+ "structures": [
+  {
+   "part": "rank inside a harem",
+   "holds": "A ranking where each member holds a fixed social place.",
+   "use": "A leaderboard, a team role ladder, a priority queue with named positions."
+  },
+  {
+   "part": "three white stripes",
+   "holds": "One body split into three outlined bands, head, middle and tail.",
+   "use": "A progress bar in three outlined stages, a plan with three tiers, a score divided into three bands."
+  },
+  {
+   "part": "from open water down to one anemone",
+   "holds": "A path from a wide start to one place of shelter.",
+   "use": "An onboarding that ends at a home screen, a funnel that lands on one base page, a depth marker that finishes at the bottom."
+  }
+ ],
+ "look": "Bright orange body with white bands and fine black outlines against soft grey-green anemone arms, bright and warm.",
+ "colours": [
+  {
+   "hex": "#5F612F",
+   "share": "19%"
+  },
+  {
+   "hex": "#45481B",
+   "share": "19%"
+  },
+  {
+   "hex": "#121104",
+   "share": "15%"
+  },
+  {
+   "hex": "#30290A",
+   "share": "14%"
+  },
+  {
+   "hex": "#C93203",
+   "share": "8%"
+  },
+  {
+   "hex": "#7E8259",
+   "share": "7%"
+  },
+  {
+   "hex": "#E14C06",
+   "share": "7%"
+  },
+  {
+   "hex": "#D6DFD2",
+   "share": "6%"
+  },
+  {
+   "hex": "#7B2206",
+   "share": "4%"
+  },
+  {
+   "hex": "#DC7109",
+   "share": "2%"
+  }
+ ],
+ "motion": "It is active by day and fiercely guards its home, so motion can be quick and small close to home with little travel.",
+ "fits": [
+  "team and ranking tools",
+  "staged progress trackers",
+  "family and pet apps"
+ ],
+ "careful": "Orange and white with black outlines reads as a cartoon fish, which makes a serious finance or health product look like a children's app.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+  "author": "Ritiks",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Ocellaris clownfish"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Fjord",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A narrow branch of water between steep slopes, which itself branches off a larger one.",
+ "structures": [
+  {
+   "part": "a fjord that branches off a larger fjord",
+   "holds": "A tree of parents and children, three levels deep.",
+   "use": "A folder tree, a nested menu, a region to town drill-down."
+  },
+  {
+   "part": "15 kilometres of water with a village at its end",
+   "holds": "One path with a destination at the far end.",
+   "use": "A route line with a stop at its end, a delivery tracker, a download that finishes at a place."
+  },
+  {
+   "part": "a river that empties into the head",
+   "holds": "One source flowing into a larger body.",
+   "use": "A feed that fills from one source, a payment arriving in an account, a stream joining a pool."
+  }
+ ],
+ "look": "Dark green slopes around grey-blue water under a pale cloudy blue sky, with a small village and green fields at the foot, soft and cool.",
+ "colours": [
+  {
+   "hex": "#3C464F",
+   "share": "15%"
+  },
+  {
+   "hex": "#EAF1FD",
+   "share": "14%"
+  },
+  {
+   "hex": "#BDCBEE",
+   "share": "13%"
+  },
+  {
+   "hex": "#5B646C",
+   "share": "12%"
+  },
+  {
+   "hex": "#485222",
+   "share": "11%"
+  },
+  {
+   "hex": "#30371B",
+   "share": "10%"
+  },
+  {
+   "hex": "#8BAFFB",
+   "share": "7%"
+  },
+  {
+   "hex": "#1E1E19",
+   "share": "6%"
+  },
+  {
+   "hex": "#8D8E94",
+   "share": "6%"
+  },
+  {
+   "hex": "#687130",
+   "share": "6%"
+  }
+ ],
+ "motion": "A river empties into the head of a fjord, so motion can be one steady flow in that one direction.",
+ "fits": [
+  "nested menus and folder views",
+  "route and delivery trackers",
+  "region and travel guides"
+ ],
+ "careful": "Steep dark slopes on both sides press in on a layout, so keep wide empty space on the water and in the pale sky.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Geirangerfjord_.jpg",
+  "author": "Andreas Trepte",
+  "licence": "CC BY-SA 2.5"
+ },
+ "wikipedia": "Geirangerfjord"
+}

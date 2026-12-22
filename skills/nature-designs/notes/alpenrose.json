@@ -1,0 +1,79 @@
+{
+ "name": "Alpenrose",
+ "kind": "plant",
+ "habitat": "Mountains",
+ "line": "A tight cluster of pink bells above dark glossy leaves gives a design one warm bloom on a deep green base.",
+ "structures": [
+  {
+   "part": "a cluster of bell-shaped flowers",
+   "holds": "Many equal items grouped into one head.",
+   "use": "A set of notification dots in one bubble, a bouquet of tags in one card, a group avatar stack."
+  },
+  {
+   "part": "rust-brown spots under the leaves",
+   "holds": "A hidden detail on the back of a visible part.",
+   "use": "A card that flips to show its metadata, a chart with detail on hover, a receipt with fine print on the back."
+  },
+  {
+   "part": "a shrub just above the tree line",
+   "holds": "One thing against a clear boundary.",
+   "use": "A progress marker at a threshold, a mountain height line on a travel map, a free and paid plan line."
+  }
+ ],
+ "look": "Hot pink bells with orange stamens over dark green glossy leaves and soft green blur, in even, bright daylight.",
+ "colours": [
+  {
+   "hex": "#485222",
+   "share": "18%"
+  },
+  {
+   "hex": "#363916",
+   "share": "18%"
+  },
+  {
+   "hex": "#547015",
+   "share": "11%"
+  },
+  {
+   "hex": "#20200B",
+   "share": "11%"
+  },
+  {
+   "hex": "#799C1D",
+   "share": "10%"
+  },
+  {
+   "hex": "#5F7151",
+   "share": "10%"
+  },
+  {
+   "hex": "#85997D",
+   "share": "7%"
+  },
+  {
+   "hex": "#E25EA7",
+   "share": "6%"
+  },
+  {
+   "hex": "#CF4282",
+   "share": "6%"
+  },
+  {
+   "hex": "#9A2C4F",
+   "share": "2%"
+  }
+ ],
+ "motion": "It flowers throughout the summer and the shrub is evergreen, so motion can be gentle and long, with slow, steady build and no sudden change.",
+ "fits": [
+  "gardening and plant apps",
+  "beauty and wellness brands",
+  "seasonal event sites"
+ ],
+ "careful": "Bright pink can look playful, so a serious product needs it as a small accent and not as a ground colour.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alpenrose_(Rhododendron_ferrugineum)_(9135007571).jpg",
+  "author": "Bernard DUPONT from FRANCE",
+  "licence": "CC BY-SA 2.0"
+ },
+ "wikipedia": "Rhododendron ferrugineum"
+}

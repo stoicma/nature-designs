@@ -1,0 +1,79 @@
+{
+ "name": "Lavender",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "Rings of flowers up a spike, spikes branching in some species and a haze of violet give a design ordered rows and a soft, calm tone.",
+ "structures": [
+  {
+   "part": "flowers in whorls up a spike",
+   "holds": "Items in order along one line.",
+   "use": "A vertical timeline with one ring per day, a level tower, a week as stacked whorls."
+  },
+  {
+   "part": "many spikes rising above the leaves",
+   "holds": "Values of different heights on one baseline.",
+   "use": "A field of spikes as a bar chart, weekly steps as spikes, ratings by month."
+  },
+  {
+   "part": "branched spikes in some species",
+   "holds": "A tree of parents and children.",
+   "use": "A branching topic map, a decision flow, a menu with sub-menus."
+  }
+ ],
+ "look": "Soft violet and lilac buds on silver-grey hairy stems against a blurred pale green and cream ground, in hazy, cool daylight with small orange-brown specks.",
+ "colours": [
+  {
+   "hex": "#939066",
+   "share": "20%"
+  },
+  {
+   "hex": "#A2A099",
+   "share": "17%"
+  },
+  {
+   "hex": "#797754",
+   "share": "11%"
+  },
+  {
+   "hex": "#8D7F96",
+   "share": "11%"
+  },
+  {
+   "hex": "#BFB8CC",
+   "share": "10%"
+  },
+  {
+   "hex": "#6E5A77",
+   "share": "9%"
+  },
+  {
+   "hex": "#AF97D4",
+   "share": "8%"
+  },
+  {
+   "hex": "#E0DBE6",
+   "share": "5%"
+  },
+  {
+   "hex": "#8B60BD",
+   "share": "5%"
+  },
+  {
+   "hex": "#422E3F",
+   "share": "5%"
+  }
+ ],
+ "motion": "A lavender field changes with the season, so keep it calm and slow, with fades and gentle upward reveals on a long ease-out.",
+ "fits": [
+  "wellness and spa brands",
+  "sleep and relaxation apps",
+  "skincare and cosmetics shops"
+ ],
+ "careful": "Purple with a grey haze is low in contrast, so text over it fails, and it signals a beauty brand fast.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Single_lavender_flower02.jpg",
+  "author": "Fir0002",
+  "licence": "GFDL 1.2"
+ },
+ "wikipedia": "Lavandula"
+}

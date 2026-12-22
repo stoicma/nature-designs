@@ -1,0 +1,75 @@
+{
+ "name": "Reindeer",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "Antlers grow each year, and herds of 50,000 to 500,000 move between winter forest and summer tundra.",
+ "structures": [
+  {
+   "part": "antlers that grow each year, with branches that differ by subspecies",
+   "holds": "A branching tree that is rebuilt each year.",
+   "use": "A yearly review that grows new branches, a family tree, a changelog that adds branches with each release."
+  },
+  {
+   "part": "herds that merge from small groups into 50,000 to 500,000 in spring",
+   "holds": "Small groups that merge into one large mass and later split again.",
+   "use": "A live crowd view for an event, a map of users joining a campaign, small teams that merge into one board."
+  },
+  {
+   "part": "a yearly route from winter feeding grounds to calving grounds to summer range",
+   "holds": "A loop with named stops through the year.",
+   "use": "A year planner with seasons, a travel route with stops, a sales cycle."
+  }
+ ],
+ "look": "A dark grey-brown body with a pale neck and white rump and velvet antlers, standing on bright green grass in front of pale birch trunks in soft daylight.",
+ "colours": [
+  {
+   "hex": "#3E463A",
+   "share": "27%"
+  },
+  {
+   "hex": "#89A668",
+   "share": "22%"
+  },
+  {
+   "hex": "#769753",
+   "share": "14%"
+  },
+  {
+   "hex": "#4E5747",
+   "share": "12%"
+  },
+  {
+   "hex": "#838579",
+   "share": "9%"
+  },
+  {
+   "hex": "#686964",
+   "share": "7%"
+  },
+  {
+   "hex": "#4C7032",
+   "share": "4%"
+  },
+  {
+   "hex": "#1E211D",
+   "share": "3%"
+  },
+  {
+   "hex": "#B1B7BA",
+   "share": "1%"
+  }
+ ],
+ "motion": "Herds walk 19 to 55 km a day on migration and can run at 60 to 80 km/h, so motion in an interface can be steady and long with sudden fast bursts.",
+ "fits": [
+  "logistics and fleet tracking",
+  "travel and route planners",
+  "seasonal campaign tools"
+ ],
+ "careful": "Reindeer pull in Christmas associations and can push a design into holiday kitsch, so use the branching and route ideas and leave the animal out.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg",
+  "author": "Are G Nilsen",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Reindeer"
+}

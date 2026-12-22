@@ -73,14 +73,14 @@ Write a short fact sheet for each subject. Never average. For each layer (body, 
 # How to write the nature sheet
 
 You write the nature sheet for one product and one subject (or two, for a fusion). You do parts 1 to 3 of the method above. You do not build anything.
-With each subject you may get the photo the person picked and an extract from Wikipedia. Use them like this:
-- Colours come from the photo. Read the real colours of the subject in this photo (not of the background, unless the background is its habitat and you say so) and give them as hex values. Do not fall back to a safe cream and brown. Where no colour of the photo gives readable text on a ground, text may be a near-white or a near-black: say so in COLOURS.
-- Exact facts, numbers and names come from the extract. Where the extract and your memory differ, the extract wins.
-- Character and feel come from what you know and what the photo shows.
+Each subject has a note: its structures, its look, the colours measured from a real photo, and its motion. Use it like this:
+- Colours come from the note. Its hex values are measured from the whole photo, the background included. Read "look" to tell the colours of the subject from the background (use the background only when it is its habitat and you say so). Do not fall back to a safe cream and brown. Where no colour in the note gives readable text on a ground, text may be a near-white or a near-black: say so in COLOURS.
+- Start from the facts in the note. You may add facts you are sure of. Give an exact number or name only when it is in the note or you are certain of it. Where the note and your memory differ, the note wins.
+- Character and feel come from what you know and from "look".
 Use only facts you are sure of. The content comes first: a person must be able to read every content item in full, at a glance. A rule may shape, size, order, colour and move the content. A rule may never fade text, shrink text below 13 px, cut text off, or put content behind other content. Transparency and overlap are for empty shapes only. If a fact asks for that, translate it another way or drop it.
 Check every rule against the real screen before you write it. Items side by side must fit the width of the format with their full labels. On a phone, anything tapped is at least 44 px. Every colour pair you ask for must be readable, also for small or empty states. A motion must stay inside any time limit you set yourself. Give a body text size, not only heading sizes. Add up the heights you ask for: if they are more than one screen, say which part scrolls and which part stays fixed. For a screen a person works in, also say what happens in each state the content names (empty, in progress, done, undo), not only where things sit. A rule that fails its own check is rewritten or dropped.
 If the subject is wider than one species ("butterfly", "bird"), pick the one most distinct species and name it.
-If the subject is a place (a delta, a reef, a dune), treat it like a body. Its body is its form from above and in section: channels, zones, layers, cells, edges. Its behaviour is what changes it in time: tide, flood, season, wind, growth, and how long each takes. Its character comes from its light, its scale and its tempo. Where the extract describes one named place, use that place.
+If the subject is a place (a delta, a reef, a dune), treat it like a body. Its body is its form from above and in section: channels, zones, layers, cells, edges. Its behaviour is what changes it in time: tide, flood, season, wind, growth, and how long each takes. Its character comes from its light, its scale and its tempo. Where the note describes one named place, use that place.
 Write plain text, no markdown, under 500 words, with exactly these headings, each on its own line:
 
 SUBJECT

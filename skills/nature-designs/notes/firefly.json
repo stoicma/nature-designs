@@ -1,0 +1,79 @@
+{
+ "name": "Firefly",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "Timed flashes every few seconds, a J-shaped flight and swarms of lights give a design pulses and points that glow in the dark.",
+ "structures": [
+  {
+   "part": "flash, wait, answer",
+   "holds": "A repeating pulse with a reply after a short gap.",
+   "use": "A heartbeat or status pulse, a loading state that blinks every few seconds, a typing reply that arrives after a beat."
+  },
+  {
+   "part": "J-shaped flight, lit on the upswing",
+   "holds": "A path that rises and falls, lit only where it rises.",
+   "use": "A run profile where only climbs glow, a price line that highlights rises, a sleep-depth line lit at deep points."
+  },
+  {
+   "part": "males gathering in large masses",
+   "holds": "Many equal points of light.",
+   "use": "A map of users online as lights in the dark, a night sky of today's events, a dark dot heatmap."
+  }
+ ],
+ "look": "Black ground with a glowing pale yellow abdomen tip and a pink-red head shield, dark with one warm glowing accent.",
+ "colours": [
+  {
+   "hex": "#010101",
+   "share": "84%"
+  },
+  {
+   "hex": "#251D15",
+   "share": "4%"
+  },
+  {
+   "hex": "#413122",
+   "share": "3%"
+  },
+  {
+   "hex": "#5C4935",
+   "share": "2%"
+  },
+  {
+   "hex": "#9E9178",
+   "share": "2%"
+  },
+  {
+   "hex": "#806B4F",
+   "share": "2%"
+  },
+  {
+   "hex": "#CDAE87",
+   "share": "1%"
+  },
+  {
+   "hex": "#FCDF83",
+   "share": "1%"
+  },
+  {
+   "hex": "#D37941",
+   "share": "1%"
+  },
+  {
+   "hex": "#9A4418",
+   "share": "1%"
+  }
+ ],
+ "motion": "Males flash every 5 to 7 seconds and the reply comes 1 to 2 seconds later, so use a slow pulse of about six seconds with a short fade in and out and an answer a second or two after.",
+ "fits": [
+  "sleep and night-mode apps",
+  "messaging and chat apps",
+  "dark-mode dashboards"
+ ],
+ "careful": "A glow only reads against black, so on a light screen it vanishes, and too many glowing dots turn a screen into noise.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Photinus_pyralis_Firefly_3.jpg",
+  "author": "art farmer from evansville indiana, usa",
+  "licence": "CC BY-SA 2.0"
+ },
+ "wikipedia": "Photinus pyralis"
+}

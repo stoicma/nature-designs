@@ -1,0 +1,79 @@
+{
+ "name": "Tree rings",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "Each ring marks one year, wide when moisture is good and narrow in drought, so a cut trunk holds a year-by-year record of conditions.",
+ "structures": [
+  {
+   "part": "one ring per year, with the newest next to the bark",
+   "holds": "A history in order, one band per period, with the oldest at the centre.",
+   "use": "A year-in-review drawn as rings, a savings history with one band per year, an account age badge."
+  },
+  {
+   "part": "wide rings in good years and narrow rings in drought",
+   "holds": "A series of widths that show how good each period was.",
+   "use": "A sales trend as band widths, a rainfall record, a fitness log where width shows effort."
+  },
+  {
+   "part": "early wood and late wood inside each ring",
+   "holds": "Two parts inside every period, a light fast part and a dense slow part.",
+   "use": "A month split into busy and quiet weeks, a budget split between early and late spending, a sleep log with light and deep sleep."
+  }
+ ],
+ "look": "Grey-silver wood with thin dark lines that curve like contours, with a green stain at the upper left edge and pale sand beyond it.",
+ "colours": [
+  {
+   "hex": "#767775",
+   "share": "14%"
+  },
+  {
+   "hex": "#666765",
+   "share": "13%"
+  },
+  {
+   "hex": "#878786",
+   "share": "13%"
+  },
+  {
+   "hex": "#989897",
+   "share": "12%"
+  },
+  {
+   "hex": "#575753",
+   "share": "12%"
+  },
+  {
+   "hex": "#AAAAAA",
+   "share": "10%"
+  },
+  {
+   "hex": "#474742",
+   "share": "9%"
+  },
+  {
+   "hex": "#BFBEBD",
+   "share": "8%"
+  },
+  {
+   "hex": "#343432",
+   "share": "4%"
+  },
+  {
+   "hex": "#DAD5D1",
+   "share": "4%"
+  }
+ ],
+ "motion": "A new ring is added once a year in a cycle of seasonal growth, so motion in an interface can be slow and cumulative, with one new band drawing in at the edge each period.",
+ "fits": [
+  "history and archive sites",
+  "finance and savings reviews",
+  "climate and data journalism"
+ ],
+ "careful": "Many thin lines blur together at small sizes, so limit the rings to a handful and let width carry the data.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg",
+  "author": "Arpingstone",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Dendrochronology"
+}

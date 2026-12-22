@@ -1,0 +1,79 @@
+{
+ "name": "Great spotted woodpecker",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "Pied black and white feathers, one red patch and a drumming call give a design contrast, one alert mark and a steady beat.",
+ "structures": [
+  {
+   "part": "drumming for contact and territory",
+   "holds": "A repeating pulse sent out at a steady rate.",
+   "use": "A step rate as a row of beats, a metronome, a notification rhythm."
+  },
+  {
+   "part": "a red patch on the lower belly",
+   "holds": "One small mark against a pied baseline.",
+   "use": "A single flag among black and white items, an alert dot on a monochrome card, one red day in a calendar."
+  },
+  {
+   "part": "two parents each feeding part of the brood",
+   "holds": "One whole split between two owners.",
+   "use": "A shared chore list split between two people, a bill split by payer, a handover between two shifts."
+  }
+ ],
+ "look": "Black and white plumage with a red patch on a weathered grey stump, against a soft green blur, in bright natural light.",
+ "colours": [
+  {
+   "hex": "#809D53",
+   "share": "19%"
+  },
+  {
+   "hex": "#6C8449",
+   "share": "19%"
+  },
+  {
+   "hex": "#98B65D",
+   "share": "14%"
+  },
+  {
+   "hex": "#53663A",
+   "share": "12%"
+  },
+  {
+   "hex": "#888B7D",
+   "share": "9%"
+  },
+  {
+   "hex": "#716F66",
+   "share": "9%"
+  },
+  {
+   "hex": "#565053",
+   "share": "6%"
+  },
+  {
+   "hex": "#A9A8A2",
+   "share": "5%"
+  },
+  {
+   "hex": "#D6D3D5",
+   "share": "3%"
+  },
+  {
+   "hex": "#342F35",
+   "share": "3%"
+  }
+ ],
+ "motion": "It chisels and drums in repeated strikes, so motion can be a quick run of small taps that ends at once.",
+ "fits": [
+  "fitness and rhythm trackers",
+  "music and beat tools",
+  "shared planners for two"
+ ],
+ "careful": "Strong black and white with red can look like a warning or a sports team, so use the red once.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_(Dendrocopos_major)_male_Drenthe.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Great spotted woodpecker"
+}

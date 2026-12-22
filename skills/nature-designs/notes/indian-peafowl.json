@@ -1,0 +1,79 @@
+{
+ "name": "Indian peafowl",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A train of eyespot feathers fanned out from one point, on a male far showier than the plain female.",
+ "structures": [
+  {
+   "part": "fan of eyespot feathers",
+   "holds": "Many equal items fanned out from one point.",
+   "use": "A fan of recent items, a card deck spread from one anchor, a score broken into radiating spokes."
+  },
+  {
+   "part": "showy male and plain female",
+   "holds": "Two profiles of one kind of thing, one plain and one showy.",
+   "use": "A free plan beside a premium plan, a compact view beside a full view, a before and after."
+  },
+  {
+   "part": "body length with and without the train",
+   "holds": "A baseline length with a long extra on top.",
+   "use": "A price with fees added, a base plan with add-ons, a bar with a tail showing the extra."
+  }
+ ],
+ "look": "A deep blue neck and green and gold train on a mossy green meadow and soft forest, with a pale dead branch, in bright, diffuse light.",
+ "colours": [
+  {
+   "hex": "#BBC65A",
+   "share": "19%"
+  },
+  {
+   "hex": "#9BA848",
+   "share": "19%"
+  },
+  {
+   "hex": "#7C893A",
+   "share": "16%"
+  },
+  {
+   "hex": "#6A6938",
+   "share": "14%"
+  },
+  {
+   "hex": "#988F5F",
+   "share": "11%"
+  },
+  {
+   "hex": "#4A4222",
+   "share": "9%"
+  },
+  {
+   "hex": "#B9AF82",
+   "share": "6%"
+  },
+  {
+   "hex": "#1C180D",
+   "share": "5%"
+  },
+  {
+   "hex": "#E6E4BD",
+   "share": "2%"
+  },
+  {
+   "hex": "#205CAB",
+   "share": "1%"
+  }
+ ],
+ "motion": "The train is raised into a fan and quivered in display, so a reveal can fan open from one point and then shiver lightly to hold attention.",
+ "fits": [
+  "fashion and jewellery brands",
+  "event and invitation sites",
+  "portfolio sites"
+ ],
+ "careful": "Peacock blue and gold read as ornate and busy, and a fan of many eyes can feel watchful or kitsch.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg",
+  "author": "Kandukuru Nagarjun from Bangalore, India",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Indian peafowl"
+}

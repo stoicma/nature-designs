@@ -1,0 +1,63 @@
+{
+ "name": "Whale shark",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "The largest fish filters seawater through sieve-like gill pads and wears a spot pattern unique to each animal, so it teaches scale, filtering and identity.",
+ "structures": [
+  {
+   "part": "sieve-like gill pads",
+   "holds": "A filter that takes a very large flow and keeps only the small useful items.",
+   "use": "A search that sieves thousands of results down to a few, an inbox that strains out noise, a feed filter built from tags."
+  },
+  {
+   "part": "spots and stripes unique to each individual",
+   "holds": "A pattern that identifies one item among many.",
+   "use": "A profile avatar drawn from a user's own data, a ticket with its own pattern, a collection page where each item has its own mark."
+  },
+  {
+   "part": "dives from the surface to 1,928 metres",
+   "holds": "A depth range with a busy upper band and a rare deep limit.",
+   "use": "A depth gauge for a dive log, a range chart with the usual band and the extreme, a storage meter with normal use and a hard limit."
+  }
+ ],
+ "look": "A dark blue-grey body with rows of pale spots in deep teal water, with light from above breaking into bright ripples at the surface.",
+ "colours": [
+  {
+   "hex": "#024D74",
+   "share": "30%"
+  },
+  {
+   "hex": "#0E8FC0",
+   "share": "29%"
+  },
+  {
+   "hex": "#023C5D",
+   "share": "13%"
+  },
+  {
+   "hex": "#066C93",
+   "share": "12%"
+  },
+  {
+   "hex": "#067DAE",
+   "share": "12%"
+  },
+  {
+   "hex": "#25B7D4",
+   "share": "4%"
+  }
+ ],
+ "motion": "It is slow-moving and travels thousands of kilometres to gather at predictable seasonal feeding sites, so motion in an interface can be slow steady glides, with a crowd that fills in at set times.",
+ "fits": [
+  "ocean and travel apps",
+  "search and filter tools",
+  "science and data dashboards"
+ ],
+ "careful": "A full screen of deep blue turns dark and heavy and hides small text, so lift it with the pale spots and keep text on a lighter panel.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+  "author": "Abe Khao Lak",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Whale shark"
+}

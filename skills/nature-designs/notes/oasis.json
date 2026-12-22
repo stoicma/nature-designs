@@ -1,0 +1,67 @@
+{
+ "name": "Oasis",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A pool of water ringed by trees and then dry land shows a centre of value, rings of falling density and a small green area held by constant work.",
+ "structures": [
+  {
+   "part": "a central pool ringed by shrubs, trees and desert plants",
+   "holds": "Concentric rings, with the densest and most valuable item at the centre.",
+   "use": "A dashboard with one key number and rings of detail around it, a store map with a main hall and outer zones, a priority matrix by distance from the core."
+  },
+  {
+   "part": "raised channels that release water to individual plots",
+   "holds": "A supply line that splits one flow into measured portions for set plots.",
+   "use": "A budget split into fixed envelopes, a data quota split by team, a farm app with a grid of plots that each show a water level."
+  },
+  {
+   "part": "1,000,000 hectares that support 10 million people",
+   "holds": "A ratio of a small area to a large population.",
+   "use": "A chart of a tiny share against a large share, a site where one small feature drives most of the use, a map that scales a small region large."
+  }
+ ],
+ "look": "Dark green circles and patches in a thin strip inside a vast orange-red desert of ridged dunes, seen from above in clear light.",
+ "colours": [
+  {
+   "hex": "#D89476",
+   "share": "62%"
+  },
+  {
+   "hex": "#BE8472",
+   "share": "27%"
+  },
+  {
+   "hex": "#976F69",
+   "share": "6%"
+  },
+  {
+   "hex": "#BC9B89",
+   "share": "2%"
+  },
+  {
+   "hex": "#73656A",
+   "share": "2%"
+  },
+  {
+   "hex": "#724D41",
+   "share": "1%"
+  },
+  {
+   "hex": "#32445D",
+   "share": "1%"
+  }
+ ],
+ "motion": "Water gathers underground and surfaces in one place while people keep removing the plants that take too much, so motion in an interface can pull inward towards the centre, with steady upkeep and no big effects.",
+ "fits": [
+  "map and location tools",
+  "farming and water-use apps",
+  "dashboards with one key metric"
+ ],
+ "careful": "A tiny green patch on a huge orange field leaves the rest of the screen empty and hot, so keep the oasis large enough to read and give the sand a quiet texture.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-64_Jubba_with_Nefud_Desert,_Saudi_Arabia.jpg",
+  "author": "NASA",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Oasis"
+}

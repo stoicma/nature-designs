@@ -1,0 +1,79 @@
+{
+ "name": "Bluebell",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "A stem arches over and carries a one-sided row of nodding bells, which teaches order along a curve and growth from a hidden base.",
+ "structures": [
+  {
+   "part": "a one-sided nodding raceme of 5 to 12 flowers",
+   "holds": "A short ordered list where items hang from one curved line.",
+   "use": "A timeline of five to twelve events hung from one line, a carousel of cards along an arc, a menu of links hanging from a header bar."
+  },
+  {
+   "part": "bulbs that pull themselves deeper with contractile roots",
+   "holds": "A hidden base that moves to a safe depth below the visible surface.",
+   "use": "A settings layer kept below the main screen, a saved draft held under the open page, a detail section that sinks out of view until needed."
+  },
+  {
+   "part": "carpets of flowers before the canopy closes",
+   "holds": "A seasonal window, a short period between an opening and a closing date.",
+   "use": "A sale with a short open window, a booking calendar with a closing date, a campaign countdown."
+  }
+ ],
+ "look": "Violet-blue bells with curled tips on a dark green stem, against a soft green blur, in cool even light.",
+ "colours": [
+  {
+   "hex": "#3B421D",
+   "share": "20%"
+  },
+  {
+   "hex": "#495328",
+   "share": "19%"
+  },
+  {
+   "hex": "#586333",
+   "share": "19%"
+  },
+  {
+   "hex": "#687540",
+   "share": "12%"
+  },
+  {
+   "hex": "#2B320F",
+   "share": "12%"
+  },
+  {
+   "hex": "#6259CF",
+   "share": "5%"
+  },
+  {
+   "hex": "#382F91",
+   "share": "4%"
+  },
+  {
+   "hex": "#9893E5",
+   "share": "4%"
+  },
+  {
+   "hex": "#818D62",
+   "share": "3%"
+  },
+  {
+   "hex": "#565571",
+   "share": "2%"
+  }
+ ],
+ "motion": "The stem droops towards its tip and the flowers come early in spring before the canopy closes, so motion in an interface can be a slow bow of the stem and a short seasonal bloom.",
+ "fits": [
+  "spring and seasonal campaigns",
+  "garden and plant apps",
+  "event and booking sites"
+ ],
+ "careful": "Violet-blue on green has low contrast and the curled petals are very thin at small sizes, so keep the blue strong and the bells large.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Hyacinthoides_non-scripta_(Common_Bluebell).jpg",
+  "author": "MichaelMaggs",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Hyacinthoides non-scripta"
+}

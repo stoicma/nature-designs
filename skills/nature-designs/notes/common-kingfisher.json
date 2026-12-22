@@ -1,0 +1,79 @@
+{
+ "name": "Common kingfisher",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "A quick dive from a perch, seven regional shades and a long moult give a design one sharp plunge and a slow renewal.",
+ "structures": [
+  {
+   "part": "dive from perch into water",
+   "holds": "One quick drop and return along a single line.",
+   "use": "A price drop and rebound marker, a dive log, a summary that opens into detail below the surface."
+  },
+  {
+   "part": "seven subspecies differing in hue",
+   "holds": "A small set of variants on one scale.",
+   "use": "A colour scale with seven steps, regional product variants, theme variants."
+  },
+  {
+   "part": "flight feathers regrowing over 90 days",
+   "holds": "A span of time with progress along it.",
+   "use": "A 100-day progress ring, a renewal tracker, a seasonal refit."
+  }
+ ],
+ "look": "Electric blue back with pale spots and an orange chest on a soft blurred sage green ground, in bright, fresh sunlight.",
+ "colours": [
+  {
+   "hex": "#95A55D",
+   "share": "30%"
+  },
+  {
+   "hex": "#ACB673",
+   "share": "20%"
+  },
+  {
+   "hex": "#84924B",
+   "share": "18%"
+  },
+  {
+   "hex": "#717A39",
+   "share": "11%"
+  },
+  {
+   "hex": "#436C8B",
+   "share": "6%"
+  },
+  {
+   "hex": "#CFD8BE",
+   "share": "5%"
+  },
+  {
+   "hex": "#759BB8",
+   "share": "4%"
+  },
+  {
+   "hex": "#59491E",
+   "share": "3%"
+  },
+  {
+   "hex": "#282826",
+   "share": "2%"
+  },
+  {
+   "hex": "#D49B56",
+   "share": "2%"
+  }
+ ],
+ "motion": "The flight is fast, direct and low over the water, so use quick, straight moves with almost no overshoot and a brief flash of colour.",
+ "fits": [
+  "fishing and water sports apps",
+  "payments and fintech",
+  "weather and river guides"
+ ],
+ "careful": "Blue and orange together are strong, so keep blue dominant and orange small as the action colour.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg",
+  "author": "Tony Wood",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Common kingfisher"
+}

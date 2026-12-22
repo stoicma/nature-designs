@@ -1,0 +1,71 @@
+{
+ "name": "Eurasian lynx",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "Large furred paws spread weight like snowshoes, and a solitary hunter marks out a range of 20 to 450 square kilometres that grows or shrinks with prey.",
+ "structures": [
+  {
+   "part": "large webbed and furred paws",
+   "holds": "One load spread over a wide base so it does not sink.",
+   "use": "A large hit area on a button, a wide footer under a heavy number, a soft shadow base under a card."
+  },
+  {
+   "part": "a hunting range of 20 to 450 square kilometres",
+   "holds": "A range that stretches or shrinks with how much supply there is.",
+   "use": "A map area sized by demand, a budget band that grows with income, a delivery zone that widens in quiet hours."
+  },
+  {
+   "part": "scent marks along the border of the territory",
+   "holds": "Marks placed on an edge that say who is here.",
+   "use": "Presence dots on a shared document, a boundary line on a map, an owner tag on a shared folder."
+  }
+ ],
+ "look": "Warm tan fur with dark spots and a black tail tip, against bright white snow and dark green spruce in cold daylight.",
+ "colours": [
+  {
+   "hex": "#CEDEF5",
+   "share": "53%"
+  },
+  {
+   "hex": "#B0BFDA",
+   "share": "10%"
+  },
+  {
+   "hex": "#645744",
+   "share": "9%"
+  },
+  {
+   "hex": "#44442B",
+   "share": "8%"
+  },
+  {
+   "hex": "#776E62",
+   "share": "7%"
+  },
+  {
+   "hex": "#888986",
+   "share": "5%"
+  },
+  {
+   "hex": "#9DA7B7",
+   "share": "5%"
+  },
+  {
+   "hex": "#2B301B",
+   "share": "4%"
+  }
+ ],
+ "motion": "It is mainly active at night and dusk, stalks and then jumps on prey, and stays quiet outside the breeding season, so motion in an interface can be quiet and slow with one quick jump.",
+ "fits": [
+  "outdoor and winter sports apps",
+  "location and tracking tools",
+  "wildlife and travel guides"
+ ],
+ "careful": "A hidden solitary hunter reads as secretive and its stare can feel cold, so keep the eyes out of the layout and use the paw and range ideas.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg",
+  "author": "Aconcagua (talk)",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Eurasian lynx"
+}

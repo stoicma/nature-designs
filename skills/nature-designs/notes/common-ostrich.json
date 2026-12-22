@@ -1,0 +1,75 @@
+{
+ "name": "Common ostrich",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "Long legs, a long neck, and nomadic groups of 5 to 50, built for steady running over long distances.",
+ "structures": [
+  {
+   "part": "a long run at 55 km/h with short bursts",
+   "holds": "One steady speed line with brief peaks.",
+   "use": "A running pace chart with spikes, a battery drain line, a heart rate screen with spikes."
+  },
+  {
+   "part": "nomadic groups of 5 to 50 birds",
+   "holds": "A group size that varies within a known range.",
+   "use": "A live crowd count, a group size slider, a team size against a limit."
+  },
+  {
+   "part": "a harem of two to seven females per male",
+   "holds": "One lead with a small ranked set around it.",
+   "use": "An owner with team members, a lead account with sub-accounts, a top profile with followers."
+  }
+ ],
+ "look": "Black and white males and brown females on pale sand with green leaf behind, flat soft light.",
+ "colours": [
+  {
+   "hex": "#5C5C46",
+   "share": "27%"
+  },
+  {
+   "hex": "#E8DFD9",
+   "share": "22%"
+  },
+  {
+   "hex": "#6C6B50",
+   "share": "13%"
+  },
+  {
+   "hex": "#7B7C5B",
+   "share": "11%"
+  },
+  {
+   "hex": "#C1BA9B",
+   "share": "7%"
+  },
+  {
+   "hex": "#958B74",
+   "share": "6%"
+  },
+  {
+   "hex": "#423A33",
+   "share": "6%"
+  },
+  {
+   "hex": "#AEA28B",
+   "share": "5%"
+  },
+  {
+   "hex": "#1C1819",
+   "share": "3%"
+  }
+ ],
+ "motion": "It runs for a long time at a steady speed with short bursts, so use constant easy motion with the occasional fast push.",
+ "fits": [
+  "running and endurance apps",
+  "fleet and travel trackers",
+  "team coordination tools"
+ ],
+ "careful": "Awkward long limbs can look comic, and sand and brown tones can turn a screen dull.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg",
+  "author": "Yathin S Krishnappa",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Common ostrich"
+}

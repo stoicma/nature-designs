@@ -1,0 +1,79 @@
+{
+ "name": "Pine cone",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "Woody scales set around a central axis show how many equal parts can pack into one tight shape that opens and closes with dryness.",
+ "structures": [
+  {
+   "part": "scales arranged around a central axis",
+   "holds": "Many equal items packed in rows around one centre.",
+   "use": "A radial photo gallery around a hero image, a badge collection packed round a profile, a spiral menu of tools."
+  },
+  {
+   "part": "a lasting female cone and a short-lived male cone",
+   "holds": "Two kinds of one object, one that stays and one that fades.",
+   "use": "A saved plan beside a short-lived draft, a permanent record with a temporary suggestion, a seat map with held and booked seats."
+  },
+  {
+   "part": "first-year growth and second-year growth on each scale",
+   "holds": "A record where each year adds a new band to the same item.",
+   "use": "A habit scale with year one and year two marks, a savings pot with deposits layered by year, a plant log with one band per season."
+  }
+ ],
+ "look": "Warm amber and orange-brown scales with pale resin patches and dark red-brown shadow, on a plain grey gradient in even light.",
+ "colours": [
+  {
+   "hex": "#7A7A79",
+   "share": "19%"
+  },
+  {
+   "hex": "#CECDCC",
+   "share": "12%"
+  },
+  {
+   "hex": "#EDEBE7",
+   "share": "11%"
+  },
+  {
+   "hex": "#92918F",
+   "share": "11%"
+  },
+  {
+   "hex": "#B0AEAC",
+   "share": "10%"
+  },
+  {
+   "hex": "#CC9142",
+   "share": "8%"
+  },
+  {
+   "hex": "#EABF80",
+   "share": "8%"
+  },
+  {
+   "hex": "#956225",
+   "share": "7%"
+  },
+  {
+   "hex": "#593719",
+   "share": "7%"
+  },
+  {
+   "hex": "#1D1208",
+   "share": "6%"
+  }
+ ],
+ "motion": "Cones open and close with their level of dryness, so motion in an interface can be slow and reversible, with scales that open when conditions are right and close again when damp.",
+ "fits": [
+  "seasonal and craft brands",
+  "forest and outdoor guides",
+  "collection and inventory tools"
+ ],
+ "careful": "Its link with wreaths and craft toys can make a design look seasonal and homespun, so use the scale grid in a restrained palette and keep it out of year-round tech products.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pinus_coulteri_MHNT_Cone.jpg",
+  "author": "Didier Descouens",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Cone (botany)"
+}

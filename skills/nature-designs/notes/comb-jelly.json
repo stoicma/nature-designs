@@ -1,0 +1,71 @@
+{
+ "name": "Comb jelly",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A glass body with rows of beating combs, a pair of tentacles that pull back in, and light it makes itself.",
+ "structures": [
+  {
+   "part": "eight comb rows",
+   "holds": "Several equal lanes arranged around one body.",
+   "use": "Eight categories as lanes, a clock-like dial of equal lanes, an equaliser with matching channels."
+  },
+  {
+   "part": "combs of cilia along each row",
+   "holds": "A long row of tiny equal parts that move in order.",
+   "use": "A loading bar made of fine ticks, audio levels as a row of small bars, a pulse that runs across a strip."
+  },
+  {
+   "part": "retractable tentacles",
+   "holds": "One element that extends out and pulls back.",
+   "use": "A search bar that extends on focus, a drawer that slides out and returns, an expandable menu with one clear closed state."
+  }
+ ],
+ "look": "Pink and pale orange glowing lines on deep navy, around a clear body, dark with a warm glow.",
+ "colours": [
+  {
+   "hex": "#061029",
+   "share": "58%"
+  },
+  {
+   "hex": "#564877",
+   "share": "8%"
+  },
+  {
+   "hex": "#7C5C8C",
+   "share": "7%"
+  },
+  {
+   "hex": "#A573A0",
+   "share": "6%"
+  },
+  {
+   "hex": "#C993BC",
+   "share": "6%"
+  },
+  {
+   "hex": "#323560",
+   "share": "5%"
+  },
+  {
+   "hex": "#E7B5D0",
+   "share": "5%"
+  },
+  {
+   "hex": "#FADDE5",
+   "share": "5%"
+  }
+ ],
+ "motion": "It swims with groups of cilia called combs, so motion can be a ripple of many small parts, staggered along a row.",
+ "fits": [
+  "audio and music tools",
+  "loading and status views",
+  "night mode dashboards"
+ ],
+ "careful": "Thin glowing lines on dark lose contrast for small text, and the pink glow can feel like a club poster.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Comb_jelly.jpg",
+  "author": "Orin Zebest",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Ctenophora"
+}

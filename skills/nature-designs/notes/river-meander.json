@@ -1,0 +1,63 @@
+{
+ "name": "River meander",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A river path whose bends grow on their own, with a ratio that tells how much longer it is than a straight line.",
+ "structures": [
+  {
+   "part": "sinuosity, channel length over straight distance",
+   "holds": "A ratio of a path length to the direct distance.",
+   "use": "A commute drawn as a winding line against the straight line, a project timeline against its plan, a detour meter in navigation."
+  },
+  {
+   "part": "an eroded outer bank and a deposited inner bank",
+   "holds": "A loss on one side and a gain on the other side of the same curve.",
+   "use": "Spending on the outside and saving on the inside of a bend, gains and losses either side of a centre line, a balance that shifts between two teams."
+  },
+  {
+   "part": "meanders that migrate downstream",
+   "holds": "A shape that travels along a path over time.",
+   "use": "A trend curve that shifts week by week, a bulge moving through a sales pipeline, a route that redraws itself as you scroll."
+  }
+ ],
+ "look": "Dusty mauve and pink land with dark blue-green bends and pale white sandbars, seen from above in soft, dry light.",
+ "colours": [
+  {
+   "hex": "#9F8C8F",
+   "share": "60%"
+  },
+  {
+   "hex": "#C2A8A4",
+   "share": "14%"
+  },
+  {
+   "hex": "#767482",
+   "share": "11%"
+  },
+  {
+   "hex": "#5B657A",
+   "share": "7%"
+  },
+  {
+   "hex": "#DBBDB1",
+   "share": "7%"
+  },
+  {
+   "hex": "#F4E5D7",
+   "share": "1%"
+  }
+ ],
+ "motion": "Bends feed on themselves, since more curve means more erosion and more erosion means more curve, so motion can start slowly and speed up as it builds.",
+ "fits": [
+  "route and travel planners",
+  "project timelines",
+  "trend analytics"
+ ],
+ "careful": "The muted mauve ground has little contrast, so thin river lines vanish at small sizes and need a darker stroke.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Rio_Negro_meanders.JPG",
+  "author": "NASA Astronaut photograph ISS022-E-19513.",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Meander"
+}

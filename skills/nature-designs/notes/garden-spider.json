@@ -1,0 +1,71 @@
+{
+ "name": "Garden spider",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "Spokes and rings of an orb web, with one body at the hub, give a design a way to show many links meeting at a centre.",
+ "structures": [
+  {
+   "part": "spokes and rings of an orb web",
+   "holds": "One value read on several axes.",
+   "use": "A skills profile as a web, a sleep score on five axes, a product comparison across six traits."
+  },
+  {
+   "part": "body at the centre of the web",
+   "holds": "One hub with many lines out to other items.",
+   "use": "A contact map with one person in the middle, a note linked to other notes, a dependency graph."
+  },
+  {
+   "part": "pale cross on the back",
+   "holds": "One mark that identifies one item.",
+   "use": "A badge on a profile, an app icon with one mark, a status tag."
+  }
+ ],
+ "look": "Brown and cream body with a pale spotted cross on a near-black ground crossed by fine silver-white threads, dark, cold and flash-lit.",
+ "colours": [
+  {
+   "hex": "#0D0E0E",
+   "share": "51%"
+  },
+  {
+   "hex": "#24211C",
+   "share": "28%"
+  },
+  {
+   "hex": "#3B3532",
+   "share": "5%"
+  },
+  {
+   "hex": "#A1836F",
+   "share": "4%"
+  },
+  {
+   "hex": "#5D4C42",
+   "share": "4%"
+  },
+  {
+   "hex": "#806755",
+   "share": "4%"
+  },
+  {
+   "hex": "#C0A391",
+   "share": "3%"
+  },
+  {
+   "hex": "#E1D1CB",
+   "share": "1%"
+  }
+ ],
+ "motion": "A web is built thread by thread, so lines draw in slowly and nothing bounces.",
+ "fits": [
+  "network and graph tools",
+  "skills and profile charts",
+  "night-mode dashboards"
+ ],
+ "careful": "Spiders cause fear in many people, so use the web alone and leave the animal out of consumer screens.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg",
+  "author": "Didier Descouens",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Araneus diadematus"
+}

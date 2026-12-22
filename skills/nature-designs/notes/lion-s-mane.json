@@ -1,0 +1,71 @@
+{
+ "name": "Lion's mane",
+ "kind": "fungus",
+ "habitat": "Forest",
+ "line": "Dense hanging spines on a white clump give a design fine vertical strokes, a size range and a mark pinned where wood is hurt.",
+ "structures": [
+  {
+   "part": "crowded hanging spines",
+   "holds": "Many equal items hanging in rows from one base.",
+   "use": "A week of values as hanging strokes, a waterfall of items from a header, a tassel of tags."
+  },
+  {
+   "part": "a body from 5 to 40 cm across",
+   "holds": "One thing measured within a range.",
+   "use": "A size meter with a minimum and maximum, a profile placed within a typical range, a gauge for load."
+  },
+  {
+   "part": "growing on wounds of living trees",
+   "holds": "A marker attached to the spot where something broke.",
+   "use": "A bug report pinned to a spot on the screen, a comment pinned to an edit, a flag on a failing step."
+  }
+ ],
+ "look": "Creamy white spines in one pale clump over dark red-brown rotten wood, in soft bright light.",
+ "colours": [
+  {
+   "hex": "#4F382F",
+   "share": "18%"
+  },
+  {
+   "hex": "#6B4D3E",
+   "share": "15%"
+  },
+  {
+   "hex": "#34231E",
+   "share": "14%"
+  },
+  {
+   "hex": "#876954",
+   "share": "13%"
+  },
+  {
+   "hex": "#DED5C8",
+   "share": "11%"
+  },
+  {
+   "hex": "#120A08",
+   "share": "11%"
+  },
+  {
+   "hex": "#A48873",
+   "share": "11%"
+  },
+  {
+   "hex": "#C3B2A1",
+   "share": "8%"
+  }
+ ],
+ "motion": "The spines hang down, so items can drop in from above and rest, with little bounce.",
+ "fits": [
+  "wellness and food brands",
+  "note-taking apps",
+  "soft goods and skincare shops"
+ ],
+ "careful": "Its medical effectiveness is unproven, so a wellness page should not promise health benefits, and white spines vanish on a white page.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lion%27s-mane_mushroom_imported_from_iNaturalist_photo_29576097_on_21_March_2024.jpg",
+  "author": "(c) Alison Northup, some rights reserved (CC BY)",
+  "licence": "CC BY 4.0"
+ },
+ "wikipedia": "Hericium erinaceus"
+}

@@ -1,0 +1,75 @@
+{
+ "name": "Pyrite",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Cube shaped crystals stack in sharp, stepped blocks with a pale brass shine, which earned it the name fool's gold.",
+ "structures": [
+  {
+   "part": "cuboid crystals",
+   "holds": "Repeating equal blocks on a grid at right angles.",
+   "use": "A bento grid of cards, a pixel style chart, a block based page builder."
+  },
+  {
+   "part": "framboids, raspberry shaped masses of tiny crystals",
+   "holds": "Many small items packed into a round cluster.",
+   "use": "A tag cloud, a cluster of map pins, a bubble chart."
+  },
+  {
+   "part": "small amounts of real gold hidden inside the mineral",
+   "holds": "A little real value hidden inside a lookalike, found only by closer checking.",
+   "use": "A verified badge that separates real from fake, a review check on a listing, a trust score."
+  }
+ ],
+ "look": "Pale brass yellow blocks with bright mirror-like faces and dark shadow gaps, with one thin rainbow tint on a lower edge, on a smooth grey gradient with a soft reflection.",
+ "colours": [
+  {
+   "hex": "#696C70",
+   "share": "45%"
+  },
+  {
+   "hex": "#E1DBC2",
+   "share": "12%"
+  },
+  {
+   "hex": "#969792",
+   "share": "11%"
+  },
+  {
+   "hex": "#7F827F",
+   "share": "9%"
+  },
+  {
+   "hex": "#C0BDA6",
+   "share": "9%"
+  },
+  {
+   "hex": "#171110",
+   "share": "4%"
+  },
+  {
+   "hex": "#322C22",
+   "share": "3%"
+  },
+  {
+   "hex": "#736E55",
+   "share": "3%"
+  },
+  {
+   "hex": "#504A38",
+   "share": "3%"
+  }
+ ],
+ "motion": "The name means a stone that strikes fire, and the crystals build in steps of stacked blocks, so motion in an interface can be crisp, stepped reveals with one quick glint.",
+ "fits": [
+  "fintech and jewellery brands",
+  "block and grid layouts",
+  "mineral and science sites"
+ ],
+ "careful": "The shine of fool's gold can read as fake luxury, so use the brass tone as a small accent on cool grey.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg",
+  "author": "Ivar Leidus",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Pyrite"
+}

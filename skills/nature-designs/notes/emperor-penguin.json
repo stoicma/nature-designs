@@ -1,0 +1,75 @@
+{
+ "name": "Emperor penguin",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A black and white body with a yellow patch, a huddle and a winter fast give a design a contrast scheme and a store that drains.",
+ "structures": [
+  {
+   "part": "sharp black and white with yellow ear patches",
+   "holds": "Two strong tones with one small warm accent.",
+   "use": "A two-tone dashboard with one yellow alert, a split screen of done and to do, a poster with strong contrast."
+  },
+  {
+   "part": "a male losing about 12 kg while waiting for the egg",
+   "holds": "A reserve that drains over a set time.",
+   "use": "A battery or fuel bar, a savings pot that falls during a break, a trial period countdown."
+  },
+  {
+   "part": "parents taking turns at sea and at the colony",
+   "holds": "Two roles that trade places in a cycle.",
+   "use": "A shared chore rota, a shift swap calendar, a dual account for two partners."
+  }
+ ],
+ "look": "Black and white with soft yellow ear patches and a grey chick, on white snow under a pale blue sky, cold and bright.",
+ "colours": [
+  {
+   "hex": "#BDBFC8",
+   "share": "27%"
+  },
+  {
+   "hex": "#839ABA",
+   "share": "14%"
+  },
+  {
+   "hex": "#908E87",
+   "share": "12%"
+  },
+  {
+   "hex": "#757473",
+   "share": "11%"
+  },
+  {
+   "hex": "#A8A79D",
+   "share": "8%"
+  },
+  {
+   "hex": "#1F1E1F",
+   "share": "8%"
+  },
+  {
+   "hex": "#585555",
+   "share": "8%"
+  },
+  {
+   "hex": "#363435",
+   "share": "7%"
+  },
+  {
+   "hex": "#D3D0BB",
+   "share": "5%"
+  }
+ ],
+ "motion": "It treks 50 to 120 km over ice and the egg is held for just over two months, so motion can be slow and steady, with long holds.",
+ "fits": [
+  "family and parenting apps",
+  "energy and battery monitors",
+  "climate and polar sites"
+ ],
+ "careful": "The tuxedo contrast and cute chick can lean towards a children's cartoon, so keep the layout strict and the colours few.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+  "author": "Ian Duffy from UK",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Emperor penguin"
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Polar bear",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A big body on white ice with black skin and a layer of fat gives a design a strong mass and a seasonal weight gauge.",
+ "structures": [
+  {
+   "part": "body mass rising up to 50 percent",
+   "holds": "One value that swells and shrinks through the year.",
+   "use": "A weight or savings curve with a seasonal swell, a data usage meter that fills and resets, a stock level in a pantry app."
+  },
+  {
+   "part": "sea ice that shrinks in summer",
+   "holds": "A shrinking area as a share of a whole.",
+   "use": "A budget area that shrinks as you spend, a storage map that fills up, a remaining-time bar."
+  },
+  {
+   "part": "a mother and cubs for up to two and a half years",
+   "holds": "A parent with linked children over a set time.",
+   "use": "A family account with child profiles, a project with sub-tasks, a timeline of a care period."
+  }
+ ],
+ "look": "Cream-white fur on pale grey-blue ice and mist, with a black nose and dark paws, in cold, soft, even light.",
+ "colours": [
+  {
+   "hex": "#D0D4E0",
+   "share": "65%"
+  },
+  {
+   "hex": "#BFBCB9",
+   "share": "20%"
+  },
+  {
+   "hex": "#AFABA4",
+   "share": "9%"
+  },
+  {
+   "hex": "#9C9489",
+   "share": "5%"
+  },
+  {
+   "hex": "#746D64",
+   "share": "1%"
+  },
+  {
+   "hex": "#383534",
+   "share": "1%"
+  }
+ ],
+ "motion": "It ambushes and waits at a breathing hole, so motion can be slow and patient, then one quick move at the key moment.",
+ "fits": [
+  "climate and environment dashboards",
+  "outdoor and expedition brands",
+  "finance and savings apps"
+ ],
+ "careful": "Polar bears carry climate-loss feeling and a strong teeth-and-claw image, so the tone can turn grim or political without care.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg",
+  "author": "Alan Wilson",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Polar bear"
+}

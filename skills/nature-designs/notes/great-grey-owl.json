@@ -1,0 +1,75 @@
+{
+ "name": "Great grey owl",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "A huge facial disc, rings around yellow eyes and a streaked grey body show how a focus point can sit in a soft, quiet field.",
+ "structures": [
+  {
+   "part": "the facial disc with eyes at its centre",
+   "holds": "Rings that lead to one centre point.",
+   "use": "A hero with rings pulling to the main button, a radar chart with the key value at the centre, a focus screen with one question in the middle."
+  },
+  {
+   "part": "a food supply that sets the number of eggs, from 2 to 5",
+   "holds": "An output that rises and falls with an input.",
+   "use": "A hiring plan that follows demand, a stock order that follows sales, a campaign budget that follows leads."
+  },
+  {
+   "part": "a nesting timeline from incubation to first flight",
+   "holds": "A fixed sequence of dated stages with known lengths.",
+   "use": "A project plan with stages of set length, a parcel tracker with steps, an onboarding ladder over several weeks."
+  }
+ ],
+ "look": "Soft grey and cream feathers with brown streaks, bright yellow eyes and an orange beak, on a pale blue-white winter sky with a mossy green branch.",
+ "colours": [
+  {
+   "hex": "#EAF5FE",
+   "share": "22%"
+  },
+  {
+   "hex": "#D8E4F1",
+   "share": "21%"
+  },
+  {
+   "hex": "#BECAD3",
+   "share": "12%"
+  },
+  {
+   "hex": "#6F6E64",
+   "share": "10%"
+  },
+  {
+   "hex": "#595546",
+   "share": "9%"
+  },
+  {
+   "hex": "#868A85",
+   "share": "9%"
+  },
+  {
+   "hex": "#A0ACAF",
+   "share": "9%"
+  },
+  {
+   "hex": "#423E2E",
+   "share": "6%"
+  },
+  {
+   "hex": "#1C1917",
+   "share": "2%"
+  }
+ ],
+ "motion": "The adult calls in a series of deep, rhythmic notes and is silent at other times, so motion in an interface can be a slow pulse with long stillness between.",
+ "fits": [
+  "focus and reading apps",
+  "nature and birding guides",
+  "analytics and monitoring tools"
+ ],
+ "careful": "Wide yellow eyes that stare straight out can feel like surveillance, so keep the face off privacy, security and tracking screens and use the ring pattern alone.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0%D1%8F_%D0%BD%D0%B5%D1%8F%D1%81%D1%8B%D1%82%D1%8C_(Strix_nebulosa,_m),_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4.jpg",
+  "author": "Dion Art",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Great grey owl"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Sand dune",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Long gentle slopes and short steep faces, repeated in rows that the wind slowly moves.",
+ "structures": [
+  {
+   "part": "a long windward side and a short slip face",
+   "holds": "A path that rises slowly and drops fast.",
+   "use": "A savings curve that builds slowly and falls on a big spend, a recovery heart rate trace, a task backlog that builds up and clears."
+  },
+  {
+   "part": "ripples, dunes and draas by size",
+   "holds": "The same shape at three scales.",
+   "use": "A day, a week and a year view of the same curve, nested progress rings, a chart you can zoom through."
+  },
+  {
+   "part": "a dune field of many ridges",
+   "holds": "Many similar ridges in rows, each with its own height.",
+   "use": "A month of activity as a ridge line, a heat map by hour, a stack of cards with long soft shadows."
+  }
+ ],
+ "look": "Warm gold sand with deep brown shadows under a pale sky and a dark blue sea, in low, soft sun.",
+ "colours": [
+  {
+   "hex": "#1E1D1E",
+   "share": "24%"
+  },
+  {
+   "hex": "#A1ACB2",
+   "share": "18%"
+  },
+  {
+   "hex": "#BABFC1",
+   "share": "14%"
+  },
+  {
+   "hex": "#745032",
+   "share": "10%"
+  },
+  {
+   "hex": "#574131",
+   "share": "9%"
+  },
+  {
+   "hex": "#372E28",
+   "share": "7%"
+  },
+  {
+   "hex": "#34445C",
+   "share": "6%"
+  },
+  {
+   "hex": "#8F6339",
+   "share": "6%"
+  },
+  {
+   "hex": "#B88243",
+   "share": "5%"
+  },
+  {
+   "hex": "#82919F",
+   "share": "2%"
+  }
+ ],
+ "motion": "Sand creeps and bounces up the windward side and slides down the lee side, so easing can build slowly and end fast.",
+ "fits": [
+  "fitness and activity trackers",
+  "time of day and weather apps",
+  "calm travel and lifestyle sites"
+ ],
+ "careful": "A warm beige field with no contrast reads as dull and dry, so the shadow edge has to carry the structure.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Dunas_de_Maspalomas.jpg",
+  "author": "Himarerme",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Dune"
+}

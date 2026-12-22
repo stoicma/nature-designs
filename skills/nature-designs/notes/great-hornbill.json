@@ -1,0 +1,79 @@
+{
+ "name": "Great hornbill",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A hollow yellow casque, heavy wing beats heard from far off and eye colour that tells male from female.",
+ "structures": [
+  {
+   "part": "hollow casque on the bill",
+   "holds": "One large shape with an empty centre.",
+   "use": "A donut chart with the total in the hollow, a ring gauge with a number inside, a large badge frame."
+  },
+  {
+   "part": "yellow spread on feathers from the preen gland",
+   "holds": "One bright state that comes from a repeated act.",
+   "use": "A streak that fades unless renewed, a plant care meter, a daily routine tracker."
+  },
+  {
+   "part": "red or blue-white eyes",
+   "holds": "A two-way split marked by one small detail.",
+   "use": "A toggle of two roles shown by a coloured dot, two account types, a people list with one small marker."
+  }
+ ],
+ "look": "A bright yellow casque and neck above a deep blue-black body with white wing bars, on a soft blue-green haze, in clear, cool light.",
+ "colours": [
+  {
+   "hex": "#667F6B",
+   "share": "29%"
+  },
+  {
+   "hex": "#7D926B",
+   "share": "24%"
+  },
+  {
+   "hex": "#52695A",
+   "share": "12%"
+  },
+  {
+   "hex": "#29333B",
+   "share": "7%"
+  },
+  {
+   "hex": "#10171D",
+   "share": "6%"
+  },
+  {
+   "hex": "#36452A",
+   "share": "6%"
+  },
+  {
+   "hex": "#4D6722",
+   "share": "5%"
+  },
+  {
+   "hex": "#A8B389",
+   "share": "4%"
+  },
+  {
+   "hex": "#778A31",
+   "share": "3%"
+  },
+  {
+   "hex": "#D3A427",
+   "share": "2%"
+  }
+ ],
+ "motion": "The wing beats are heavy and followed by glides, so animation can land with weight and then coast.",
+ "fits": [
+  "finance and savings apps",
+  "wildlife and tourism sites",
+  "sports team brands"
+ ],
+ "careful": "The huge yellow casque dominates the frame and can pull a serious product toward a mascot.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg",
+  "author": "Shantanu Kuveskar",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Great hornbill"
+}

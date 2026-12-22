@@ -1,0 +1,67 @@
+{
+ "name": "Salt flat",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A plain so level that any mark on it shows, and after rain a thin film of water turns it into a mirror.",
+ "structures": [
+  {
+   "part": "a surface that varies by less than a metre",
+   "holds": "One thing against a baseline, on a ground so flat that any change shows.",
+   "use": "A budget against its limit as one mark on an empty plain, a bank balance against zero, one run time against a personal best."
+  },
+  {
+   "part": "a thin layer of water that makes a mirror",
+   "holds": "A value paired with its twin, an object and its reflection.",
+   "use": "Planned against actual as an object and its reflection, income above and spending mirrored below, a before and after pair."
+  },
+  {
+   "part": "salt ridges that cut the crust into cells",
+   "holds": "Many similar cells separated by thin lines.",
+   "use": "A habit tracker as a grid of salt cells, a photo library by month, a seating plan."
+  }
+ ],
+ "look": "White salt crust under a hard blue sky, with a thin band of dark blue-grey hills on the horizon, bright and dry.",
+ "colours": [
+  {
+   "hex": "#CECCCF",
+   "share": "55%"
+  },
+  {
+   "hex": "#E4E3E5",
+   "share": "13%"
+  },
+  {
+   "hex": "#759DC9",
+   "share": "11%"
+  },
+  {
+   "hex": "#4E89C8",
+   "share": "10%"
+  },
+  {
+   "hex": "#365998",
+   "share": "5%"
+  },
+  {
+   "hex": "#ADABB0",
+   "share": "4%"
+  },
+  {
+   "hex": "#8E8A8E",
+   "share": "1%"
+  }
+ ],
+ "motion": "The surface stays still until rain covers it with a thin layer of dead calm water, so screens can stay almost motionless and change state with one slow fade.",
+ "fits": [
+  "minimal dashboards",
+  "focus and meditation apps",
+  "survey and mapping tools"
+ ],
+ "careful": "So much white with so little contrast makes a screen glare and hides structure, so add one dark anchor such as the line of hills.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Salar_Uyuni_au01.jpg",
+  "author": "Anouchka Unel",
+  "licence": "FAL"
+ },
+ "wikipedia": "Salar de Uyuni"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Chambered nautilus",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A shell that winds outward at a steady rate, dark above and light below, with pale tendrils around the head.",
+ "structures": [
+  {
+   "part": "an equiangular spiral shell",
+   "holds": "Values that grow by a steady ratio, winding out from a centre.",
+   "use": "Compound savings drawn as a spiral, a streak that winds outward, a year shown as a spiral calendar."
+  },
+  {
+   "part": "countershading, dark above and light below",
+   "holds": "One body split along a line into two opposing halves.",
+   "use": "Income above the line and spending below it, a before and after split, a two-sided gauge."
+  },
+  {
+   "part": "about 90 cirri around the head",
+   "holds": "Many thin equal items around a centre.",
+   "use": "A ring of equal shortcuts, a radial set of tags, a loader made of fine strands."
+  }
+ ],
+ "look": "Warm tan and cream shell with rust-brown stripes and a pearly face with brown spots, lit softly on black.",
+ "colours": [
+  {
+   "hex": "#040508",
+   "share": "47%"
+  },
+  {
+   "hex": "#494035",
+   "share": "11%"
+  },
+  {
+   "hex": "#3B3125",
+   "share": "10%"
+  },
+  {
+   "hex": "#605245",
+   "share": "9%"
+  },
+  {
+   "hex": "#776A65",
+   "share": "6%"
+  },
+  {
+   "hex": "#281F19",
+   "share": "5%"
+  },
+  {
+   "hex": "#C1ADA3",
+   "share": "4%"
+  },
+  {
+   "hex": "#B08360",
+   "share": "3%"
+  },
+  {
+   "hex": "#928A8E",
+   "share": "3%"
+  },
+  {
+   "hex": "#E9E6DF",
+   "share": "2%"
+  }
+ ],
+ "motion": "The shell grows as a spiral, so let growth wind outward at a constant rate.",
+ "fits": [
+  "finance growth charts",
+  "luxury and craft brands",
+  "museum and education sites"
+ ],
+ "careful": "The spiral and the pearl invite a golden ratio cliche and a luxury look, and this spiral is not a golden spiral.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius_(detail).jpg",
+  "author": "Hans Hillewaert",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Chambered nautilus"
+}

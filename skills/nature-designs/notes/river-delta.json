@@ -1,0 +1,79 @@
+{
+ "name": "River delta",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "One channel splits into many branches and spreads into a fan, a tree of parents and children drawn on a map.",
+ "structures": [
+  {
+   "part": "a river splitting into distributary channels",
+   "holds": "A tree of parents and children, with one trunk branching into many.",
+   "use": "An org chart as branching channels, one income splitting into many accounts, a site map that fans out from one entry page."
+  },
+  {
+   "part": "sediment supplied against sediment carried away",
+   "holds": "One thing set against a baseline, a gain balanced with a loss.",
+   "use": "Savings in against spending out as land that grows or shrinks, storage added against storage cleared, new subscribers against churn."
+  },
+  {
+   "part": "a fan built by repeated channel switching",
+   "holds": "A history of many changes built up into one shape.",
+   "use": "A year of activity as a fan filled in one lobe at a time, a travel history as routes spreading from one city, release history as branches added over time."
+  }
+ ],
+ "look": "Olive green land cut by violet and navy channels on a deep navy sea, with warm orange and yellow patches, bright false colour seen from above.",
+ "colours": [
+  {
+   "hex": "#050236",
+   "share": "22%"
+  },
+  {
+   "hex": "#676842",
+   "share": "16%"
+  },
+  {
+   "hex": "#504E3B",
+   "share": "14%"
+  },
+  {
+   "hex": "#BC9E5A",
+   "share": "10%"
+  },
+  {
+   "hex": "#7A8546",
+   "share": "10%"
+  },
+  {
+   "hex": "#AD7760",
+   "share": "8%"
+  },
+  {
+   "hex": "#353239",
+   "share": "7%"
+  },
+  {
+   "hex": "#C4C55A",
+   "share": "6%"
+  },
+  {
+   "hex": "#211360",
+   "share": "5%"
+  },
+  {
+   "hex": "#5D4399",
+   "share": "3%"
+  }
+ ],
+ "motion": "Channels build up slowly and then switch course when the river breaches a levee in a flood, so motion can be slow growth with a rare sudden redirect.",
+ "fits": [
+  "org and permission trees",
+  "money flow and budget tools",
+  "route and network maps"
+ ],
+ "careful": "The violet and lime false colour reads as a science tool, and thin channels vanish against the land at small sizes, so keep the palette to two tones.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg",
+  "author": "Landsat",
+  "licence": "Public domain"
+ },
+ "wikipedia": "River delta"
+}

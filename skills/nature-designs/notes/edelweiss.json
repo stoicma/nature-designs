@@ -1,0 +1,75 @@
+{
+ "name": "Edelweiss",
+ "kind": "plant",
+ "habitat": "Mountains",
+ "line": "A white woolly star with a yellow centre, built in layers of tiny hairs that shield it from cold and sun.",
+ "structures": [
+  {
+   "part": "a double star of white bracts",
+   "holds": "Parts of a whole arranged around one centre.",
+   "use": "A radial menu around one main action, a score with its sub-scores on petals, a profile card with a centre photo and ring of facts."
+  },
+  {
+   "part": "clustered yellow florets in the middle",
+   "holds": "Many small equal items packed into one small area.",
+   "use": "A grid of habit check-ins, a seed or tag cloud in one tight cluster, a loyalty card of stamps."
+  },
+  {
+   "part": "dense hairs over leaves and flowers",
+   "holds": "A soft protective layer over a delicate core.",
+   "use": "A frosted summary layer over sensitive data, a cover card that hides detail until opened, a warm blanket texture on a quiet header."
+  }
+ ],
+ "look": "Soft grey-white wool and pale yellow florets against near-black green shadow, in clear, bright, cool light.",
+ "colours": [
+  {
+   "hex": "#121612",
+   "share": "30%"
+  },
+  {
+   "hex": "#030403",
+   "share": "27%"
+  },
+  {
+   "hex": "#283327",
+   "share": "9%"
+  },
+  {
+   "hex": "#E3E3E3",
+   "share": "7%"
+  },
+  {
+   "hex": "#666C57",
+   "share": "6%"
+  },
+  {
+   "hex": "#858878",
+   "share": "6%"
+  },
+  {
+   "hex": "#494F41",
+   "share": "5%"
+  },
+  {
+   "hex": "#A9A795",
+   "share": "5%"
+  },
+  {
+   "hex": "#C6C5C0",
+   "share": "5%"
+  }
+ ],
+ "motion": "It blooms between July and September and is short-lived, so motion can be brief and seasonal, with a slow, soft reveal and no loud effects.",
+ "fits": [
+  "luxury and heritage brands",
+  "travel and alpine guides",
+  "calm journaling apps"
+ ],
+ "careful": "Its link with national symbols and folk gifts can pull a design towards kitsch, so keep the layout clean and the type modern.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alpen_Edelwei%C3%9F,_Leontopodium_alpinum_2.JPG",
+  "author": "Böhringer Friedrich",
+  "licence": "CC BY-SA 2.5"
+ },
+ "wikipedia": "Edelweiss"
+}

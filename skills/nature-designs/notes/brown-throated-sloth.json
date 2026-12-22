@@ -1,0 +1,79 @@
+{
+ "name": "Brown-throated sloth",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "It sleeps 15 to 18 hours a day, wakes mostly in the afternoon and comes down from the trees about once every eight days.",
+ "structures": [
+  {
+   "part": "15 to 18 hours of sleep a day",
+   "holds": "One part of a whole, with the larger part at rest.",
+   "use": "A day as one long band of rest and a short band of activity, screen time against rest, a battery that mostly sleeps."
+  },
+  {
+   "part": "active window from noon to six",
+   "holds": "A peak window within a 24 hour cycle.",
+   "use": "A clock face with one lit afternoon arc, a calendar of best hours to focus, a heat strip across the day."
+  },
+  {
+   "part": "one descent every eight days",
+   "holds": "One rare event that repeats at a long interval.",
+   "use": "A maintenance reminder every eight days, a plant watering countdown, a streak with long gaps."
+  }
+ ],
+ "look": "Grey-brown shaggy fur with a pale face and a dark eye stripe on a mossy trunk with orange lichen, in soft overcast light.",
+ "colours": [
+  {
+   "hex": "#465340",
+   "share": "16%"
+  },
+  {
+   "hex": "#303B2D",
+   "share": "15%"
+  },
+  {
+   "hex": "#5F6C56",
+   "share": "15%"
+  },
+  {
+   "hex": "#A59F94",
+   "share": "10%"
+  },
+  {
+   "hex": "#1B221A",
+   "share": "9%"
+  },
+  {
+   "hex": "#868277",
+   "share": "9%"
+  },
+  {
+   "hex": "#C0BDB8",
+   "share": "9%"
+  },
+  {
+   "hex": "#6E8F68",
+   "share": "7%"
+  },
+  {
+   "hex": "#E1E2DF",
+   "share": "5%"
+  },
+  {
+   "hex": "#8CB988",
+   "share": "4%"
+  }
+ ],
+ "motion": "It rests for most of the day and acts in brief spells, so motion should be slow, with long easing and long stillness.",
+ "fits": [
+  "sleep and rest trackers",
+  "meditation and calm apps",
+  "low-pressure habit tools"
+ ],
+ "careful": "Slow motion reads as lazy or broken, and a loading screen that moves like a sloth makes users think the app has frozen.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg",
+  "author": "Daniella Maraschiello",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Brown-throated sloth"
+}

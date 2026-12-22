@@ -1,0 +1,79 @@
+{
+ "name": "Swiss cheese plant",
+ "kind": "plant",
+ "habitat": "Jungle",
+ "line": "Leaves that start whole and gain holes as the plant ages, on a vine that creeps in the dark and then climbs toward the light.",
+ "structures": [
+  {
+   "part": "leaves gaining holes with age",
+   "holds": "One thing that changes form as time passes.",
+   "use": "Account maturity as a leaf that fills with holes, a project that shows progress as cut-outs, a plant care app that shows leaf age."
+  },
+  {
+   "part": "seedling that creeps, then climbs",
+   "holds": "A path that changes direction at a turning point.",
+   "use": "A goal chart with a before and after the breakthrough, onboarding that starts flat and then climbs, a growth curve with a clear bend."
+  },
+  {
+   "part": "aerial roots anchoring to a tree",
+   "holds": "Many items that attach to one parent.",
+   "use": "A dependency list, items attached to a parent record, tasks that hang from a project."
+  }
+ ],
+ "look": "Deep glossy green leaves with dark shadows against a pale cream wall, in bright sun with hard, dappled shade.",
+ "colours": [
+  {
+   "hex": "#FBFCF8",
+   "share": "14%"
+  },
+  {
+   "hex": "#243320",
+   "share": "12%"
+  },
+  {
+   "hex": "#364930",
+   "share": "12%"
+  },
+  {
+   "hex": "#4C6143",
+   "share": "12%"
+  },
+  {
+   "hex": "#657B5A",
+   "share": "11%"
+  },
+  {
+   "hex": "#86977D",
+   "share": "10%"
+  },
+  {
+   "hex": "#151D14",
+   "share": "9%"
+  },
+  {
+   "hex": "#AAB8A0",
+   "share": "9%"
+  },
+  {
+   "hex": "#D5DBC5",
+   "share": "8%"
+  },
+  {
+   "hex": "#7AA454",
+   "share": "2%"
+  }
+ ],
+ "motion": "The seedling crawls first and then climbs, so growth animations can start low and slow, then rise steadily once they find a support.",
+ "fits": [
+  "plant care apps",
+  "home and interior shops",
+  "onboarding and progress flows"
+ ],
+ "careful": "The cut-out leaf is a common decor motif, so it can make a serious product look like a lifestyle shop.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
+  "author": "unknown author",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Monstera deliciosa"
+}

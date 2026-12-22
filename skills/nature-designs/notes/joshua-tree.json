@@ -1,0 +1,75 @@
+{
+ "name": "Joshua tree",
+ "kind": "plant",
+ "habitat": "Savannah",
+ "line": "A trunk that forks only after it blooms and ends each branch in a spiky rosette of leaves shows how a tree of choices can grow in steps.",
+ "structures": [
+  {
+   "part": "branches that form after blooming",
+   "holds": "A tree that splits only after an event.",
+   "use": "A decision tree that opens a branch after each answer, a skill tree that unlocks branches after milestones, a settings menu that splits after sign-up."
+  },
+  {
+   "part": "a dense spiral of bayonet-shaped leaves at each tip",
+   "holds": "Many items fanned out around one point at the end of a branch.",
+   "use": "Icon fans at branch ends in a mind map, a cluster of tags at each category, a rating shown as a burst."
+  },
+  {
+   "part": "blooming that needs rain at the right time and a winter freeze",
+   "holds": "A checklist of conditions that must all be met before an event.",
+   "use": "A checkout that unlocks when all steps are done, a goal that triggers when two conditions are met, a benefits tracker with prerequisites."
+  }
+ ],
+ "look": "Dark green spiky rosettes with pale cream flower clusters on grey-brown shaggy bark, under a clear blue sky above dry straw-coloured scrub and orange sand.",
+ "colours": [
+  {
+   "hex": "#87A8D8",
+   "share": "25%"
+  },
+  {
+   "hex": "#63543C",
+   "share": "11%"
+  },
+  {
+   "hex": "#7B6B55",
+   "share": "11%"
+  },
+  {
+   "hex": "#C3DAEF",
+   "share": "11%"
+  },
+  {
+   "hex": "#988569",
+   "share": "10%"
+  },
+  {
+   "hex": "#4A3F31",
+   "share": "9%"
+  },
+  {
+   "hex": "#ABC5E5",
+   "share": "9%"
+  },
+  {
+   "hex": "#2F2924",
+   "share": "8%"
+  },
+  {
+   "hex": "#B8A181",
+   "share": "7%"
+  }
+ ],
+ "motion": "Seedlings grow about 7.6 cm a year at first and then 3.8 cm, and blooming depends on rain, so motion in an interface can be slow growth that eases off over time, with occasional blooms as rewards.",
+ "fits": [
+  "mind map and planning tools",
+  "travel and national park guides",
+  "outdoor brands"
+ ],
+ "careful": "Sharp bayonet leaves can read as hostile and the shaggy trunk looks messy, so keep the leaf points small and the branch structure clean.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_01.jpg",
+  "author": "Bernard Gagnon",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Yucca brevifolia"
+}

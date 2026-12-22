@@ -1,0 +1,71 @@
+{
+ "name": "Mandarin duck",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "A showy male beside a quiet female gives a design two looks of one thing, with a raised sail feather and a seasonal switch.",
+ "structures": [
+  {
+   "part": "elaborate males and subdued females",
+   "holds": "Two states of one thing, loud and quiet.",
+   "use": "A highlight and a default state of one card, premium and basic plan tiers, a profile with a public face and a plain mode."
+  },
+  {
+   "part": "two orange sail feathers on the back",
+   "holds": "One element that rises above a baseline.",
+   "use": "A marker above a bar, a peak as a raised fin, a personal best flag above a line chart."
+  },
+  {
+   "part": "an eclipse plumage after mating season",
+   "holds": "A seasonal switch between two looks.",
+   "use": "A theme that changes with the season, a status that changes after an event, a yearly summary screen."
+  }
+ ],
+ "look": "The male carries copper-orange, white and teal-green beside a plain grey-brown female, on wet grey rock in soft light over dark olive water.",
+ "colours": [
+  {
+   "hex": "#4E483A",
+   "share": "63%"
+  },
+  {
+   "hex": "#7E797E",
+   "share": "10%"
+  },
+  {
+   "hex": "#696164",
+   "share": "9%"
+  },
+  {
+   "hex": "#989398",
+   "share": "7%"
+  },
+  {
+   "hex": "#C1B5B2",
+   "share": "4%"
+  },
+  {
+   "hex": "#E6E6EC",
+   "share": "4%"
+  },
+  {
+   "hex": "#AF6D51",
+   "share": "2%"
+  },
+  {
+   "hex": "#261D1D",
+   "share": "2%"
+  }
+ ],
+ "motion": "The male changes plumage after the mating season, so state changes suit a slow fade between two looks.",
+ "fits": [
+  "dating and pairing apps",
+  "fashion and beauty shops",
+  "plan tier comparisons"
+ ],
+ "careful": "The male's many colours in one place read as decoration on a serious product, so pick one or two of them for accents.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pair_of_mandarin_ducks.jpg",
+  "author": "Francis C. Franklin",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Mandarin duck"
+}

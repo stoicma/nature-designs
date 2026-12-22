@@ -1,0 +1,75 @@
+{
+ "name": "Banyan",
+ "kind": "plant",
+ "habitat": "Jungle",
+ "line": "Prop roots grow into new trunks that link back to the first, so one tree spreads out as a connected grove, a model for networks that grow outward.",
+ "structures": [
+  {
+   "part": "aerial prop roots that become trunks",
+   "holds": "A tree of parent and child nodes where every new node stays linked to the root.",
+   "use": "An org chart where each new team links back to the head, a file tree of branches, a referral tree that grows from one first user."
+  },
+  {
+   "part": "2,880 supplementary trunks on one tree",
+   "holds": "A long-running count of parts added over the years.",
+   "use": "A growth log of members added over years, a changelog of added modules, a map count of locations opened."
+  },
+  {
+   "part": "a hollow central core left after the host tree dies",
+   "holds": "A shell around an empty centre that gives shelter.",
+   "use": "A modal that frames a calm space, a profile frame around a photo, a reading layout with content around a clear centre."
+  }
+ ],
+ "look": "Grey-brown trunks and hanging roots in layers, with green leaves and low green shrubs, a red-brown path and warm light falling in through gaps in the canopy.",
+ "colours": [
+  {
+   "hex": "#343020",
+   "share": "18%"
+  },
+  {
+   "hex": "#43422C",
+   "share": "16%"
+  },
+  {
+   "hex": "#575540",
+   "share": "15%"
+  },
+  {
+   "hex": "#696956",
+   "share": "15%"
+  },
+  {
+   "hex": "#232016",
+   "share": "12%"
+  },
+  {
+   "hex": "#7D7E6E",
+   "share": "11%"
+  },
+  {
+   "hex": "#979A91",
+   "share": "6%"
+  },
+  {
+   "hex": "#BDC0BC",
+   "share": "4%"
+  },
+  {
+   "hex": "#F3F3F0",
+   "share": "4%"
+  }
+ ],
+ "motion": "It spreads outward slowly, adding trunks over many years, so motion in an interface can be slow outward growth, with new branches that drop down and root in place.",
+ "fits": [
+  "network and org charts",
+  "knowledge bases and wikis",
+  "community platforms"
+ ],
+ "careful": "Many vertical lines and hanging roots can turn a page into noise and hide the way through, so keep one clear route like the footpath and limit the visible branches.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Big_Banyan_Tree_at_Bangalore.jpg",
+  "author": "Kiran Gopi",
+  "licence": "CC BY-SA 2.5 in"
+ },
+ "wikipedia": "Banyan"
+}

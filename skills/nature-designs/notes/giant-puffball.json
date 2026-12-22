@@ -1,0 +1,79 @@
+{
+ "name": "Giant puffball",
+ "kind": "fungus",
+ "habitat": "Fields",
+ "line": "One smooth dome holds trillions of spores, grows in weeks and decays fast, which gives a design a single container for a huge count.",
+ "structures": [
+  {
+   "part": "all spores held inside one body",
+   "holds": "A large count of items hidden inside one container.",
+   "use": "A folder card with the count of files inside, a jar of unread messages, a storage dial."
+  },
+  {
+   "part": "growth within a few weeks, then rot",
+   "holds": "A curve that rises fast and then falls.",
+   "use": "A campaign's reach curve, a launch spike and decay, a milestone timeline."
+  },
+  {
+   "part": "white inside when young, greenish brown when mature",
+   "holds": "Ordered stages shown by one changing colour.",
+   "use": "A freshness label in a fridge app, task age shown by colour, a ripeness gauge."
+  }
+ ],
+ "look": "Matte white dome on a ground of brown fallen leaves and bark, with a yellow handheld device for scale, in flat, even light.",
+ "colours": [
+  {
+   "hex": "#E5E9E8",
+   "share": "17%"
+  },
+  {
+   "hex": "#2A201D",
+   "share": "16%"
+  },
+  {
+   "hex": "#3E302B",
+   "share": "15%"
+  },
+  {
+   "hex": "#140E0E",
+   "share": "14%"
+  },
+  {
+   "hex": "#54443A",
+   "share": "11%"
+  },
+  {
+   "hex": "#C5CCCD",
+   "share": "8%"
+  },
+  {
+   "hex": "#6F5B4B",
+   "share": "8%"
+  },
+  {
+   "hex": "#9FA6A7",
+   "share": "5%"
+  },
+  {
+   "hex": "#877D70",
+   "share": "4%"
+  },
+  {
+   "hex": "#DCB64D",
+   "share": "1%"
+  }
+ ],
+ "motion": "It grows within a few weeks and soon decomposes, so use a steady swell then a fast, plain fade with no bounce.",
+ "fits": [
+  "storage and file tools",
+  "food and fridge apps",
+  "growth and scale metrics"
+ ],
+ "careful": "A large plain white shape looks empty with nothing next to it for scale, and decay cues can signal unsafe food.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Giant_Puffball.jpg",
+  "author": "The original uploader was Sulfur",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Calvatia gigantea"
+}

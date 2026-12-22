@@ -1,0 +1,79 @@
+{
+ "name": "Andean condor",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A black bird with a white collar and silver wing bands gives a design a strong dark base with a few bright lines.",
+ "structures": [
+  {
+   "part": "the widest wing surface of any bird",
+   "holds": "One very large span against a small body.",
+   "use": "A hero banner that spans the full screen, a wide timeline across a small card, a big chart header over a small label."
+  },
+  {
+   "part": "a lifespan of over 70 years",
+   "holds": "A very long path in time with early and late stages.",
+   "use": "A life timeline, a long-term pension view, a family history scroll."
+  },
+  {
+   "part": "a white ruff at the neck and white wing bands",
+   "holds": "A few light marks that appear after a first stage.",
+   "use": "A badge unlocked after a first milestone, a level mark on an avatar, a stripe system on a status card."
+  }
+ ],
+ "look": "Black plumage with a white collar and pale silver wing bands over a dusty rose-grey head, on brown ground and fallen leaves, in soft muted light.",
+ "colours": [
+  {
+   "hex": "#6E604F",
+   "share": "24%"
+  },
+  {
+   "hex": "#5F5240",
+   "share": "20%"
+  },
+  {
+   "hex": "#7E7264",
+   "share": "14%"
+  },
+  {
+   "hex": "#4A402E",
+   "share": "12%"
+  },
+  {
+   "hex": "#8A8786",
+   "share": "7%"
+  },
+  {
+   "hex": "#2E333B",
+   "share": "7%"
+  },
+  {
+   "hex": "#A0A2A3",
+   "share": "6%"
+  },
+  {
+   "hex": "#444E5D",
+   "share": "6%"
+  },
+  {
+   "hex": "#1C1B1B",
+   "share": "5%"
+  },
+  {
+   "hex": "#D1DAE4",
+   "share": "1%"
+  }
+ ],
+ "motion": "It is the largest flying land bird by weight and wingspan, so motion can be broad and heavy, with slow starts, long glides and a late settle.",
+ "fits": [
+  "heritage and national brands",
+  "finance and legacy planning",
+  "travel and expedition sites"
+ ],
+ "careful": "A bald red head on a scavenger can look harsh or morbid, so keep it out of the frame and use the collar and wing bands.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:AndeanCondorMale.jpg",
+  "author": "Greg Hume",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Andean condor"
+}

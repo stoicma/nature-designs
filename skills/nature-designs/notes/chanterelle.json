@@ -1,0 +1,79 @@
+{
+ "name": "Chanterelle",
+ "kind": "fungus",
+ "habitat": "Forest",
+ "line": "Wavy yellow funnels with a June to December season give a design one warm colour, a scale from light to dark and a calendar window.",
+ "structures": [
+  {
+   "part": "a season from June to December",
+   "holds": "A span of months on a calendar.",
+   "use": "A seasonal availability bar, a booking window as a span of months, a harvest calendar for a food app."
+  },
+  {
+   "part": "colour from yellow to dark yellow",
+   "holds": "One scale from light to dark.",
+   "use": "A heat scale in one hue, a ripeness or intensity meter, a sequential colour ramp for a chart."
+  },
+  {
+   "part": "red spots where it is damaged",
+   "holds": "One mark that signals a change in state.",
+   "use": "A bruise-like dot on a card, an unsaved-change marker, a flagged item among clean ones."
+  }
+ ],
+ "look": "Golden yellow-orange caps against dark brown leaf litter and green fern, in soft forest light.",
+ "colours": [
+  {
+   "hex": "#120F0B",
+   "share": "24%"
+  },
+  {
+   "hex": "#34251E",
+   "share": "15%"
+  },
+  {
+   "hex": "#F7BB4E",
+   "share": "13%"
+  },
+  {
+   "hex": "#593F33",
+   "share": "12%"
+  },
+  {
+   "hex": "#FDDB66",
+   "share": "9%"
+  },
+  {
+   "hex": "#E4982E",
+   "share": "8%"
+  },
+  {
+   "hex": "#C96D14",
+   "share": "5%"
+  },
+  {
+   "hex": "#8E6B6E",
+   "share": "5%"
+  },
+  {
+   "hex": "#86451E",
+   "share": "4%"
+  },
+  {
+   "hex": "#6C7E3B",
+   "share": "4%"
+  }
+ ],
+ "motion": "Red spots appear where the cap is damaged, so a mark can appear on contact and stay.",
+ "fits": [
+  "food and recipe apps",
+  "seasonal produce guides",
+  "foraging and outdoor tools"
+ ],
+ "careful": "It can be confused with a poisonous species, so a food guide that borrows it should never imply an identification.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Chanterelle_Cantharellus_cibarius.jpg",
+  "author": "unknown author",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Cantharellus cibarius"
+}

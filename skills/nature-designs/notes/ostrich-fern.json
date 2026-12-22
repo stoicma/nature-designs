@@ -1,0 +1,75 @@
+{
+ "name": "Ostrich fern",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "Tall green plumes and short brown spore fronds give a design two types of one thing and a curled shoot that unrolls.",
+ "structures": [
+  {
+   "part": "tall green and short brown fronds",
+   "holds": "Two types of one thing side by side.",
+   "use": "Free and paid items on one list, active and archived records, a two-column layout with a tall and a short column."
+  },
+  {
+   "part": "plume-shaped fronds that taper at both ends",
+   "holds": "A shape that rises, peaks and closes.",
+   "use": "A feather-like chart of counts that rise then fall, a distribution curve, a tapered progress shape."
+  },
+  {
+   "part": "a young shoot curled in a coil",
+   "holds": "A spiral that unrolls in order.",
+   "use": "A step-by-step reveal that unrolls, an onboarding that uncurls, a timeline that opens from a coil."
+  }
+ ],
+ "look": "Bright fresh green curled shoots with fine leaflets over a soft brown and green blur, in gentle spring light.",
+ "colours": [
+  {
+   "hex": "#47611E",
+   "share": "20%"
+  },
+  {
+   "hex": "#61792B",
+   "share": "16%"
+  },
+  {
+   "hex": "#3D4A16",
+   "share": "14%"
+  },
+  {
+   "hex": "#7C9541",
+   "share": "12%"
+  },
+  {
+   "hex": "#363211",
+   "share": "10%"
+  },
+  {
+   "hex": "#99835B",
+   "share": "8%"
+  },
+  {
+   "hex": "#735E38",
+   "share": "8%"
+  },
+  {
+   "hex": "#ADB27D",
+   "share": "8%"
+  },
+  {
+   "hex": "#191306",
+   "share": "4%"
+  }
+ ],
+ "motion": "Young fronds start curled tight, so a reveal can be a slow unrolling from a coil.",
+ "fits": [
+  "onboarding and tutorial flows",
+  "gardening apps",
+  "seasonal planning tools"
+ ],
+ "careful": "Fresh bright green with a spiral can look like a generic organic brand, so pair it with firm type and a neutral base.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Matteuccia_struthiopteris_fiddleheads.jpg",
+  "author": "The Cosmonaut",
+  "licence": "CC BY-SA 2.5 ca"
+ },
+ "wikipedia": "Matteuccia"
+}

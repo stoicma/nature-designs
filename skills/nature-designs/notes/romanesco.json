@@ -1,0 +1,79 @@
+{
+ "name": "Romanesco",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "Buds made of smaller buds in spirals give a design nested levels, spiral order and one pattern at every zoom.",
+ "structures": [
+  {
+   "part": "buds made of smaller buds",
+   "holds": "A tree of parents and children, nested.",
+   "use": "A folder tree as nested cones, a company split into teams and sub-teams, a category with sub-categories and items."
+  },
+  {
+   "part": "logarithmic spiral of buds",
+   "holds": "A sequence wound around a centre.",
+   "use": "A year as a spiral from January outwards, a playlist in spiral order, top items largest at the centre."
+  },
+  {
+   "part": "same pattern at every size until it ends",
+   "holds": "One pattern seen at several zoom levels.",
+   "use": "Year, month and day views of one activity chart, a map zoom, a zoomable org chart."
+  }
+ ],
+ "look": "Chartreuse bud cones on a grey-blue gradient that fades to white, cool, in soft studio light with one acid green accent.",
+ "colours": [
+  {
+   "hex": "#576569",
+   "share": "34%"
+  },
+  {
+   "hex": "#A1B32F",
+   "share": "13%"
+  },
+  {
+   "hex": "#C4D44C",
+   "share": "11%"
+  },
+  {
+   "hex": "#DCE3E8",
+   "share": "9%"
+  },
+  {
+   "hex": "#7E901E",
+   "share": "9%"
+  },
+  {
+   "hex": "#BDC6CB",
+   "share": "6%"
+  },
+  {
+   "hex": "#738085",
+   "share": "5%"
+  },
+  {
+   "hex": "#536711",
+   "share": "5%"
+  },
+  {
+   "hex": "#96A2A8",
+   "share": "4%"
+  },
+  {
+   "hex": "#1F2F09",
+   "share": "2%"
+  }
+ ],
+ "motion": "Each bud repeats the same pattern at a smaller size, so stage an animation where each level repeats the same motion a little smaller and a little later.",
+ "fits": [
+  "data and org structure tools",
+  "food and recipe sites",
+  "design and maths education"
+ ],
+ "careful": "The dense repeating texture is tiring at full screen size, and acid green is hard to read as text, so keep it for graphics.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_(Brassica_oleracea).jpg",
+  "author": "Ivar Leidus",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Romanesco broccoli"
+}

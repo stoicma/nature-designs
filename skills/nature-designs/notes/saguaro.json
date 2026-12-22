@@ -1,0 +1,79 @@
+{
+ "name": "Saguaro",
+ "kind": "plant",
+ "habitat": "Savannah",
+ "line": "A tall green column with arms that grow late, that swells as it stores rain and uses it slowly.",
+ "structures": [
+  {
+   "part": "a trunk that swells with stored rain",
+   "holds": "One container that fills and drains slowly.",
+   "use": "A water or battery fill level, a savings pot that fills, a budget reserve with slow draw-down."
+  },
+  {
+   "part": "arms that start after 75 to 100 years",
+   "holds": "A growth history with branches added over time.",
+   "use": "A career or learning map with branches added late, a skill tree, a family tree that gains branches."
+  },
+  {
+   "part": "growth speed depends on rain",
+   "holds": "A rate that changes with a condition.",
+   "use": "A growth chart linked to input, income against investment, progress that speeds up with effort."
+  }
+ ],
+ "look": "Soft green ribbed columns against a deep, bright blue sky and warm brown rock, clear, hard desert sun.",
+ "colours": [
+  {
+   "hex": "#466DBB",
+   "share": "17%"
+  },
+  {
+   "hex": "#5885CA",
+   "share": "16%"
+  },
+  {
+   "hex": "#9C976C",
+   "share": "13%"
+  },
+  {
+   "hex": "#888158",
+   "share": "11%"
+  },
+  {
+   "hex": "#76A0DB",
+   "share": "11%"
+  },
+  {
+   "hex": "#B3AF83",
+   "share": "9%"
+  },
+  {
+   "hex": "#6E694B",
+   "share": "7%"
+  },
+  {
+   "hex": "#CCCD9F",
+   "share": "5%"
+  },
+  {
+   "hex": "#504D3B",
+   "share": "5%"
+  },
+  {
+   "hex": "#2C2E28",
+   "share": "4%"
+  }
+ ],
+ "motion": "It expands visibly as it takes in water and then uses it slowly, so use a quick fill and a very slow drain.",
+ "fits": [
+  "water and hydration trackers",
+  "savings and reserve apps",
+  "long-term growth tools"
+ ],
+ "careful": "The cactus and desert tone point to the American south west and can feel like a cliche.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Arizona_during_November_(58).jpg",
+  "author": "WClarke",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Saguaro"
+}

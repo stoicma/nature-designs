@@ -1,0 +1,79 @@
+{
+ "name": "Geyser",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Water heats underground, pressure builds and a column of steam and water bursts out at intervals, a model for waiting, build-up and release.",
+ "structures": [
+  {
+   "part": "heat, water and a plumbing system in the rock",
+   "holds": "Three required conditions that must all be present before anything happens.",
+   "use": "A checklist that unlocks a feature only when all three items are done, a loan form with three required checks, a launch gate with three sign-offs."
+  },
+  {
+   "part": "intermittent eruptions",
+   "holds": "A repeating event with quiet gaps between bursts.",
+   "use": "A usage chart with spikes, a notification digest that arrives in bursts, a sales feed that pulses at peak hours."
+  },
+  {
+   "part": "silica deposits that coat the vent as geyserite",
+   "holds": "A slow layering that builds a record over time and can change how the system works.",
+   "use": "An audit log that builds up layer by layer, a cache that grows and slows a system, a ring chart of past activity."
+  }
+ ],
+ "look": "A white plume of steam and spray against a deep clear blue sky, rising from a pale mineral crust, with dark green hills and trees behind.",
+ "colours": [
+  {
+   "hex": "#0173B4",
+   "share": "25%"
+  },
+  {
+   "hex": "#1D8CC6",
+   "share": "17%"
+  },
+  {
+   "hex": "#B1B0B3",
+   "share": "15%"
+  },
+  {
+   "hex": "#8B93A0",
+   "share": "13%"
+  },
+  {
+   "hex": "#67A9CD",
+   "share": "10%"
+  },
+  {
+   "hex": "#D6D0CA",
+   "share": "5%"
+  },
+  {
+   "hex": "#605529",
+   "share": "5%"
+  },
+  {
+   "hex": "#7E7568",
+   "share": "4%"
+  },
+  {
+   "hex": "#292E32",
+   "share": "3%"
+  },
+  {
+   "hex": "#4A4F56",
+   "share": "3%"
+  }
+ ],
+ "motion": "Pressure builds out of sight and the water bursts out all at once, so motion in an interface can be a long quiet build and then a fast rising burst that settles back down.",
+ "fits": [
+  "monitoring and alert tools",
+  "launch and event pages",
+  "energy and utility dashboards"
+ ],
+ "careful": "A bright burst can feel like an alarm or an error, so use it only for the one key moment and keep the rest of the screen quiet.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Old_Faithful_Geyser_--_2022_--_2599.jpg",
+  "author": "Dietmar Rabich",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Geyser"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Geode",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A plain rough stone that hides a hollow lined with crystals shows how a plain surface can hold a hidden, layered reward.",
+ "structures": [
+  {
+   "part": "a rough shell around a hollow",
+   "holds": "A hidden space inside a plain container, revealed on opening.",
+   "use": "A card that opens to show detail, an unboxing reveal for a gift, a locked section that opens on a tap."
+  },
+  {
+   "part": "crystals deposited slowly on the inner surface",
+   "holds": "A layer built up slowly from the outside in, one deposit at a time.",
+   "use": "A progress ring that fills from the edge, a streak counter built up day by day, a savings pot that fills in layers."
+  },
+  {
+   "part": "bands of agate that record changes in the solution",
+   "holds": "Stripes in order of time, each band a period with its own colour.",
+   "use": "A stacked timeline with one colour per period, a year in review drawn as stripes, a layer chart with one band per source."
+  }
+ ],
+ "look": "A cut face shows white and clear crystals inside a rim of cream and brown bands, while the outer shell is rough tan with rust patches.",
+ "colours": [
+  {
+   "hex": "#FFFFFF",
+   "share": "45%"
+  },
+  {
+   "hex": "#83715A",
+   "share": "9%"
+  },
+  {
+   "hex": "#958269",
+   "share": "8%"
+  },
+  {
+   "hex": "#5C4938",
+   "share": "8%"
+  },
+  {
+   "hex": "#715D47",
+   "share": "7%"
+  },
+  {
+   "hex": "#AA9579",
+   "share": "7%"
+  },
+  {
+   "hex": "#48382C",
+   "share": "6%"
+  },
+  {
+   "hex": "#BEAA8B",
+   "share": "6%"
+  },
+  {
+   "hex": "#2E2118",
+   "share": "3%"
+  },
+  {
+   "hex": "#CEC5B2",
+   "share": "2%"
+  }
+ ],
+ "motion": "Crystals form by a slow feed of minerals over a long time, so motion in an interface can be a slow build-up from the edge inward, with one clean reveal when the stone opens.",
+ "fits": [
+  "gem and mineral shops",
+  "reveal and reward features",
+  "history and archive tools"
+ ],
+ "careful": "A dull rough outside hides the value and dyed neon blues and pinks look fake, so show the cut face first and keep the natural cream and brown palette.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Geode_inside_outside.jpg",
+  "author": "Manfred Heyde",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Geode"
+}

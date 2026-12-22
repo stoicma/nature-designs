@@ -1,0 +1,79 @@
+{
+ "name": "Jaguar",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A gold coat of rosettes that turn into solid spots, stripes and bands along one body, made for stalking in dappled light.",
+ "structures": [
+  {
+   "part": "rosettes with dots inside",
+   "holds": "Many marks of one form, each slightly different.",
+   "use": "A habit grid where each day is a rosette, a photo library as a spotted pattern, a transaction history as marks."
+  },
+  {
+   "part": "spots that merge into tail bands",
+   "holds": "One path that changes character from one end to the other.",
+   "use": "A project timeline from small tasks to solid phases, a route with changing terrain, a long page whose texture shifts."
+  },
+  {
+   "part": "larger bodies further south",
+   "holds": "One measure compared across places in order along a line.",
+   "use": "Average weight by region along a strip map, price by city from north to south, a sensor reading along a route."
+  }
+ ],
+ "look": "A tan and gold coat with black rosettes on a reddish-brown log, against layered leaf green in bright dappled daylight.",
+ "colours": [
+  {
+   "hex": "#140704",
+   "share": "17%"
+  },
+  {
+   "hex": "#381A0F",
+   "share": "12%"
+  },
+  {
+   "hex": "#B09B70",
+   "share": "10%"
+  },
+  {
+   "hex": "#662E19",
+   "share": "10%"
+  },
+  {
+   "hex": "#8A502C",
+   "share": "10%"
+  },
+  {
+   "hex": "#5C562B",
+   "share": "10%"
+  },
+  {
+   "hex": "#7B7849",
+   "share": "9%"
+  },
+  {
+   "hex": "#AC7442",
+   "share": "9%"
+  },
+  {
+   "hex": "#41381B",
+   "share": "9%"
+  },
+  {
+   "hex": "#E0C393",
+   "share": "4%"
+  }
+ ],
+ "motion": "It is a stalk-and-ambush hunter, so motion can build slowly and quietly, then finish with one fast, decisive move.",
+ "fits": [
+  "sports and outdoor brands",
+  "security and monitoring tools",
+  "wildlife and conservation sites"
+ ],
+ "careful": "A full-size rosette pattern makes text hard to read, and the direct stare of a large cat can feel aggressive.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg",
+  "author": "USFWS",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Jaguar"
+}

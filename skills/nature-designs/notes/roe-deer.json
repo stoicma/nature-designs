@@ -1,0 +1,79 @@
+{
+ "name": "Roe deer",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "Safe forest by day, open ground at dusk and antlers that regrow at once give a design two zones and a fast reset.",
+ "structures": [
+  {
+   "part": "forest by day, open ground at night",
+   "holds": "Two zones, one safe and one exposed.",
+   "use": "A privacy setting split into a safe zone and a public zone, a risk map, a security level view."
+  },
+  {
+   "part": "antlers with two or three points",
+   "holds": "A small tree of one stem and a few branches.",
+   "use": "A short branching menu, a decision tree with two or three options, a simple family tree."
+  },
+  {
+   "part": "antlers that regrow almost at once",
+   "holds": "A cycle that restarts straight away.",
+   "use": "A weekly goal that resets at once, a renewable plan, a loop of training blocks."
+  }
+ ],
+ "look": "A grey-brown coat on bright green grass and mixed foliage with red and yellow leaves, in sharp direct sunlight.",
+ "colours": [
+  {
+   "hex": "#535841",
+   "share": "15%"
+  },
+  {
+   "hex": "#716A61",
+   "share": "12%"
+  },
+  {
+   "hex": "#8D8577",
+   "share": "12%"
+  },
+  {
+   "hex": "#69743F",
+   "share": "11%"
+  },
+  {
+   "hex": "#A4B851",
+   "share": "11%"
+  },
+  {
+   "hex": "#89944A",
+   "share": "10%"
+  },
+  {
+   "hex": "#3E403B",
+   "share": "10%"
+  },
+  {
+   "hex": "#A6A68A",
+   "share": "8%"
+  },
+  {
+   "hex": "#20212B",
+   "share": "6%"
+  },
+  {
+   "hex": "#CDCDA8",
+   "share": "4%"
+  }
+ ],
+ "motion": "Antlers regrow almost straight after they are shed, so a reset should return fast, with no long empty state.",
+ "fits": [
+  "privacy and security tools",
+  "schedule and routine apps",
+  "nature and garden guides"
+ ],
+ "careful": "A grey-brown animal makes a dull ground colour, so add contrast for buttons and charts.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Roe_deer_(Capreolus_capreolus)_young_male_Cumnor.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Roe deer"
+}

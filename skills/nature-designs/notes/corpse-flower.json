@@ -1,0 +1,75 @@
+{
+ "name": "Corpse flower",
+ "kind": "plant",
+ "habitat": "Jungle",
+ "line": "A hidden thread-like body that shows itself only as one huge red flower, up to a metre wide.",
+ "structures": [
+  {
+   "part": "threads hidden inside a host vine",
+   "holds": "A large hidden mass that shows itself only once.",
+   "use": "A dormant account that appears only at the event, a hidden cost that surfaces on one date, an annual report that arrives once."
+  },
+  {
+   "part": "record bud and bloom sizes",
+   "holds": "One extreme value next to the usual range.",
+   "use": "A record stat against the average, a largest order highlighted in a list, a personal best against typical results."
+  },
+  {
+   "part": "five spotted lobes around a ring",
+   "holds": "Equal parts arranged around one centre.",
+   "use": "A five-part score wheel with the key figure in the centre, a team around a goal, a radial of categories."
+  }
+ ],
+ "look": "Deep red-brown petals with pale cream spots on dark brown soil and forest litter, in flat, dim light.",
+ "colours": [
+  {
+   "hex": "#AC3539",
+   "share": "18%"
+  },
+  {
+   "hex": "#6A6059",
+   "share": "14%"
+  },
+  {
+   "hex": "#4F443F",
+   "share": "13%"
+  },
+  {
+   "hex": "#857E72",
+   "share": "12%"
+  },
+  {
+   "hex": "#D07573",
+   "share": "11%"
+  },
+  {
+   "hex": "#342A24",
+   "share": "11%"
+  },
+  {
+   "hex": "#140E0B",
+   "share": "10%"
+  },
+  {
+   "hex": "#96A78D",
+   "share": "7%"
+  },
+  {
+   "hex": "#DBC7B7",
+   "share": "6%"
+  }
+ ],
+ "motion": "It stays hidden until it is ready to flower, then opens, so a long quiet wait followed by one clear opening works better than steady change.",
+ "fits": [
+  "limited release shops",
+  "science and nature publishers",
+  "launch and reveal pages"
+ ],
+ "careful": "The meat-red colour and the smell of rotting flesh can make a product feel unpleasant or medical, so use it only with clear intent.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Rafflesia_arnoldii,_Sumatra.jpg",
+  "author": "LukeTriton",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Rafflesia arnoldii"
+}

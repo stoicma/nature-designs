@@ -1,0 +1,59 @@
+{
+ "name": "Glowing mushroom",
+ "kind": "fungus",
+ "habitat": "Jungle",
+ "line": "Pale green light from caps and gills on a black ground, while the stems stay dark.",
+ "structures": [
+  {
+   "part": "glowing caps and gills, dark stems",
+   "holds": "Some items lit and the rest left dark.",
+   "use": "A dark dashboard where only active items glow, a map of lit points on black, a status grid where on items shine."
+  },
+  {
+   "part": "thin gills radiating from the centre",
+   "holds": "Many equal rays from one centre.",
+   "use": "A radial chart of a day, a clock of habits, a fan of sessions."
+  },
+  {
+   "part": "caps on stems of different heights",
+   "holds": "Many small items standing at different heights.",
+   "use": "A set of readings as caps on stalks, a lollipop chart, a team workload shown as mushrooms."
+  }
+ ],
+ "look": "Pale green light on pitch black, with brightly glowing caps and darker ribs, dark and still.",
+ "colours": [
+  {
+   "hex": "#020202",
+   "share": "70%"
+  },
+  {
+   "hex": "#11801B",
+   "share": "15%"
+  },
+  {
+   "hex": "#0B360F",
+   "share": "6%"
+  },
+  {
+   "hex": "#0D4F11",
+   "share": "5%"
+  },
+  {
+   "hex": "#169A24",
+   "share": "4%"
+  }
+ ],
+ "motion": "The glow is steady and soft, so it suits a slow fade in and a long hold with no flicker.",
+ "fits": [
+  "dark mode and night apps",
+  "music and nightlife sites",
+  "sleep and night routine tools"
+ ],
+ "careful": "Neon green on black can look like a hacker terminal or a toy, and a faint glow is too weak for body text.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Mycena_chlorophos.jpg",
+  "author": "self",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Mycena chlorophos"
+}

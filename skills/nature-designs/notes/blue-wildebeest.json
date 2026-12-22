@@ -1,0 +1,75 @@
+{
+ "name": "Blue wildebeest",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "A herd that moves as one on a long migration, timed to the rain and the new grass.",
+ "structures": [
+  {
+   "part": "a long yearly migration timed to rain",
+   "holds": "A path that follows a cycle through the year.",
+   "use": "A seasonal route on a map, a year view of a trip, a delivery path timed to a weather forecast."
+  },
+  {
+   "part": "herds in loose aggregations",
+   "holds": "Many members who move together without fixed positions.",
+   "use": "A live map of many moving points, a crowd flow chart, a swarm of users as dots."
+  },
+  {
+   "part": "calf with its mother for 8 months, then a juvenile herd",
+   "holds": "A short staged path with a clear handoff.",
+   "use": "An onboarding that hands over after eight steps, a mentoring stage tracker, a child-to-teen account upgrade."
+  }
+ ],
+ "look": "Slate brown and grey body with dark mane against dry yellow-green grass, soft, even daylight.",
+ "colours": [
+  {
+   "hex": "#D7BD92",
+   "share": "18%"
+  },
+  {
+   "hex": "#C2A779",
+   "share": "17%"
+  },
+  {
+   "hex": "#AB9165",
+   "share": "13%"
+  },
+  {
+   "hex": "#EBD4B6",
+   "share": "11%"
+  },
+  {
+   "hex": "#533A2C",
+   "share": "11%"
+  },
+  {
+   "hex": "#B5A092",
+   "share": "9%"
+  },
+  {
+   "hex": "#927967",
+   "share": "8%"
+  },
+  {
+   "hex": "#6F584E",
+   "share": "8%"
+  },
+  {
+   "hex": "#2D1F18",
+   "share": "5%"
+  }
+ ],
+ "motion": "It moves in loose herds and is a fast, wary runner, so use steady drift for most things and a quick unified move when alerted.",
+ "fits": [
+  "travel and route planners",
+  "logistics and fleet maps",
+  "seasonal planning tools"
+ ],
+ "careful": "Muted earth tones and a heavy face feel dull, so add one clear accent for actions.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Wildebeest,_Ngorongoro.jpg",
+  "author": "Muhammad Mahdi Karim",
+  "licence": "GFDL 1.2"
+ },
+ "wikipedia": "Blue wildebeest"
+}

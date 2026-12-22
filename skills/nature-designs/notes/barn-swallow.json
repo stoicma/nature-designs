@@ -1,0 +1,75 @@
+{
+ "name": "Barn swallow",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "A yearly round trip, a nest built from mud pellets and separate alarm calls give a design clear cycles and distinct alerts.",
+ "structures": [
+  {
+   "part": "yearly migration between breeding and winter ranges",
+   "holds": "A round trip between two places over a year.",
+   "use": "A commute or trip as an arc between two points, a seasonal sales rhythm, a travel year on a map."
+  },
+  {
+   "part": "nest built from mud pellets",
+   "holds": "A whole built up from many small equal pieces.",
+   "use": "A savings goal built pellet by pellet, a build progress bar made of small blobs, a streak made of daily pieces."
+  },
+  {
+   "part": "separate alarm calls by predator",
+   "holds": "A small set of categories, each with its own signal.",
+   "use": "Notification types with their own sound and colour, a severity legend, alert filters."
+  }
+ ],
+ "look": "Glossy steel-blue back, rust-orange face and cream chest on a soft green-gold grass blur above pale dry earth, in warm early sunlight.",
+ "colours": [
+  {
+   "hex": "#AE9B7C",
+   "share": "27%"
+  },
+  {
+   "hex": "#BFAA90",
+   "share": "17%"
+  },
+  {
+   "hex": "#98965C",
+   "share": "16%"
+  },
+  {
+   "hex": "#838746",
+   "share": "16%"
+  },
+  {
+   "hex": "#707539",
+   "share": "7%"
+  },
+  {
+   "hex": "#201C1F",
+   "share": "6%"
+  },
+  {
+   "hex": "#94826A",
+   "share": "4%"
+  },
+  {
+   "hex": "#39373B",
+   "share": "3%"
+  },
+  {
+   "hex": "#635750",
+   "share": "3%"
+  }
+ ],
+ "motion": "It feeds in flight and returns to the same nest sites year after year, so motion can be quick and direct while patterns repeat on a steady yearly rhythm.",
+ "fits": [
+  "travel and trip planners",
+  "logistics and tracking",
+  "birdwatching guides"
+ ],
+ "careful": "Dark glossy blue with a rust throat can feel heavy and old-world, and the thin forked tail disappears at small sizes.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
+  "author": "Andreas Trepte",
+  "licence": "CC BY-SA 2.5"
+ },
+ "wikipedia": "Barn swallow"
+}

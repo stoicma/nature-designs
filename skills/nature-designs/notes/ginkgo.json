@@ -1,0 +1,79 @@
+{
+ "name": "Ginkgo",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "A fan-shaped leaf from a 170 million year fossil record gives a design one repeated shape and a long timeline with one survivor.",
+ "structures": [
+  {
+   "part": "fan-shaped leaves",
+   "holds": "Many equal items of one shape.",
+   "use": "A set of badges as leaves, a tab strip of equal fans, a tiled pattern of one icon."
+  },
+  {
+   "part": "the last living species of its order",
+   "holds": "A long history that narrows to one item left.",
+   "use": "A timeline of versions down to the current one, a plan family narrowing to one, an archive with one living file."
+  },
+  {
+   "part": "yellow autumn foliage",
+   "holds": "One colour that shifts through a season.",
+   "use": "A year as a colour change from green to yellow, a goal that turns yellow as it nears its end, a seasonal progress indicator."
+  }
+ ],
+ "look": "A deep green crown against a cloudy blue-grey sky, with pale pavement and clipped lawn at the base, in cool flat light.",
+ "colours": [
+  {
+   "hex": "#BDCDEE",
+   "share": "26%"
+  },
+  {
+   "hex": "#394B29",
+   "share": "12%"
+  },
+  {
+   "hex": "#50653C",
+   "share": "12%"
+  },
+  {
+   "hex": "#243018",
+   "share": "10%"
+  },
+  {
+   "hex": "#E0E6F7",
+   "share": "10%"
+  },
+  {
+   "hex": "#64814A",
+   "share": "10%"
+  },
+  {
+   "hex": "#0E1307",
+   "share": "7%"
+  },
+  {
+   "hex": "#81A355",
+   "share": "5%"
+  },
+  {
+   "hex": "#A8ACA9",
+   "share": "4%"
+  },
+  {
+   "hex": "#7E8876",
+   "share": "3%"
+  }
+ ],
+ "motion": "It is long-lived and its leaves turn yellow in autumn, so change should be slow and seasonal.",
+ "fits": [
+  "history and archive sites",
+  "meditation and wellness apps",
+  "tea and herbal brands"
+ ],
+ "careful": "The seeds carry health risks, so use the leaf in food and health products and make no claims about the plant.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:GINKGOBAUM-2.jpg",
+  "author": "EecherplazGinkgo06.jpg: Cayambe",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Ginkgo biloba"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Cherry blossom",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "Small flower clusters, a branching crown and two big seasonal changes give a design groups, a tree shape and a yearly rhythm.",
+ "structures": [
+  {
+   "part": "flowers in clusters of two to five",
+   "holds": "Small groups of a few items.",
+   "use": "A calendar as clusters of days with events, photos grouped in short bursts, a thread grouped by sender."
+  },
+  {
+   "part": "spring flowers and autumn leaves",
+   "holds": "A year as a cycle of colours.",
+   "use": "A yearly view that changes colour by season, a seasonal sales calendar, a mood tracker for the year."
+  },
+  {
+   "part": "dense crown on branching limbs",
+   "holds": "A tree of parents and children.",
+   "use": "A family tree, a branching decision flow, a navigation map."
+  }
+ ],
+ "look": "Pink blossom on dark branching limbs under a pale blue sky with fresh green lawn, in bright spring daylight.",
+ "colours": [
+  {
+   "hex": "#8DA7DF",
+   "share": "21%"
+  },
+  {
+   "hex": "#A07B88",
+   "share": "13%"
+  },
+  {
+   "hex": "#BA99A7",
+   "share": "11%"
+  },
+  {
+   "hex": "#57443B",
+   "share": "11%"
+  },
+  {
+   "hex": "#845B64",
+   "share": "9%"
+  },
+  {
+   "hex": "#B0BDDE",
+   "share": "9%"
+  },
+  {
+   "hex": "#776951",
+   "share": "9%"
+  },
+  {
+   "hex": "#9B8F6E",
+   "share": "7%"
+  },
+  {
+   "hex": "#2D221C",
+   "share": "5%"
+  },
+  {
+   "hex": "#DDDADC",
+   "share": "4%"
+  }
+ ],
+ "motion": "It changes in two big moments a year, so use rare, bigger transitions with one soft arrival in spring and one slow turn in autumn, and long calm stretches between.",
+ "fits": [
+  "seasonal event and travel sites",
+  "family tree and genealogy apps",
+  "calendar and planning apps"
+ ],
+ "careful": "Pink blossom on blue sky reads as a spring sale or a wedding brand on a serious product.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cerisier_du_Japon_Prunus_serrulata.jpg",
+  "author": "Myrabella",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Prunus serrulata"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Chimpanzee",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A group of over 200 that travels in small parties, ranks its members and uses tools for set jobs.",
+ "structures": [
+  {
+   "part": "large group, small day parties",
+   "holds": "One big whole made of small, changing subgroups.",
+   "use": "A community as a big circle with small clusters, a company directory split into teams, a shared calendar that splits into small groups."
+  },
+  {
+   "part": "male-dominated hierarchy",
+   "holds": "A ranking with a top and an order below.",
+   "use": "A leaderboard, a list of roles by seniority, a priority list with one top item."
+  },
+  {
+   "part": "sticks and stones as tools",
+   "holds": "Pairs of a task and the tool for it.",
+   "use": "A recipe with a tool beside each step, a settings page pairing each job with its helper, a toolbox of shortcuts."
+  }
+ ],
+ "look": "A dark black-brown coat with a pink-brown bare face on blurred bright green leaves, in soft, diffused daylight.",
+ "colours": [
+  {
+   "hex": "#353427",
+   "share": "14%"
+  },
+  {
+   "hex": "#554C4B",
+   "share": "12%"
+  },
+  {
+   "hex": "#BAD0A6",
+   "share": "12%"
+  },
+  {
+   "hex": "#7C6D6D",
+   "share": "10%"
+  },
+  {
+   "hex": "#141511",
+   "share": "10%"
+  },
+  {
+   "hex": "#DFECDA",
+   "share": "10%"
+  },
+  {
+   "hex": "#A1A48A",
+   "share": "9%"
+  },
+  {
+   "hex": "#4D5F24",
+   "share": "9%"
+  },
+  {
+   "hex": "#758C49",
+   "share": "8%"
+  },
+  {
+   "hex": "#97BB5B",
+   "share": "6%"
+  }
+ ],
+ "motion": "It climbs vertically and swings with its arms, so transitions can swing in an arc with a short pause at each hold.",
+ "fits": [
+  "community and social apps",
+  "team and collaboration tools",
+  "learning tools for children"
+ ],
+ "careful": "A face this close to human can feel uncanny, and chimpanzees often appear as comic figures in the West, which can make a product look like a joke.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+  "author": "Giles Laurent",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Chimpanzee"
+}

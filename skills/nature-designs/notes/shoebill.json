@@ -1,0 +1,75 @@
+{
+ "name": "Shoebill",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "One giant shoe-shaped bill on a blue-grey body, with huge feet that let a tall wader stand on swamp plants.",
+ "structures": [
+  {
+   "part": "the large bulbous bill",
+   "holds": "One oversized item that carries the whole identity.",
+   "use": "A single large hero element on a card, a big call to action, one giant number with a small label."
+  },
+  {
+   "part": "huge feet that spread weight on vegetation",
+   "holds": "A broad base that stops a heavy body sinking.",
+   "use": "A wide stable footer, a base layer under a top card, a chart on a broad base axis."
+  },
+  {
+   "part": "range from South Sudan to Zambia",
+   "holds": "A line or strip of places in order.",
+   "use": "A route list from north to south, a regional ranking, a country row on a map."
+  }
+ ],
+ "look": "Blue-grey feathers and a pale pink-orange bill against dark green leaf and brown bark, soft, shaded light.",
+ "colours": [
+  {
+   "hex": "#2F2A1B",
+   "share": "20%"
+  },
+  {
+   "hex": "#1A160D",
+   "share": "15%"
+  },
+  {
+   "hex": "#5D5950",
+   "share": "14%"
+  },
+  {
+   "hex": "#473F34",
+   "share": "14%"
+  },
+  {
+   "hex": "#757371",
+   "share": "13%"
+  },
+  {
+   "hex": "#92919B",
+   "share": "8%"
+  },
+  {
+   "hex": "#3D4B16",
+   "share": "7%"
+  },
+  {
+   "hex": "#637527",
+   "share": "5%"
+  },
+  {
+   "hex": "#C8BCBF",
+   "share": "4%"
+  }
+ ],
+ "motion": "It is a tall wader that stands on aquatic plants while it hunts, so use long stillness and few, deliberate moves.",
+ "fits": [
+  "editorial and nature brands",
+  "trackers with one focus metric",
+  "location-based services"
+ ],
+ "careful": "The strange large bill reads as comic and can undercut a serious or clinical product.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg",
+  "author": "Bob Owen",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Shoebill"
+}

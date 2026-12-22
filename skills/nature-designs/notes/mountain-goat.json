@@ -1,0 +1,75 @@
+{
+ "name": "Mountain goat",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "Yearly rings on the horn and a white coat on a rock face give a design a counting mark and a strong contrast.",
+ "structures": [
+  {
+   "part": "yearly growth rings on the horn",
+   "holds": "A count of years or cycles as marks on one line.",
+   "use": "A reading streak as rings, a subscription length, a plant or pet age log."
+  },
+  {
+   "part": "climbing a slope of 60 degrees or more",
+   "holds": "A path that rises steeply and then levels.",
+   "use": "A fitness climb profile, a loan balance falling in steps, a funnel that narrows to a goal."
+  },
+  {
+   "part": "a woolly undercoat under longer hollow hairs",
+   "holds": "Two layers, a fine inner one and a coarse outer one.",
+   "use": "A card with a soft inner panel and a tough outer frame, a dark mode with layered surfaces, a summary over detail."
+  }
+ ],
+ "look": "Creamy white fur on speckled grey granite with grey-green grass at the base, under flat overcast light, cool and neutral.",
+ "colours": [
+  {
+   "hex": "#58574F",
+   "share": "18%"
+  },
+  {
+   "hex": "#6F6D64",
+   "share": "16%"
+  },
+  {
+   "hex": "#434239",
+   "share": "16%"
+  },
+  {
+   "hex": "#89867A",
+   "share": "13%"
+  },
+  {
+   "hex": "#C5C1B4",
+   "share": "11%"
+  },
+  {
+   "hex": "#A7A294",
+   "share": "11%"
+  },
+  {
+   "hex": "#E4E3DA",
+   "share": "7%"
+  },
+  {
+   "hex": "#2C2B21",
+   "share": "7%"
+  },
+  {
+   "hex": "#5A572B",
+   "share": "2%"
+  }
+ ],
+ "motion": "It climbs in two clear phases, with the back legs pushing and the front legs tucked, so motion can come in clear steps with a firm push and a brief hold.",
+ "fits": [
+  "fitness and climbing apps",
+  "outdoor gear stores",
+  "progress and streak trackers"
+ ],
+ "careful": "Pale white on grey rock gives low contrast, so text and controls need a strong, dark colour of their own.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_Goat,_Enchantments_Basin.jpg",
+  "author": "Adam Schneider",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Mountain goat"
+}

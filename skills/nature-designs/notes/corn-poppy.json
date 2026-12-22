@@ -1,0 +1,79 @@
+{
+ "name": "Corn poppy",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "Flowers that last one day, four overlapping petals and a store of seeds in the soil give a design short lives and hidden reserves.",
+ "structures": [
+  {
+   "part": "a flower that lasts one day",
+   "holds": "Many short-lived items in time order, up to 400 in a season.",
+   "use": "Daily entries as petals that open and fade, a habit streak with one bloom per day, offers that expire at midnight."
+  },
+  {
+   "part": "four overlapping petals around a dark centre",
+   "holds": "Four parts of one whole.",
+   "use": "Four quarters of a year as four petals, a budget split in four, a four-metric score card."
+  },
+  {
+   "part": "seed bank in the soil",
+   "holds": "A hidden store that turns into visible items when conditions change.",
+   "use": "Saved credits that appear when triggered, a backlog that surfaces with a new release, dormant subscribers who return."
+  }
+ ],
+ "look": "Vivid red petals with a dark purple-black centre on a field of green grass, in bright, even daylight.",
+ "colours": [
+  {
+   "hex": "#E63B30",
+   "share": "15%"
+  },
+  {
+   "hex": "#8AA25B",
+   "share": "14%"
+  },
+  {
+   "hex": "#718543",
+   "share": "14%"
+  },
+  {
+   "hex": "#A6BF79",
+   "share": "13%"
+  },
+  {
+   "hex": "#5B6831",
+   "share": "11%"
+  },
+  {
+   "hex": "#F36E68",
+   "share": "9%"
+  },
+  {
+   "hex": "#3F481A",
+   "share": "8%"
+  },
+  {
+   "hex": "#C8DEA3",
+   "share": "8%"
+  },
+  {
+   "hex": "#1F2208",
+   "share": "4%"
+  },
+  {
+   "hex": "#AD2521",
+   "share": "3%"
+  }
+ ],
+ "motion": "Each flower lasts only one day, so changes are brief, with a quick bright entrance and a fade by the end of the day.",
+ "fits": [
+  "daily habit trackers",
+  "remembrance and charity sites",
+  "seasonal campaign pages"
+ ],
+ "careful": "The red poppy is a remembrance symbol in many Commonwealth countries, so it can jar on an unrelated product in November, and strong red also reads as an error colour.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg",
+  "author": "Kieran Roy Powell",
+  "licence": "CC BY 4.0"
+ },
+ "wikipedia": "Papaver rhoeas"
+}

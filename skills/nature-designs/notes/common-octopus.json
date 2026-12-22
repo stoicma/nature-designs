@@ -1,0 +1,75 @@
+{
+ "name": "Common octopus",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "Arms that reach from one centre, skin that matches its surroundings, and a mind that solves gaps in steps.",
+ "structures": [
+  {
+   "part": "arms reaching from one body",
+   "holds": "One hub joined to several branches of similar weight.",
+   "use": "A main account with its linked services, a project with its team members, a home screen with shortcuts reaching outward."
+  },
+  {
+   "part": "colour change to blend in",
+   "holds": "One thing set against its surroundings, quiet when it matches and visible when it differs.",
+   "use": "A status chip that blends in when normal, a card tinted by the content behind it, a chart line that fades into the grid until it breaks a limit."
+  },
+  {
+   "part": "three steps through a gap, four if tighter",
+   "holds": "A short sequence of steps that grows by one when the case is harder.",
+   "use": "Onboarding in three steps that adds a fourth for complex set-ups, a checkout with one extra check, a form that adds a step for edge cases."
+  }
+ ],
+ "look": "Sandy pink-tan skin on olive-green algae, with dark teal seagrass behind it, in clear bright daylight.",
+ "colours": [
+  {
+   "hex": "#175061",
+   "share": "17%"
+  },
+  {
+   "hex": "#C7AF81",
+   "share": "14%"
+  },
+  {
+   "hex": "#143A45",
+   "share": "14%"
+  },
+  {
+   "hex": "#A0875B",
+   "share": "13%"
+  },
+  {
+   "hex": "#E6D4B4",
+   "share": "13%"
+  },
+  {
+   "hex": "#7A5F3E",
+   "share": "11%"
+  },
+  {
+   "hex": "#87A987",
+   "share": "8%"
+  },
+  {
+   "hex": "#578770",
+   "share": "6%"
+  },
+  {
+   "hex": "#4B2D21",
+   "share": "5%"
+  }
+ ],
+ "motion": "It hunts at dusk and can jump on prey that crosses its path, so motion can wait still and then act fast.",
+ "fits": [
+  "account and integration hubs",
+  "onboarding flows",
+  "tools with adaptive themes"
+ ],
+ "careful": "The octopus palette is tan on olive, so text and buttons that copy it lose contrast and vanish into the page.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+  "author": "albert kok",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Common octopus"
+}

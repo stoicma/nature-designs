@@ -1,0 +1,79 @@
+{
+ "name": "Wild carrot",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "Many small flowers on thin stalks form one flat head, with a single dark red flower in the middle that marks the centre.",
+ "structures": [
+  {
+   "part": "a flat umbel of small white flowers",
+   "holds": "Many equal items that spread from one point to one even surface.",
+   "use": "A tag cloud on one flat card, a team of equal members around one lead, a gallery of thumbnails drawn as one disc."
+  },
+  {
+   "part": "a single red flower in the centre",
+   "holds": "One highlighted item inside a uniform group.",
+   "use": "A featured product among a grid, a pinned message in a feed, a today marker among the days of a calendar."
+  },
+  {
+   "part": "leaves split into thin segments three times over",
+   "holds": "A tree of repeated splits, where each level is finer than the last.",
+   "use": "Nested folders opened level by level, a menu with sub-menus and sub-sub items, a comment thread with replies to replies."
+  }
+ ],
+ "look": "Creamy white flower heads, some turning brown, over layers of bright green grass and leaves, in soft even daylight.",
+ "colours": [
+  {
+   "hex": "#96A065",
+   "share": "14%"
+  },
+  {
+   "hex": "#BFC880",
+   "share": "13%"
+  },
+  {
+   "hex": "#ACB581",
+   "share": "12%"
+  },
+  {
+   "hex": "#A0B358",
+   "share": "12%"
+  },
+  {
+   "hex": "#80983E",
+   "share": "12%"
+  },
+  {
+   "hex": "#647E30",
+   "share": "11%"
+  },
+  {
+   "hex": "#52672C",
+   "share": "9%"
+  },
+  {
+   "hex": "#7F8752",
+   "share": "8%"
+  },
+  {
+   "hex": "#DBDCAF",
+   "share": "5%"
+  },
+  {
+   "hex": "#32491B",
+   "share": "4%"
+  }
+ ],
+ "motion": "As the seeds develop the umbel curls up at the edges and becomes denser, and dried heads can detach and roll like tumbleweed, so motion can be a slow curl inward and then a free drift away when an item is dismissed.",
+ "fits": [
+  "gallery and catalogue sites",
+  "botanical and garden apps",
+  "wedding and event invitations"
+ ],
+ "careful": "Dull white flowers on green have low contrast and look weedy at small sizes, so give the red centre a strong colour and keep the heads large.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Daucus_carota_Aberystwyth_2024_Far.jpg",
+  "author": "Kieran Roy Powell",
+  "licence": "CC BY 4.0"
+ },
+ "wikipedia": "Daucus carota"
+}

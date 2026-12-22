@@ -1,0 +1,79 @@
+{
+ "name": "Hot spring",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Concentric rings of colour, from deep blue in the centre to orange at the edge, set by depth and temperature.",
+ "structures": [
+  {
+   "part": "rings of colour from centre to edge",
+   "holds": "A gradient across one scale from low to high.",
+   "use": "Heat or intensity as concentric rings, a temperature gauge made of colour bands, a map of effort zones."
+  },
+  {
+   "part": "orange mats in summer and dark green in winter",
+   "holds": "A colour that shifts with the season.",
+   "use": "A year view whose hue turns with the season, a mood calendar that warms and cools, a streak ring that changes colour by month."
+  },
+  {
+   "part": "110 m wide, 50 m deep, 2,100 litres a minute",
+   "holds": "A small set of measures about one thing.",
+   "use": "A card of three stats around one picture, a device panel with size, depth and rate, a product spec drawn as rings."
+  }
+ ],
+ "look": "A deep blue centre with turquoise and yellow rings and orange edges on grey ground, bright and saturated.",
+ "colours": [
+  {
+   "hex": "#8B897A",
+   "share": "15%"
+  },
+  {
+   "hex": "#6B6556",
+   "share": "14%"
+  },
+  {
+   "hex": "#AAAEA0",
+   "share": "13%"
+  },
+  {
+   "hex": "#3DA798",
+   "share": "10%"
+  },
+  {
+   "hex": "#D0DADC",
+   "share": "9%"
+  },
+  {
+   "hex": "#414240",
+   "share": "9%"
+  },
+  {
+   "hex": "#CE8949",
+   "share": "9%"
+  },
+  {
+   "hex": "#1B77B0",
+   "share": "8%"
+  },
+  {
+   "hex": "#AA683A",
+   "share": "8%"
+  },
+  {
+   "hex": "#D0C76E",
+   "share": "6%"
+  }
+ ],
+ "motion": "The spring discharges water continuously and its mats change colour with the season, so motion can be a steady slow outward flow and colour changes that take months.",
+ "fits": [
+  "heat and intensity dashboards",
+  "creative and music apps",
+  "energy and device monitors"
+ ],
+ "careful": "The full rainbow of rings reads as a toy or a heat map gone wrong, so use two or three rings and keep the rest grey.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg",
+  "author": "Carsten Steger",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Grand Prismatic Spring"
+}

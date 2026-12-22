@@ -1,0 +1,79 @@
+{
+ "name": "Giraffe",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "One very tall figure whose spotted coat is unique to each animal, good for height, reach and identity.",
+ "structures": [
+  {
+   "part": "the long neck reaching high",
+   "holds": "One thing measured on a vertical scale against a baseline.",
+   "use": "A growth height chart, a savings goal as a tall gauge, a rating rising toward a target level."
+  },
+  {
+   "part": "a coat patch pattern unique to each animal",
+   "holds": "Many irregular cells that together identify one individual.",
+   "use": "A generated avatar from a user's data, a unique profile texture, a collection page with each item as a patch."
+  },
+  {
+   "part": "a day of rest and sleep",
+   "holds": "A short log of sleep periods over a day and night.",
+   "use": "A nightly sleep chart with short phases, a rest timer, a day split into active and resting blocks."
+  }
+ ],
+ "look": "Chestnut patches on cream fur against soft olive grass and hazy green trees, muted and diffused light.",
+ "colours": [
+  {
+   "hex": "#A19B70",
+   "share": "21%"
+  },
+  {
+   "hex": "#908960",
+   "share": "18%"
+  },
+  {
+   "hex": "#7A796A",
+   "share": "13%"
+  },
+  {
+   "hex": "#8C8A83",
+   "share": "11%"
+  },
+  {
+   "hex": "#9F9D97",
+   "share": "10%"
+  },
+  {
+   "hex": "#68675B",
+   "share": "9%"
+  },
+  {
+   "hex": "#B4B2AB",
+   "share": "9%"
+  },
+  {
+   "hex": "#554F41",
+   "share": "5%"
+  },
+  {
+   "hex": "#CFCBC8",
+   "share": "4%"
+  },
+  {
+   "hex": "#363027",
+   "share": "1%"
+  }
+ ],
+ "motion": "It has two gaits, a walk and a gallop, and it kneels and rises in stages, so give an interface two clear speeds and stage big changes in steps.",
+ "fits": [
+  "growth and height trackers",
+  "identity and profile pages",
+  "sleep and rest apps"
+ ],
+ "careful": "A tall narrow shape fights wide screens, and busy spots can make a data screen look noisy.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg",
+  "author": "Muhammad Mahdi Karim Facebook The making of th…",
+  "licence": "GFDL 1.2"
+ },
+ "wikipedia": "Giraffe"
+}

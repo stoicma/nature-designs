@@ -1,0 +1,79 @@
+{
+ "name": "Red panda",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "Ringed tail, dark belly and white face marks give a design repeating bands and strong two-tone splits in a rust palette.",
+ "structures": [
+  {
+   "part": "rings on the tail",
+   "holds": "A repeating run of equal bands.",
+   "use": "A week as seven bands, a repeating habit as stripes, a loading bar built from segments."
+  },
+  {
+   "part": "a black belly under a red back",
+   "holds": "A whole split into two tones, top and bottom.",
+   "use": "A budget split into income and spending in two tones, a profit and loss card, a two-part progress ring."
+  },
+  {
+   "part": "climbing steep slopes in the trees",
+   "holds": "A path that climbs and drops.",
+   "use": "A hike as an elevation line, a streak that rises in steps, a career ladder as a climbing path."
+  }
+ ],
+ "look": "Rust orange and white fur with black legs on a dark wet branch, over a soft blurred green, in cool grey daylight.",
+ "colours": [
+  {
+   "hex": "#0D0B0F",
+   "share": "17%"
+  },
+  {
+   "hex": "#68715C",
+   "share": "13%"
+  },
+  {
+   "hex": "#5A574F",
+   "share": "13%"
+  },
+  {
+   "hex": "#808B86",
+   "share": "11%"
+  },
+  {
+   "hex": "#A0A8A6",
+   "share": "11%"
+  },
+  {
+   "hex": "#2C2526",
+   "share": "10%"
+  },
+  {
+   "hex": "#493C38",
+   "share": "9%"
+  },
+  {
+   "hex": "#7E935D",
+   "share": "8%"
+  },
+  {
+   "hex": "#C07242",
+   "share": "4%"
+  },
+  {
+   "hex": "#D2CED2",
+   "share": "4%"
+  }
+ ],
+ "motion": "Flexible joints and curved claws help it climb, so motion can be short and sure, with a clear stop on each hold.",
+ "fits": [
+  "children's learning apps",
+  "outdoor and hiking apps",
+  "conservation donation sites"
+ ],
+ "careful": "Its cute face pulls a serious product towards a mascot look, so take the markings and leave the character out.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0"
+ },
+ "wikipedia": "Red panda"
+}

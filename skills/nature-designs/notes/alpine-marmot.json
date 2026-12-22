@@ -1,0 +1,79 @@
+{
+ "name": "Alpine marmot",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A colony in a deep burrow system with a rooms-and-tunnels plan gives a design a tree of places and a yearly fat budget.",
+ "structures": [
+  {
+   "part": "burrows with living rooms and side tunnels",
+   "holds": "A tree of parents and children with some dead ends.",
+   "use": "A folder tree as tunnels and rooms, a site map, a family or org chart that grows by generation."
+  },
+  {
+   "part": "weight rising before hibernation",
+   "holds": "One value that grows over a season towards a target.",
+   "use": "A savings pot that fills before a trip, a training load before a race, a stock level before winter."
+  },
+  {
+   "part": "morning and afternoon feeding times",
+   "holds": "Two active windows in one day, with a pause between.",
+   "use": "A day planner with two focus blocks, a pet feeding log, a heat-aware schedule with a mid-day gap."
+  }
+ ],
+ "look": "Mixed blonde, reddish and grey fur on warm grey rock among bright spring greens and small yellow flowers, in strong, warm sunlight.",
+ "colours": [
+  {
+   "hex": "#2A3618",
+   "share": "14%"
+  },
+  {
+   "hex": "#4C4B3A",
+   "share": "13%"
+  },
+  {
+   "hex": "#647928",
+   "share": "12%"
+  },
+  {
+   "hex": "#3A5616",
+   "share": "11%"
+  },
+  {
+   "hex": "#899B31",
+   "share": "10%"
+  },
+  {
+   "hex": "#706B54",
+   "share": "10%"
+  },
+  {
+   "hex": "#9E9A7A",
+   "share": "10%"
+  },
+  {
+   "hex": "#BAC44D",
+   "share": "7%"
+  },
+  {
+   "hex": "#15190B",
+   "share": "7%"
+  },
+  {
+   "hex": "#D0CAB1",
+   "share": "6%"
+  }
+ ],
+ "motion": "It feeds in the morning and afternoon and skips hot days, then fattens up for a long hibernation, so motion can be calm and paced with long rests and a slow build.",
+ "fits": [
+  "family and household apps",
+  "savings and budget trackers",
+  "outdoor and nature guides"
+ ],
+ "careful": "A plump, friendly animal on bright green can tip a serious product into a children's app, so keep the green muted and the layout adult.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:071_Wild_marmot_at_Grand_Muveran_Nature_Reserve_Photo_by_Giles_Laurent.jpg",
+  "author": "Photography captured by Giles Laurent",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Alpine marmot"
+}

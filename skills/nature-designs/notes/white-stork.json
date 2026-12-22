@@ -1,0 +1,71 @@
+{
+ "name": "White stork",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "A long-distance migrant with a red beak, black wings and a loose colony of nests teaches routes, rank by position and clean colour contrast.",
+ "structures": [
+  {
+   "part": "a migration route that avoids open sea",
+   "holds": "A path with fixed waypoints and a detour around a blocked area.",
+   "use": "A travel itinerary that routes around closed links, a delivery route with set detours, a flight tracker that shows the long way round."
+  },
+  {
+   "part": "a colony with the best nests at the centre",
+   "holds": "A ring layout where rank sets position, with young members at the edge and older ones in the middle.",
+   "use": "A community page with veterans in the middle, a seating chart by seniority, a leaderboard drawn as rings."
+  },
+  {
+   "part": "eggs that hatch 33 to 34 days after laying",
+   "holds": "A sequence in time, with set numbers of days between steps.",
+   "use": "An order tracker with dated steps, a course timeline with weeks between milestones, an onboarding plan with fixed durations."
+  }
+ ],
+ "look": "A white body with black wing feathers, a red beak and red legs, against soft green and straw-coloured grass in flat grey daylight.",
+ "colours": [
+  {
+   "hex": "#616042",
+   "share": "56%"
+  },
+  {
+   "hex": "#807760",
+   "share": "18%"
+  },
+  {
+   "hex": "#918670",
+   "share": "9%"
+  },
+  {
+   "hex": "#726357",
+   "share": "8%"
+  },
+  {
+   "hex": "#D5D2D2",
+   "share": "3%"
+  },
+  {
+   "hex": "#383438",
+   "share": "3%"
+  },
+  {
+   "hex": "#ADA59B",
+   "share": "2%"
+  },
+  {
+   "hex": "#171618",
+   "share": "1%"
+  }
+ ],
+ "motion": "It walks at a slow, steady pace and flies with slow, regular wingbeats, so motion in an interface can keep an even pace with no hurry.",
+ "fits": [
+  "travel and route planners",
+  "community and membership sites",
+  "wildlife and nature apps"
+ ],
+ "careful": "Red beside black and white is a strong code that can read as an alarm, so use the red once for the main action and keep the rest quiet.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "White stork"
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Moose",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "Broad palmate antlers, a sensitive upper lip and a mostly solitary life teach wide flat surfaces, fine selection and room around one subject.",
+ "structures": [
+  {
+   "part": "broad palmate antlers",
+   "holds": "One wide flat surface with a row of points along its edge.",
+   "use": "A wide hero banner with a row of tabs along its edge, a comb-like filter bar, a card with a row of tags on its rim."
+  },
+  {
+   "part": "an upper lip that tells fresh shoots from hard twigs",
+   "holds": "A sensitive test that sorts items by quality before use.",
+   "use": "A search that ranks fresh results first, an inbox that flags what needs a reply, a form field that checks input as the user types."
+  },
+  {
+   "part": "a diet drawn from land plants and water plants",
+   "holds": "One daily need met in part from each of two sources.",
+   "use": "A nutrition tracker with two food groups, a budget with income from two streams, a chart of two stacked layers that add up to one total."
+  }
+ ],
+ "look": "Dark brown fur with a copper sheen and pale antlers, in low golden autumn light, with orange and gold bushes and tawny dry grass behind.",
+ "colours": [
+  {
+   "hex": "#846544",
+   "share": "57%"
+  },
+  {
+   "hex": "#644B2F",
+   "share": "11%"
+  },
+  {
+   "hex": "#A97F53",
+   "share": "11%"
+  },
+  {
+   "hex": "#0D0A08",
+   "share": "8%"
+  },
+  {
+   "hex": "#4E3822",
+   "share": "6%"
+  },
+  {
+   "hex": "#C79058",
+   "share": "4%"
+  },
+  {
+   "hex": "#2F2317",
+   "share": "3%"
+  },
+  {
+   "hex": "#EDC397",
+   "share": "1%"
+  }
+ ],
+ "motion": "It is generally slow-moving and sedentary but moves very quickly if startled, so motion in an interface can rest calm and then snap fast when something needs attention.",
+ "fits": [
+  "northern travel and outdoor brands",
+  "wildlife guides",
+  "focus apps for solo work"
+ ],
+ "careful": "The size of a bull's antlers can dominate a page and read as aggressive, so use the broad flat shape as a motif and keep the animal small.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg",
+  "author": "Paxson Woelber",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Moose"
+}

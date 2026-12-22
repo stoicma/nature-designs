@@ -1,0 +1,75 @@
+{
+ "name": "Turkey tail",
+ "kind": "fungus",
+ "habitat": "Forest",
+ "line": "Concentric colour bands on overlapping fans give a design growth rings, stacked layers and a slow breakdown into parts.",
+ "structures": [
+  {
+   "part": "concentric zones of different colours",
+   "holds": "Rings that record order over time.",
+   "use": "A reading streak as growth rings, a year as nested bands, time use as concentric zones."
+  },
+  {
+   "part": "tiled layers in rows on logs",
+   "holds": "Overlapping items stacked in order.",
+   "use": "A stack of overlapping cards, a notification stack, a history of drafts that overlap."
+  },
+  {
+   "part": "a white rot fungus that breaks down wood",
+   "holds": "One large thing broken into parts.",
+   "use": "A big task broken into subtasks, a bill broken into items, storage broken into file types."
+  }
+ ],
+ "look": "Bands of cream, tan, rust and slate grey on fans over a black stump, with green moss and brown leaf litter, in soft damp light.",
+ "colours": [
+  {
+   "hex": "#34343D",
+   "share": "20%"
+  },
+  {
+   "hex": "#252524",
+   "share": "17%"
+  },
+  {
+   "hex": "#151413",
+   "share": "14%"
+  },
+  {
+   "hex": "#877871",
+   "share": "10%"
+  },
+  {
+   "hex": "#4E4948",
+   "share": "10%"
+  },
+  {
+   "hex": "#6C605B",
+   "share": "9%"
+  },
+  {
+   "hex": "#9F928D",
+   "share": "8%"
+  },
+  {
+   "hex": "#B6B0B0",
+   "share": "7%"
+  },
+  {
+   "hex": "#D5D6DE",
+   "share": "5%"
+  }
+ ],
+ "motion": "It grows in tiled layers, so new items can stack in at the edge of old ones, slowly and with overlap.",
+ "fits": [
+  "habit and streak trackers",
+  "time-use and calendar apps",
+  "layered note tools"
+ ],
+ "careful": "It is also sold as a supplement, but it is not approved in the United States for any clinical condition, so a wellness page should make no medical claims.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Trametes_versicolor_G4_(1).JPG",
+  "author": "Jerzy Opioła",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Trametes versicolor"
+}

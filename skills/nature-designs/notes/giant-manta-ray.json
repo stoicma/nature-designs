@@ -1,0 +1,79 @@
+{
+ "name": "Giant manta ray",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A wide flat glider with fins that roll up or flare open and a belly pattern that is unique to each animal.",
+ "structures": [
+  {
+   "part": "cephalic fins that roll up or flare out",
+   "holds": "One part with two clear states, closed for travel and open for feeding.",
+   "use": "A side menu that rolls into icons and flares into labels, a card that unrolls on demand, a toolbar that opens when work starts."
+  },
+  {
+   "part": "belly markings that identify individuals",
+   "holds": "A unique pattern that stands for one identity.",
+   "use": "An avatar generated from a user's own data, a fingerprint card for each account, a profile signature."
+  },
+  {
+   "part": "migration to nutrient-rich upwellings",
+   "holds": "A path that follows where the supply is richest.",
+   "use": "A map of where demand is highest, a route that follows the best rate, a heat layer showing where to go next."
+  }
+ ],
+ "look": "Near-black and steel-blue body with white shoulder patches on deep saturated blue water, with a warm orange fade low right, dim and cold.",
+ "colours": [
+  {
+   "hex": "#193877",
+   "share": "27%"
+  },
+  {
+   "hex": "#1D5EB5",
+   "share": "20%"
+  },
+  {
+   "hex": "#134999",
+   "share": "19%"
+  },
+  {
+   "hex": "#5C5D6F",
+   "share": "9%"
+  },
+  {
+   "hex": "#394672",
+   "share": "8%"
+  },
+  {
+   "hex": "#4B2F44",
+   "share": "7%"
+  },
+  {
+   "hex": "#806D6B",
+   "share": "5%"
+  },
+  {
+   "hex": "#47191D",
+   "share": "4%"
+  },
+  {
+   "hex": "#E5E2E5",
+   "share": "2%"
+  },
+  {
+   "hex": "#4758EA",
+   "share": "1%"
+  }
+ ],
+ "motion": "It travels with the currents on broad fins, so use long, wide glides and slow turns.",
+ "fits": [
+  "maps and route tools",
+  "identity and profile apps",
+  "collapsible navigation"
+ ],
+ "careful": "A dark body on deep blue has little contrast, and large empty water can make a screen feel cold and sparse.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Manta_birostris-Thailand4.jpg",
+  "author": "jon hanson from london, UK",
+  "licence": "CC BY-SA 2.0"
+ },
+ "wikipedia": "Giant oceanic manta ray"
+}

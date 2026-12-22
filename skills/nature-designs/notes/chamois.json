@@ -1,0 +1,79 @@
+{
+ "name": "Chamois",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A small herd, a summer and winter home at two heights, and a sharp face stripe give a design a clear seasonal split.",
+ "structures": [
+  {
+   "part": "meadows in summer and lower slopes in winter",
+   "holds": "One thing that moves between two levels by season.",
+   "use": "A thermostat with summer and winter modes, a price or rate that changes by season, a trip planner with high and low season."
+  },
+  {
+   "part": "herds of 15 to 30 with solitary males",
+   "holds": "Groups of a set size and single outliers.",
+   "use": "A team view with one big group and a few individuals, a chat with channels and direct messages, a cohort chart with outliers."
+  },
+  {
+   "part": "fur changing from brown to light grey",
+   "holds": "One colour that shifts over a year.",
+   "use": "A theme that darkens and lightens with the season, a year heat strip from warm to cool, a profile badge that ages."
+  }
+ ],
+ "look": "Dark brown fur with a white face mark on dry straw-gold grass, under a flat blue-grey misty sky, cool and muted.",
+ "colours": [
+  {
+   "hex": "#C8D1DB",
+   "share": "36%"
+  },
+  {
+   "hex": "#8D98A8",
+   "share": "14%"
+  },
+  {
+   "hex": "#695C4E",
+   "share": "9%"
+  },
+  {
+   "hex": "#7B7977",
+   "share": "9%"
+  },
+  {
+   "hex": "#ACB2BC",
+   "share": "8%"
+  },
+  {
+   "hex": "#4E3E33",
+   "share": "7%"
+  },
+  {
+   "hex": "#C7A884",
+   "share": "6%"
+  },
+  {
+   "hex": "#D7BD9F",
+   "share": "5%"
+  },
+  {
+   "hex": "#B19370",
+   "share": "4%"
+  },
+  {
+   "hex": "#2A211C",
+   "share": "3%"
+  }
+ ],
+ "motion": "It escapes by speed and stealthy evasion, running at 50 km/h and jumping 2 m, so motion can wait quietly and then burst quickly, with a fast ease out.",
+ "fits": [
+  "seasonal planners",
+  "outdoor and nature apps",
+  "team and group dashboards"
+ ],
+ "careful": "The dark, muted palette can feel dull and heavy, so give actions one clear light accent.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
+  "author": "Giles Laurent",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Chamois"
+}

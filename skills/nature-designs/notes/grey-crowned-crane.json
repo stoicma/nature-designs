@@ -1,0 +1,75 @@
+{
+ "name": "Grey crowned crane",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "A stiff golden crown, a red throat pouch and a dance of bows and jumps show how a few bold marks and a ritual can lead a design.",
+ "structures": [
+  {
+   "part": "a crown of stiff golden feathers",
+   "holds": "One crowning mark at the top of a calm base.",
+   "use": "A hero banner on top of a quiet page, a premium badge on a profile, a highlighted top item in a list."
+  },
+  {
+   "part": "a booming call with an inflating red throat pouch",
+   "holds": "A signal that swells in size as the sound grows.",
+   "use": "A volume meter, a notification that swells in size, a progress bubble."
+  },
+  {
+   "part": "a breeding dance of bowing and jumping that other birds join",
+   "holds": "A sequence of set moves that others copy and join.",
+   "use": "A tutorial that shows steps, a group challenge that others join, a game with call and response."
+  }
+ ],
+ "look": "A slate grey body with a white and cream wing patch, a dark red-brown back, a white cheek, a red throat and a straw gold crown, against tall green reeds in bright light.",
+ "colours": [
+  {
+   "hex": "#8E9454",
+   "share": "25%"
+  },
+  {
+   "hex": "#636C33",
+   "share": "19%"
+  },
+  {
+   "hex": "#73813E",
+   "share": "16%"
+  },
+  {
+   "hex": "#505727",
+   "share": "14%"
+  },
+  {
+   "hex": "#3E401F",
+   "share": "9%"
+  },
+  {
+   "hex": "#AFA476",
+   "share": "8%"
+  },
+  {
+   "hex": "#6D646C",
+   "share": "4%"
+  },
+  {
+   "hex": "#211D16",
+   "share": "3%"
+  },
+  {
+   "hex": "#E1D2C5",
+   "share": "2%"
+  }
+ ],
+ "motion": "It dances with bows and jumps, stamps its feet as it walks and spends the day searching for food, so motion in an interface can be rhythmic and playful with steady small steps.",
+ "fits": [
+  "event and festival sites",
+  "national and heritage brands",
+  "games and group challenge apps"
+ ],
+ "careful": "Bold red, gold and white together can look like a flag or a crest, so use the gold as one accent and keep the rest in grey.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Grey_crowned_crane_(Balearica_regulorum_gibbericeps).jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Grey crowned crane"
+}

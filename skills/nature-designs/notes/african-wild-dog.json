@@ -1,0 +1,75 @@
+{
+ "name": "African wild dog",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "Packs hunt together, share food and know each other by coats that differ from dog to dog, so it teaches teamwork, roles and unique identity marks.",
+ "structures": [
+  {
+   "part": "separate dominance hierarchies for males and females",
+   "holds": "Two ranked lists side by side, each with a lead at the top.",
+   "use": "A permission page with two role ladders, a leaderboard split by team, a support queue with two tiers."
+  },
+  {
+   "part": "pups that feed first at a kill",
+   "holds": "A priority queue where the youngest go first.",
+   "use": "A waitlist with priority groups, a shared budget that funds new projects first, a notification queue that shows urgent items first."
+  },
+  {
+   "part": "coat patches that differ on each side of the body",
+   "holds": "A unique pattern for each member that reads at a distance.",
+   "use": "Avatars with unique pattern fills, team colours that tell members apart at a glance, a seat map with one colour per person."
+  }
+ ],
+ "look": "Black, tan and white patches on a lean coat, backlit by low golden sun, with warm orange sand and a puff of gold dust at the paw.",
+ "colours": [
+  {
+   "hex": "#423B31",
+   "share": "19%"
+  },
+  {
+   "hex": "#574A3F",
+   "share": "18%"
+  },
+  {
+   "hex": "#6C5B4D",
+   "share": "16%"
+  },
+  {
+   "hex": "#7F6B5D",
+   "share": "15%"
+  },
+  {
+   "hex": "#2F2A21",
+   "share": "11%"
+  },
+  {
+   "hex": "#957F6D",
+   "share": "10%"
+  },
+  {
+   "hex": "#17110C",
+   "share": "6%"
+  },
+  {
+   "hex": "#BA9B77",
+   "share": "3%"
+  },
+  {
+   "hex": "#EFD090",
+   "share": "3%"
+  }
+ ],
+ "motion": "It wins by stamina and cooperative hunting, wearing prey down over distance, so motion in an interface can be steady and persistent, with elements that move together as a group.",
+ "fits": [
+  "team and project tools",
+  "chat and community apps",
+  "wildlife conservation sites"
+ ],
+ "careful": "The name 'wild dog' carries a negative image and mixed patches look messy over a large area, so write painted dog in copy and keep the pattern to small marks.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_at_Working_with_Wildlife.jpg",
+  "author": "AfricanConservation",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "African wild dog"
+}

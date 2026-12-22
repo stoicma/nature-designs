@@ -1,0 +1,71 @@
+{
+ "name": "Limestone cave",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Slow drips that build layers of stone, kept as a record that can be read back in time.",
+ "structures": [
+  {
+   "part": "stalactites above and stalagmites below",
+   "holds": "The same measure shown in two sets, one above a line and one below.",
+   "use": "Income hanging above and spending rising below, sleep and wake times either side of a line, energy in and energy out."
+  },
+  {
+   "part": "layers kept as a climate record",
+   "holds": "A record in time order that can be read like tree rings.",
+   "use": "A reading streak as growth layers, a year of mood as stacked bands, a release log you can read back."
+  },
+  {
+   "part": "more than 300 kinds of cave deposit",
+   "holds": "A catalogue of many types, sorted by kind.",
+   "use": "A collection screen with stone-like cards, a filter by material, a library of badges by type."
+  }
+ ],
+ "look": "Warm cream and amber stone against dark brown rock, lit by a single lamp, dark and enclosed.",
+ "colours": [
+  {
+   "hex": "#2C2924",
+   "share": "47%"
+  },
+  {
+   "hex": "#554131",
+   "share": "13%"
+  },
+  {
+   "hex": "#6B503A",
+   "share": "11%"
+  },
+  {
+   "hex": "#856346",
+   "share": "9%"
+  },
+  {
+   "hex": "#A07A58",
+   "share": "8%"
+  },
+  {
+   "hex": "#C5986C",
+   "share": "4%"
+  },
+  {
+   "hex": "#B8AAA3",
+   "share": "4%"
+  },
+  {
+   "hex": "#E0CDBE",
+   "share": "4%"
+  }
+ ],
+ "motion": "Deposits grow gradually, drop by drop, so motion should be small and slow, and growth should show over long spans.",
+ "fits": [
+  "journals and history logs",
+  "collection and archive apps",
+  "climate and data records"
+ ],
+ "careful": "The dark brown surroundings pull a screen into gloom, so keep the dark areas calm and let the warm stone carry the light.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:HallOfTheMountainKings.jpg",
+  "author": "Rls",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Speleothem"
+}

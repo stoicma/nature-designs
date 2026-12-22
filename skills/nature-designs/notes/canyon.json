@@ -1,0 +1,79 @@
+{
+ "name": "Canyon",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "A mile of rock layers read from the rim down, with the oldest at the bottom.",
+ "structures": [
+  {
+   "part": "rock layers from rim to river",
+   "holds": "Stacked layers in time order, oldest at the bottom.",
+   "use": "A year of history as layers you scroll down, the versions of a file, savings history by year."
+  },
+  {
+   "part": "five life zones from rim to river",
+   "holds": "Five named bands along one scale.",
+   "use": "Five tiers of a plan, a depth scale with five named ranges, a risk scale from low to high."
+  },
+  {
+   "part": "a river cutting through all the layers",
+   "holds": "One path that crosses every layer from top to bottom.",
+   "use": "A user path cutting through levels, a depth bar for a hike, a progress line through all stages."
+  }
+ ],
+ "look": "Red, orange and brown rock under a deep blue sky, with a thin blue-green river and dark green pine in front, bright and warm.",
+ "colours": [
+  {
+   "hex": "#110E1D",
+   "share": "13%"
+  },
+  {
+   "hex": "#5A452B",
+   "share": "11%"
+  },
+  {
+   "hex": "#342A2B",
+   "share": "11%"
+  },
+  {
+   "hex": "#C4DEF0",
+   "share": "11%"
+  },
+  {
+   "hex": "#1B9BF7",
+   "share": "10%"
+  },
+  {
+   "hex": "#80778A",
+   "share": "10%"
+  },
+  {
+   "hex": "#886335",
+   "share": "9%"
+  },
+  {
+   "hex": "#405088",
+   "share": "8%"
+  },
+  {
+   "hex": "#80BFF0",
+   "share": "8%"
+  },
+  {
+   "hex": "#BF8D5E",
+   "share": "7%"
+  }
+ ],
+ "motion": "The river keeps cutting down while the cliffs retreat, deepening and widening the canyon, so change is slow, steady and one way.",
+ "fits": [
+  "history and versioning tools",
+  "outdoor and hiking apps",
+  "layered reports"
+ ],
+ "careful": "Red rock under a blue sky is loud, so on a calm product use one layer colour and leave the rest neutral.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg",
+  "author": "Lennart Sikkema",
+  "licence": "CC BY 3.0"
+ },
+ "wikipedia": "Grand Canyon"
+}

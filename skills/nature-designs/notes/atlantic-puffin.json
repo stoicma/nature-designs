@@ -1,0 +1,75 @@
+{
+ "name": "Atlantic puffin",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "A bold orange beak on a black and white body gives a design one loud accent against a quiet set of neutrals.",
+ "structures": [
+  {
+   "part": "an orange-red beak with yellow marks",
+   "holds": "One bright accent on a calm base.",
+   "use": "A single primary button in orange on a monochrome app, a highlighted price in a table, a brand mark with one strong colour."
+  },
+  {
+   "part": "colour fading in winter and returning in spring",
+   "holds": "One style that changes with the season.",
+   "use": "A seasonal theme switch, a profile badge that shows breeding or off time, a store banner that follows the calendar."
+  },
+  {
+   "part": "a chick fledging after about 6 weeks",
+   "holds": "A short path from start to launch.",
+   "use": "A six-week course tracker, a launch countdown, a progress bar for a short programme."
+  }
+ ],
+ "look": "Black back, white chest and pale grey face with an orange-red beak and orange feet, on mossy grey-green rock and a blue-grey sea, in soft overcast light.",
+ "colours": [
+  {
+   "hex": "#8796AC",
+   "share": "51%"
+  },
+  {
+   "hex": "#757261",
+   "share": "9%"
+  },
+  {
+   "hex": "#929178",
+   "share": "9%"
+  },
+  {
+   "hex": "#595348",
+   "share": "7%"
+  },
+  {
+   "hex": "#393638",
+   "share": "7%"
+  },
+  {
+   "hex": "#B3B299",
+   "share": "7%"
+  },
+  {
+   "hex": "#1B1A20",
+   "share": "5%"
+  },
+  {
+   "hex": "#DBDDD5",
+   "share": "4%"
+  },
+  {
+   "hex": "#C57929",
+   "share": "2%"
+  }
+ ],
+ "motion": "It dives and uses its wings for propulsion, so motion can be quick and short, with snappy entries and small dips.",
+ "fits": [
+  "travel and island tourism",
+  "brand and logo systems",
+  "seasonal event sites"
+ ],
+ "careful": "Names like clown of the sea and the bright beak can read as comic, so use it with restraint on a serious brand.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Atlantic puffin"
+}

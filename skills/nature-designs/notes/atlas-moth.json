@@ -1,0 +1,79 @@
+{
+ "name": "Atlas moth",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "A wingspan of 25 to 30 cm, two wing tips shaped like snake heads and a life that runs from cocoon to silk.",
+ "structures": [
+  {
+   "part": "one of the largest wingspans",
+   "holds": "A place in a ranking of sizes.",
+   "use": "A ranked size list with one item marked, storage plans ranked by size, teams ranked by headcount."
+  },
+  {
+   "part": "wing tip that looks like a snake head",
+   "holds": "One shape that can be read two ways.",
+   "use": "A logo mark with a hidden second shape, an icon with a double meaning, a loading mark that turns into a symbol."
+  },
+  {
+   "part": "cocoon to moth to silk",
+   "holds": "A path from raw material to finished product.",
+   "use": "A supply chain from raw to shipped, an order tracker, a build pipeline."
+  }
+ ],
+ "look": "Warm rust and red-brown wings with cream and black markings on bright green fern fronds, in soft, bright daylight.",
+ "colours": [
+  {
+   "hex": "#3F6515",
+   "share": "15%"
+  },
+  {
+   "hex": "#294C08",
+   "share": "15%"
+  },
+  {
+   "hex": "#6E3820",
+   "share": "12%"
+  },
+  {
+   "hex": "#866646",
+   "share": "10%"
+  },
+  {
+   "hex": "#63862B",
+   "share": "9%"
+  },
+  {
+   "hex": "#96977D",
+   "share": "9%"
+  },
+  {
+   "hex": "#F2F7F6",
+   "share": "8%"
+  },
+  {
+   "hex": "#BEC7AE",
+   "share": "8%"
+  },
+  {
+   "hex": "#93B733",
+   "share": "8%"
+  },
+  {
+   "hex": "#342814",
+   "share": "7%"
+  }
+ ],
+ "motion": "Its life runs in stages, from cocoon to adult moth, so each stage holds still before the next one starts.",
+ "fits": [
+  "textile and fashion brands",
+  "craft and heritage shops",
+  "museum and collection sites"
+ ],
+ "careful": "The dense red-brown pattern is busy, so text over the wings loses contrast, and the snake-head tips can look creepy.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Attacus_atlas_qtl3.jpg",
+  "author": "Quartl",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Attacus atlas"
+}

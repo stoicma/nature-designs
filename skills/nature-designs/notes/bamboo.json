@@ -1,0 +1,79 @@
+{
+ "name": "Bamboo",
+ "kind": "plant",
+ "habitat": "Jungle",
+ "line": "Many equal stems from one root, a rise of up to 119 cm in a day and a flowering about once in half a century.",
+ "structures": [
+  {
+   "part": "culms rising from one rhizome",
+   "holds": "One root with many equal stems rising from it.",
+   "use": "A parent account with many sub-accounts, a bar chart as a grove of stems, a nav with many equal columns."
+  },
+  {
+   "part": "growth of up to 119 cm a day",
+   "holds": "A rate of growth per day.",
+   "use": "A daily gain as a rising stem, a savings rate, a follower count per day."
+  },
+  {
+   "part": "flowering about once in half a century",
+   "holds": "One rare event that releases a great many at once.",
+   "use": "A yearly bonus drop, a rare launch day, an anniversary summary."
+  }
+ ],
+ "look": "Pale grey-green stems with fine rings against fresh bright green leaves above and fern green below, in cool, soft canopy light.",
+ "colours": [
+  {
+   "hex": "#383930",
+   "share": "16%"
+  },
+  {
+   "hex": "#4C4B46",
+   "share": "15%"
+  },
+  {
+   "hex": "#61605C",
+   "share": "13%"
+  },
+  {
+   "hex": "#59732B",
+   "share": "12%"
+  },
+  {
+   "hex": "#495729",
+   "share": "11%"
+  },
+  {
+   "hex": "#797773",
+   "share": "9%"
+  },
+  {
+   "hex": "#24231F",
+   "share": "8%"
+  },
+  {
+   "hex": "#719632",
+   "share": "7%"
+  },
+  {
+   "hex": "#969497",
+   "share": "6%"
+  },
+  {
+   "hex": "#BDBAC7",
+   "share": "3%"
+  }
+ ],
+ "motion": "It shoots up fast in one season and each culm then stops growing, so growth animations can rise quickly and then stay still.",
+ "fits": [
+  "sustainable and eco brands",
+  "growth and savings trackers",
+  "wellness and spa sites"
+ ],
+ "careful": "Tight, repeated vertical lines can look like a barcode, so give the stems air and keep text off them.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg",
+  "author": "Kamakura",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Phyllostachys edulis"
+}

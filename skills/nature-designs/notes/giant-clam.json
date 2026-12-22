@@ -1,0 +1,79 @@
+{
+ "name": "Giant clam",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A wavy shell edge opens by day to show a mantle packed with algae, so one object can hide a rich surface and reveal it with light.",
+ "structures": [
+  {
+   "part": "vertical folds in the shell",
+   "holds": "A count of repeated ridges that works as an identity mark.",
+   "use": "A scalloped edge on a card or tab bar, a ridge pattern that counts steps, a brand mark built from a fixed number of folds."
+  },
+  {
+   "part": "hundreds to thousands of eyespots along the mantle edge",
+   "holds": "Many tiny sensors spread along one edge, each reading light.",
+   "use": "A row of sensor tiles on a monitoring screen, a heat strip along the edge of a card, a light level strip in a smart home app."
+  },
+  {
+   "part": "algae that supply 65 to 70 percent of nutrition",
+   "holds": "A share of a whole split between two sources.",
+   "use": "A budget bar split between own income and partner income, an energy mix of sun against grid, a food split chart."
+  }
+ ],
+ "look": "A grey-white shell crusted with pale growth and orange and brown corals, with dark blue and gold mantle inside the folds, on pale blue-green sand in clear, soft daylight.",
+ "colours": [
+  {
+   "hex": "#CAD7D9",
+   "share": "17%"
+  },
+  {
+   "hex": "#A7ACA9",
+   "share": "17%"
+  },
+  {
+   "hex": "#B7C6C6",
+   "share": "17%"
+  },
+  {
+   "hex": "#8D8C85",
+   "share": "10%"
+  },
+  {
+   "hex": "#505050",
+   "share": "10%"
+  },
+  {
+   "hex": "#6B6E6B",
+   "share": "9%"
+  },
+  {
+   "hex": "#1F1618",
+   "share": "7%"
+  },
+  {
+   "hex": "#323235",
+   "share": "7%"
+  },
+  {
+   "hex": "#55311F",
+   "share": "2%"
+  },
+  {
+   "hex": "#895431",
+   "share": "2%"
+  }
+ ],
+ "motion": "The clam opens its shell in daylight and partly closes when light dims or an object moves, so motion in an interface can open in light and narrow when something passes over it.",
+ "fits": [
+  "energy and solar dashboards",
+  "ocean and dive sites",
+  "sensor and monitoring tools"
+ ],
+ "careful": "The crusted, bumpy shell looks rough and the open mouth can read as a trap, so keep to the clean wave outline and soft colour.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Giant_clam_(Tridacna_gigas)_Michaelmas_Cay.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Giant clam"
+}

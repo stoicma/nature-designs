@@ -1,0 +1,71 @@
+{
+ "name": "African elephant",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "A herd led by a matriarch, with large ears that shed heat and a daily budget of food and water.",
+ "structures": [
+  {
+   "part": "the family unit led by a matriarch",
+   "holds": "A tree of parents and children with one lead node.",
+   "use": "A team or family account with one owner at the top, a shared household budget, a class with one teacher and its pupils."
+  },
+  {
+   "part": "daily intake of food and water",
+   "holds": "One thing against a baseline, measured each day.",
+   "use": "A water tracker with a daily target, a calorie budget against need, a data allowance used so far this month."
+  },
+  {
+   "part": "group size by wet and dry season",
+   "holds": "A cycle where the count swells and shrinks with the weather.",
+   "use": "A seasonal sales chart, a gym attendance calendar by month, a usage curve that grows in busy months."
+  }
+ ],
+ "look": "Warm grey skin on pale straw grass under a flat slate sky, dry and soft with low warm light.",
+ "colours": [
+  {
+   "hex": "#949399",
+   "share": "32%"
+  },
+  {
+   "hex": "#E7C793",
+   "share": "20%"
+  },
+  {
+   "hex": "#9B7F62",
+   "share": "12%"
+  },
+  {
+   "hex": "#D4B384",
+   "share": "11%"
+  },
+  {
+   "hex": "#826B52",
+   "share": "9%"
+  },
+  {
+   "hex": "#B49675",
+   "share": "8%"
+  },
+  {
+   "hex": "#66533F",
+   "share": "6%"
+  },
+  {
+   "hex": "#413324",
+   "share": "3%"
+  }
+ ],
+ "motion": "It walks with a slow, heavy stride, so screens move at an unhurried pace with long, soft easing and no sudden stops.",
+ "fits": [
+  "family and team apps",
+  "water and nutrition trackers",
+  "seasonal analytics dashboards"
+ ],
+ "careful": "Heavy grey and large forms make a layout feel slow and weighty, so use it where calm matters more than speed.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+  "author": "Giles Laurent",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "African bush elephant"
+}

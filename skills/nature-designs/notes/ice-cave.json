@@ -1,0 +1,75 @@
+{
+ "name": "Ice cave",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Layers of old ice, clear pillars and frozen waterfalls inside a dark cave show how time and light can be built into a single space.",
+ "structures": [
+  {
+   "part": "accumulation bands revealed in the ice",
+   "holds": "Layers laid down over time, readable in a cut.",
+   "use": "A version history drawn as layers, an audit log with bands by period, a storage chart stacked by age."
+  },
+  {
+   "part": "static and cyclical ice caves",
+   "holds": "Two states of the same thing, one fixed and one that cycles through the year.",
+   "use": "A fixed plan against a seasonal plan, a stable price against a rotating price, a pinned task against a recurring task."
+  },
+  {
+   "part": "six types of ice, each made by a different process",
+   "holds": "A set of types, each with its own source.",
+   "use": "A tag list by source, a file type filter, a feed split by origin."
+  }
+ ],
+ "look": "Pale blue-white ice and smooth green ice in the foreground, against dark red-brown rock, lit by small warm spotlights and cold light inside the cave.",
+ "colours": [
+  {
+   "hex": "#1A120D",
+   "share": "47%"
+  },
+  {
+   "hex": "#1E331C",
+   "share": "14%"
+  },
+  {
+   "hex": "#343030",
+   "share": "11%"
+  },
+  {
+   "hex": "#3F484C",
+   "share": "9%"
+  },
+  {
+   "hex": "#316837",
+   "share": "8%"
+  },
+  {
+   "hex": "#556E81",
+   "share": "4%"
+  },
+  {
+   "hex": "#89919D",
+   "share": "3%"
+  },
+  {
+   "hex": "#726056",
+   "share": "3%"
+  },
+  {
+   "hex": "#B5D0E1",
+   "share": "2%"
+  }
+ ],
+ "motion": "Large ice masses are plastic and flow slowly under gravity, and air flow and sublimation sculpt them, so motion in an interface can be very slow, like a surface that creeps and a reveal that wears away to show layers.",
+ "fits": [
+  "archive and history tools",
+  "travel and tour sites",
+  "storage and data tools"
+ ],
+ "careful": "Dark rock with coloured lights can read as a game or a nightclub, so keep the layers and use a plain light ground.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Dachstein_Rieseneish%C3%B6hle_Parzifaldom_20210918.jpg",
+  "author": "Tigerente",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Ice cave"
+}

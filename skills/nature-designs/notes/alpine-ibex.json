@@ -1,0 +1,79 @@
+{
+ "name": "Alpine ibex",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "Ridged horns that grow as a long curve, and a herd that splits by sex, give a design a clear scale for age and status.",
+ "structures": [
+  {
+   "part": "transverse ridges along the horn",
+   "holds": "A row of marks in time order along one growing line.",
+   "use": "A reading streak as ridges on a bar, a project timeline as ridges on a curve, a plant care log along a stem."
+  },
+  {
+   "part": "males and females living apart",
+   "holds": "Two groups with a clear split and a rare meeting point.",
+   "use": "A two-column comparison with one overlap zone, a calendar with separate work and home lanes, a split bill between two people."
+  },
+  {
+   "part": "sharp hooves on steep cliffs",
+   "holds": "A path that climbs through steep and flat parts.",
+   "use": "A hike elevation profile, a savings curve with steep and flat years, a progress path with hard stages."
+  }
+ ],
+ "look": "Brown-grey fur and tan horns on pale blue snow, under a soft pink and violet dusk sky, cold and calm.",
+ "colours": [
+  {
+   "hex": "#89AFD0",
+   "share": "22%"
+  },
+  {
+   "hex": "#324A66",
+   "share": "15%"
+  },
+  {
+   "hex": "#3C4046",
+   "share": "11%"
+  },
+  {
+   "hex": "#E1C2C4",
+   "share": "10%"
+  },
+  {
+   "hex": "#575C62",
+   "share": "9%"
+  },
+  {
+   "hex": "#292E35",
+   "share": "9%"
+  },
+  {
+   "hex": "#7197BB",
+   "share": "8%"
+  },
+  {
+   "hex": "#CDABC4",
+   "share": "8%"
+  },
+  {
+   "hex": "#426C9B",
+   "share": "5%"
+  },
+  {
+   "hex": "#16171B",
+   "share": "4%"
+  }
+ ],
+ "motion": "Males fight with their horns in the breeding season and the species is active all year, so most motion stays steady, with rare sharp, short clashes for key events.",
+ "fits": [
+  "outdoor and hiking apps",
+  "progress and streak trackers",
+  "editorial and nature sites"
+ ],
+ "careful": "Big curved horns and fighting males can push a design towards heavy or macho, so keep the horns as a line motif and the rest light.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg",
+  "author": "Giles Laurent",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Alpine ibex"
+}

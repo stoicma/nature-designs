@@ -1,0 +1,15 @@
+{
+  "name": "nature-designs",
+  "displayName": "Nature Designs",
+  "version": "1.0.0",
+  "description": "Your AI-made app looks generic? Get three design directions of its own, each taken from a natural subject whose structure fits your content. Every direction has a layout idea, colours from a real photo and one signature motion. Claude builds the one you pick.",
+  "author": { "name": "Marko Stokić", "url": "https://stokic.ai" },
+  "homepage": "https://stokic.ai/nature",
+  "repository": "https://github.com/stoicma/nature-designs",
+  "license": "MIT",
+  "keywords": ["design", "design direction", "ui", "web design", "app design", "inspiration", "layout", "colour palette", "nature"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/stoicma/nature-designs#readme",
+  "supportUrl": "https://github.com/stoicma/nature-designs/issues",
+  "privacyPolicyUrl": "https://github.com/stoicma/nature-designs/blob/main/PRIVACY.md"
+}

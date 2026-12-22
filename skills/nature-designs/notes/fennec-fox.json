@@ -1,0 +1,79 @@
+{
+ "name": "Fennec fox",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "Huge ears that shed heat and listen for prey, pale sand-coloured fur and a burrow with many entrances teach how one oversized part can do two jobs.",
+ "structures": [
+  {
+   "part": "ears that dissipate heat and locate prey",
+   "holds": "One large element that serves two purposes at once.",
+   "use": "A header that holds navigation and search, a scroll bar that also shows progress, a notification badge that is also a shortcut."
+  },
+  {
+   "part": "a den with up to 15 entrances",
+   "holds": "A network of connected chambers with many ways in.",
+   "use": "A site with several entry pages to one core, a floor plan with many doors, a shared workspace where teams link their rooms."
+  },
+  {
+   "part": "activity in the cool night hours",
+   "holds": "A daily window with an on period and an off period.",
+   "use": "A dark mode that follows the clock, a quiet hours schedule for alerts, a shift planner."
+  }
+ ],
+ "look": "Sand-coloured fur with cream ears, face and paws and a dark-tipped tail, against grey rock in soft even light.",
+ "colours": [
+  {
+   "hex": "#423B4C",
+   "share": "19%"
+  },
+  {
+   "hex": "#524958",
+   "share": "18%"
+  },
+  {
+   "hex": "#6C5B62",
+   "share": "13%"
+  },
+  {
+   "hex": "#362D37",
+   "share": "11%"
+  },
+  {
+   "hex": "#AD9285",
+   "share": "10%"
+  },
+  {
+   "hex": "#807482",
+   "share": "9%"
+  },
+  {
+   "hex": "#BDAEAE",
+   "share": "8%"
+  },
+  {
+   "hex": "#98725C",
+   "share": "6%"
+  },
+  {
+   "hex": "#D5D1E3",
+   "share": "4%"
+  },
+  {
+   "hex": "#1D1415",
+   "share": "2%"
+  }
+ ],
+ "motion": "It is mostly active at night to escape the heat, so motion in an interface can stay calm and small by day and wake up in the evening with the dark theme.",
+ "fits": [
+  "weather and climate apps",
+  "night mode and sleep apps",
+  "pet and family brands"
+ ],
+ "careful": "A cute big-eared animal can pull a serious product towards a toy look, and fennecs are trapped for sale as pets, so use the ear shape as a motif and keep live pet imagery out.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+  "author": "Drew Avery",
+  "licence": "CC BY 2.0"
+ },
+ "wikipedia": "Fennec fox"
+}

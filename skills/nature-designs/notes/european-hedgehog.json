@@ -1,0 +1,79 @@
+{
+ "name": "European hedgehog",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "Thousands of spines, a weight that swings with the seasons and a diet led by earthworms give a design a protective coat and a yearly curve.",
+ "structures": [
+  {
+   "part": "up to 6000 spines",
+   "holds": "Many equal items covering one surface.",
+   "use": "A security status as a coat of tiny ticks, a grid of cells for tasks done, a heatmap of day cells."
+  },
+  {
+   "part": "weight that swings with the seasons",
+   "holds": "A path that rises and falls over a year.",
+   "use": "Body weight or savings across a year, a seasonal energy line, a stock-up bar before winter."
+  },
+  {
+   "part": "diet led by earthworms",
+   "holds": "A ranking with one large share on top.",
+   "use": "A diet breakdown, spending by category sorted by size, time by app."
+  }
+ ],
+ "look": "Grey-brown and cream spines on a brown and green ground of grass and fallen golden leaves, in soft late-autumn light.",
+ "colours": [
+  {
+   "hex": "#735A40",
+   "share": "15%"
+  },
+  {
+   "hex": "#84745A",
+   "share": "15%"
+  },
+  {
+   "hex": "#454F20",
+   "share": "11%"
+  },
+  {
+   "hex": "#5B6928",
+   "share": "10%"
+  },
+  {
+   "hex": "#524433",
+   "share": "10%"
+  },
+  {
+   "hex": "#A2957B",
+   "share": "10%"
+  },
+  {
+   "hex": "#AD7A3C",
+   "share": "9%"
+  },
+  {
+   "hex": "#CFAB65",
+   "share": "8%"
+  },
+  {
+   "hex": "#2F2B20",
+   "share": "7%"
+  },
+  {
+   "hex": "#7D8A3A",
+   "share": "5%"
+  }
+ ],
+ "motion": "It has a hesitant gait and often stops to smell the air, so use short moves with pauses and an ease that starts and stops softly.",
+ "fits": [
+  "nutrition and diet apps",
+  "seasonal budgeting tools",
+  "security status dashboards"
+ ],
+ "careful": "Spines suggest prickly and defensive, so keep to soft brown and use few spiky edges on a friendly onboarding screen.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg",
+  "author": "Jörg Hempel",
+  "licence": "CC BY-SA 2.0 de"
+ },
+ "wikipedia": "European hedgehog"
+}

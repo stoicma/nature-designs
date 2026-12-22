@@ -1,0 +1,75 @@
+{
+ "name": "Cornflower",
+ "kind": "plant",
+ "habitat": "Fields",
+ "line": "A ring of petals around a dense centre, branched stems and a summer-long season give a design one clear hub and a long span.",
+ "structures": [
+  {
+   "part": "ring of large petals around a central cluster",
+   "holds": "One core with items arranged around it.",
+   "use": "Contacts around a person in the middle, categories around a total, a radial menu."
+  },
+  {
+   "part": "grey-green branched stem",
+   "holds": "A tree of parents and children.",
+   "use": "A folder tree, an org chart, a comment thread with replies."
+  },
+  {
+   "part": "flowering all summer",
+   "holds": "A span of time with a start and an end.",
+   "use": "A season pass bar showing days left, a campaign calendar band, a bloom window on a timeline."
+  }
+ ],
+ "look": "Intense blue petals with a dark violet centre on a soft green and dry-earth beige ground, in gentle daylight.",
+ "colours": [
+  {
+   "hex": "#88954E",
+   "share": "33%"
+  },
+  {
+   "hex": "#A19971",
+   "share": "17%"
+  },
+  {
+   "hex": "#707E3A",
+   "share": "17%"
+  },
+  {
+   "hex": "#626631",
+   "share": "9%"
+  },
+  {
+   "hex": "#B1B179",
+   "share": "9%"
+  },
+  {
+   "hex": "#425BB2",
+   "share": "5%"
+  },
+  {
+   "hex": "#527ADC",
+   "share": "5%"
+  },
+  {
+   "hex": "#2E2B64",
+   "share": "2%"
+  },
+  {
+   "hex": "#727894",
+   "share": "2%"
+  }
+ ],
+ "motion": "It flowers steadily across the whole summer, so a long, even rhythm with no spikes suits it.",
+ "fits": [
+  "calm wellness apps",
+  "finance dashboards",
+  "gardening and seed shops"
+ ],
+ "careful": "One saturated blue on a muted ground is hard to pair with other accents, and the thin spiky petals blur at small icon sizes.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg",
+  "author": "Orikrin1998",
+  "licence": "CC BY 3.0"
+ },
+ "wikipedia": "Centaurea cyanus"
+}

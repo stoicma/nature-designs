@@ -1,0 +1,63 @@
+{
+ "name": "Eurasian beaver",
+ "kind": "animal",
+ "habitat": "Forest",
+ "line": "Dams that hold water and a comeback from 1,200 animals to 1.5 million give a design a filling reserve and a recovery curve.",
+ "structures": [
+  {
+   "part": "dams that trap sediment and hold water",
+   "holds": "A reserve that fills behind a barrier up to a level.",
+   "use": "A budget as a pond with a waterline, a battery or data allowance as a level, a savings pot behind a dam wall."
+  },
+  {
+   "part": "a population back from 1,200 to 1.5 million",
+   "holds": "A path that falls to a low and then climbs.",
+   "use": "A recovery curve after a low point, user growth after a dip, a comeback line across decades."
+  },
+  {
+   "part": "a keystone species that shapes its ecosystem",
+   "holds": "One part that many others depend on.",
+   "use": "A dependency tree with one core module, an org chart around one key role, a map of services around a hub."
+  }
+ ],
+ "look": "Dark brown wet fur and pale straw reeds over still, near-black water with copper reflections, in low warm light.",
+ "colours": [
+  {
+   "hex": "#483E34",
+   "share": "53%"
+  },
+  {
+   "hex": "#221D20",
+   "share": "29%"
+  },
+  {
+   "hex": "#68584A",
+   "share": "7%"
+  },
+  {
+   "hex": "#7E6C5B",
+   "share": "5%"
+  },
+  {
+   "hex": "#998470",
+   "share": "4%"
+  },
+  {
+   "hex": "#BAA48D",
+   "share": "2%"
+  }
+ ],
+ "motion": "The population recovered gradually over a century, and water behind a dam rises slowly, so fills should rise slowly and then level out.",
+ "fits": [
+  "budget and savings apps",
+  "utility and energy dashboards",
+  "environment and water tools"
+ ],
+ "careful": "Near-black water and brown fur make a heavy dark scheme that can hide text, so add a light surface for data.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg",
+  "author": "Per Harald Olsen",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Eurasian beaver"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Silver birch",
+ "kind": "plant",
+ "habitat": "Forest",
+ "line": "White bark, many slim trunks in one stand and wind-spread seeds give a design a field of equal columns in a pale palette.",
+ "structures": [
+  {
+   "part": "many slim trunks in one stand",
+   "holds": "Many equal items side by side.",
+   "use": "Thirty days as thin columns, a team as a grove of bars, a set of daily readings as vertical lines."
+  },
+  {
+   "part": "white bark that sheds regularly",
+   "holds": "A surface that sheds its old layer to show the new.",
+   "use": "A pull-to-refresh that peels the old view away, an archive of past versions peeling off, read and unread cards."
+  },
+  {
+   "part": "the first tree on bare or burnt land",
+   "holds": "A starting point that makes room for what follows.",
+   "use": "A roadmap with a first milestone and what comes after, a skill tree with one root, a getting-started flow."
+  }
+ ],
+ "look": "White trunks with dark marks and fresh light green leaves over bright green undergrowth, in bright diffuse daylight.",
+ "colours": [
+  {
+   "hex": "#5D7835",
+   "share": "19%"
+  },
+  {
+   "hex": "#769146",
+   "share": "17%"
+  },
+  {
+   "hex": "#445F26",
+   "share": "14%"
+  },
+  {
+   "hex": "#92AC4E",
+   "share": "10%"
+  },
+  {
+   "hex": "#748164",
+   "share": "9%"
+  },
+  {
+   "hex": "#5A6546",
+   "share": "8%"
+  },
+  {
+   "hex": "#354423",
+   "share": "8%"
+  },
+  {
+   "hex": "#909E83",
+   "share": "8%"
+  },
+  {
+   "hex": "#B3BCB0",
+   "share": "5%"
+  },
+  {
+   "hex": "#E4E6E5",
+   "share": "3%"
+  }
+ ],
+ "motion": "Its seeds are light and winged and carried by the wind, so motion can be a slow sideways drift that ends in a soft settle.",
+ "fits": [
+  "habit and streak trackers",
+  "wellness and meditation apps",
+  "calendar and planning tools"
+ ],
+ "careful": "Many thin vertical lines with busy leaf texture can make text hard to read, so keep body copy on a plain panel.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg",
+  "author": "Percita at Flickr",
+  "licence": "CC BY-SA 2.0"
+ },
+ "wikipedia": "Betula pendula"
+}

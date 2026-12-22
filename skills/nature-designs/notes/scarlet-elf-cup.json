@@ -1,0 +1,79 @@
+{
+ "name": "Scarlet elf cup",
+ "kind": "fungus",
+ "habitat": "Forest",
+ "line": "Small red cups with a pale outside give a design a bright interior, a row of equal slots and a short cool-season window.",
+ "structures": [
+  {
+   "part": "a red interior and a lighter exterior",
+   "holds": "Two layers, a bright inside and a calm outside.",
+   "use": "A card with a bright detail inside, a collapsed row that shows colour on open, a reward or gift card."
+  },
+  {
+   "part": "a row of cups on a branch",
+   "holds": "A row of equal items.",
+   "use": "Five tasks in a row of cups, a stepper with cup-like slots, a week of containers filled or empty."
+  },
+  {
+   "part": "fruiting in winter and early spring",
+   "holds": "A short stretch in the cooler months.",
+   "use": "A winter to spring window as a bar, a seasonal event ribbon, a short campaign timeline."
+  }
+ ],
+ "look": "Saturated scarlet cups with orange outsides on bright green moss and brown leaf litter, in soft damp light.",
+ "colours": [
+  {
+   "hex": "#5C974C",
+   "share": "15%"
+  },
+  {
+   "hex": "#426934",
+   "share": "13%"
+  },
+  {
+   "hex": "#8A817C",
+   "share": "13%"
+  },
+  {
+   "hex": "#323C2C",
+   "share": "12%"
+  },
+  {
+   "hex": "#151614",
+   "share": "9%"
+  },
+  {
+   "hex": "#81C182",
+   "share": "9%"
+  },
+  {
+   "hex": "#555764",
+   "share": "9%"
+  },
+  {
+   "hex": "#BD2C2B",
+   "share": "8%"
+  },
+  {
+   "hex": "#E87669",
+   "share": "6%"
+  },
+  {
+   "hex": "#C1AEAA",
+   "share": "6%"
+  }
+ ],
+ "motion": "The cups appear in the cooler months on damp forest floors, so reveals can be small and quiet and the colour does the work.",
+ "fits": [
+  "reward and gift cards",
+  "calendar and seasonal apps",
+  "container and slot components"
+ ],
+ "careful": "Scarlet on green is the pair many products use for error and success, so use it as one calm accent only.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sarcoscypha_coccinea_74716.jpg",
+  "author": "This image was created by user Ryane Snow (sno…",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Sarcoscypha coccinea"
+}

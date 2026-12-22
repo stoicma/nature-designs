@@ -1,0 +1,79 @@
+{
+ "name": "Coral reef",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "Many small polyps build one dense body that holds far more life than its size suggests.",
+ "structures": [
+  {
+   "part": "colonies of polyps held together",
+   "holds": "Many equal small units that join into one body.",
+   "use": "A habit tracker where each day is a polyp in one colony, a team of contributors as one cluster, a collection as a growing mass."
+  },
+  {
+   "part": "under 0.1% of the ocean, home to 25% of species",
+   "holds": "A small area that carries a large share of the whole.",
+   "use": "A revenue view where a few clients carry a quarter of income, a thin bright slice in a donut chart, a map with one small hotspot."
+  },
+  {
+   "part": "fringing reef, barrier reef, then atoll",
+   "holds": "Three named stages in time order.",
+   "use": "A savings goal in three stages, onboarding as three steps that grow outward, a skill with named levels."
+  }
+ ],
+ "look": "Clear turquoise water around orange, coral pink and purple plates, lit from above in bright light.",
+ "colours": [
+  {
+   "hex": "#23B8FA",
+   "share": "22%"
+  },
+  {
+   "hex": "#0C0808",
+   "share": "15%"
+  },
+  {
+   "hex": "#2696F5",
+   "share": "15%"
+  },
+  {
+   "hex": "#266AB0",
+   "share": "10%"
+  },
+  {
+   "hex": "#312220",
+   "share": "9%"
+  },
+  {
+   "hex": "#394659",
+   "share": "7%"
+  },
+  {
+   "hex": "#986861",
+   "share": "6%"
+  },
+  {
+   "hex": "#6C3E28",
+   "share": "6%"
+  },
+  {
+   "hex": "#B9979B",
+   "share": "5%"
+  },
+  {
+   "hex": "#CED5E1",
+   "share": "4%"
+  }
+ ],
+ "motion": "Reefs grow upward to keep pace with a rising sea, so change is slow and steady, and growth on screen should build quietly over days rather than pop.",
+ "fits": [
+  "team and community dashboards",
+  "collection and portfolio apps",
+  "ocean and environment apps"
+ ],
+ "careful": "Many saturated colours at once read as a children's app on a serious product, so keep the water as the ground and use one or two coral tones.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg",
+  "author": "Toby Hudson",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Coral reef"
+}

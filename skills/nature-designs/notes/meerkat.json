@@ -1,0 +1,79 @@
+{
+ "name": "Meerkat",
+ "kind": "animal",
+ "habitat": "Savannah",
+ "line": "A pack on watch, with a burrow of tunnels on two or three levels and an alarm call for each threat.",
+ "structures": [
+  {
+   "part": "a burrow of two or three levels of tunnels",
+   "holds": "A tree of connected rooms in layers.",
+   "use": "A nested folder view, a map of a building by floor, an app with layers of settings."
+  },
+  {
+   "part": "one lookout standing watch while others feed",
+   "holds": "One item guards a larger group.",
+   "use": "A security status shown above a list, a monitor icon on a card, a watch-person role in a team app."
+  },
+  {
+   "part": "a pack of two to 30 with a social hierarchy",
+   "holds": "A ranked group with breeders and helpers.",
+   "use": "A team with leads and support roles, a family tree of roles, a leaderboard with rank bands."
+  }
+ ],
+ "look": "Warm sandy fur on bright red-orange earth against a soft gold blur of grass, low golden light.",
+ "colours": [
+  {
+   "hex": "#592916",
+   "share": "15%"
+  },
+  {
+   "hex": "#5F3F24",
+   "share": "13%"
+  },
+  {
+   "hex": "#7F3618",
+   "share": "13%"
+  },
+  {
+   "hex": "#75512B",
+   "share": "12%"
+  },
+  {
+   "hex": "#BD8137",
+   "share": "11%"
+  },
+  {
+   "hex": "#A57133",
+   "share": "11%"
+  },
+  {
+   "hex": "#945A2A",
+   "share": "9%"
+  },
+  {
+   "hex": "#D09748",
+   "share": "8%"
+  },
+  {
+   "hex": "#381B12",
+   "share": "6%"
+  },
+  {
+   "hex": "#E6B86C",
+   "share": "3%"
+  }
+ ],
+ "motion": "They stay alert and retreat to the burrow at danger, so use calm idle states and a fast dive when an alert fires.",
+ "fits": [
+  "security and monitoring apps",
+  "team and family tools",
+  "alert and notification centres"
+ ],
+ "careful": "Cute upright poses make a serious product look like a children's app.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Meerkat"
+}

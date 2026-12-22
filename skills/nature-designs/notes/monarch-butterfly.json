@@ -1,0 +1,75 @@
+{
+ "name": "Monarch butterfly",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "A relay route shared across generations, a yearly loop and mirrored wings give a design ways to show long trips in stages.",
+ "structures": [
+  {
+   "part": "multi-generation migration",
+   "holds": "One long route split into legs, each carried by a different traveller.",
+   "use": "A project handed from person to person, a delivery route in legs, a shift relay across a week."
+  },
+  {
+   "part": "the yearly trip south and back north",
+   "holds": "A cycle with a long pause at one end.",
+   "use": "A year as a loop with a winter pause from November to mid-March, a subscription season dial, an annual budget cycle."
+  },
+  {
+   "part": "two matched wings with white dots",
+   "holds": "Two matched sets compared side by side.",
+   "use": "This year against last year as mirrored wings, income against spending, two people's calendars side by side."
+  }
+ ],
+ "look": "Burnt orange wings with black veins and white dots on a dark, blurred green ground, in soft daylight.",
+ "colours": [
+  {
+   "hex": "#4A4D22",
+   "share": "22%"
+  },
+  {
+   "hex": "#343716",
+   "share": "19%"
+  },
+  {
+   "hex": "#201F0D",
+   "share": "15%"
+  },
+  {
+   "hex": "#636236",
+   "share": "14%"
+  },
+  {
+   "hex": "#EA7116",
+   "share": "9%"
+  },
+  {
+   "hex": "#5B3427",
+   "share": "9%"
+  },
+  {
+   "hex": "#868050",
+   "share": "7%"
+  },
+  {
+   "hex": "#AB451A",
+   "share": "4%"
+  },
+  {
+   "hex": "#DDB789",
+   "share": "1%"
+  }
+ ],
+ "motion": "Adults fly at about 9 km/h, so movement is unhurried and steady, with no sudden stops.",
+ "fits": [
+  "travel and route planners",
+  "seasonal habit trackers",
+  "conservation and charity sites"
+ ],
+ "careful": "Orange and black can read as Halloween or warning signage, and the busy wing pattern clashes with text placed on top.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
+  "author": "and (c)2007 Derek Ramsey (Ram-Man)",
+  "licence": "GFDL 1.2"
+ },
+ "wikipedia": "Monarch butterfly"
+}

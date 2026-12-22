@@ -1,0 +1,79 @@
+{
+ "name": "Seven-spot ladybird",
+ "kind": "animal",
+ "habitat": "Fields",
+ "line": "Seven spots, four life stages and clusters that gather to hibernate give a design small, countable marks and clear steps.",
+ "structures": [
+  {
+   "part": "seven black spots on a red shell",
+   "holds": "A set of seven marks.",
+   "use": "A week as seven spots on a shell, seven daily goals ticked off, a seven-item checklist."
+  },
+  {
+   "part": "egg, larva, pupa, adult",
+   "holds": "A cycle of four stages in order.",
+   "use": "Order status from placed to delivered, a project phase tracker, a plant-care timeline."
+  },
+  {
+   "part": "clusters that gather to hibernate",
+   "holds": "Many small items gathered into one group.",
+   "use": "A map pin that groups nearby users, a cluster of related notifications, a household's devices in one card."
+  }
+ ],
+ "look": "Glossy scarlet shell with black spots and white patches on a soft green leaf and a darker green blur, in bright, fresh light.",
+ "colours": [
+  {
+   "hex": "#4C750A",
+   "share": "24%"
+  },
+  {
+   "hex": "#7FB341",
+   "share": "20%"
+  },
+  {
+   "hex": "#649910",
+   "share": "14%"
+  },
+  {
+   "hex": "#3A5A12",
+   "share": "14%"
+  },
+  {
+   "hex": "#1E2916",
+   "share": "13%"
+  },
+  {
+   "hex": "#CE3407",
+   "share": "6%"
+  },
+  {
+   "hex": "#921B03",
+   "share": "4%"
+  },
+  {
+   "hex": "#551907",
+   "share": "3%"
+  },
+  {
+   "hex": "#565E4B",
+   "share": "2%"
+  },
+  {
+   "hex": "#EAE6CB",
+   "share": "1%"
+  }
+ ],
+ "motion": "The life cycle takes about six weeks and moves in stages, so use step transitions with a short pause between stages instead of smooth growth.",
+ "fits": [
+  "weekly habit trackers",
+  "order and progress trackers",
+  "garden and pest-control apps"
+ ],
+ "careful": "Red with black dots reads as a toy or a children's app very quickly, so keep the dots few and the layout plain on a serious product.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
+  "author": "Dominik Stodulski",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Coccinella septempunctata"
+}

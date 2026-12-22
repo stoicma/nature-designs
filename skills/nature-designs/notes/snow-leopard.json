@@ -1,0 +1,79 @@
+{
+ "name": "Snow leopard",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "Rosette spots, a thick tail and broad paws show how a design can stay quiet and still grip steep, unstable ground.",
+ "structures": [
+  {
+   "part": "rosette spots on pale fur",
+   "holds": "Many marks of different size scattered over one calm base.",
+   "use": "A heatmap of activity as soft spots on a pale card, a photo library tagged by density, a map with clustered pins."
+  },
+  {
+   "part": "broad paws on snow",
+   "holds": "One load spread over a wide base so it does not sink.",
+   "use": "A dashboard where one heavy number sits on a wide footer, a long list with a wide scroll track, a form button with a large hit area."
+  },
+  {
+   "part": "a rocky range at 3,000 to 4,500 m",
+   "holds": "A band of values between a low and a high limit.",
+   "use": "An altitude band as a range slider, a safe temperature range on a thermostat, a budget floor and ceiling."
+  }
+ ],
+ "look": "Pale grey and cream fur with black rosettes on white snow and warm tan rock, in cold bright daylight.",
+ "colours": [
+  {
+   "hex": "#DED8D9",
+   "share": "16%"
+  },
+  {
+   "hex": "#F0EBEC",
+   "share": "15%"
+  },
+  {
+   "hex": "#A59683",
+   "share": "13%"
+  },
+  {
+   "hex": "#B5ACA9",
+   "share": "12%"
+  },
+  {
+   "hex": "#CBC2BE",
+   "share": "11%"
+  },
+  {
+   "hex": "#908372",
+   "share": "10%"
+  },
+  {
+   "hex": "#756C62",
+   "share": "9%"
+  },
+  {
+   "hex": "#5B534A",
+   "share": "6%"
+  },
+  {
+   "hex": "#3D3732",
+   "share": "4%"
+  },
+  {
+   "hex": "#191718",
+   "share": "3%"
+  }
+ ],
+ "motion": "It is mostly active at dawn and twilight and balances with a long tail on rock, so motion can be low-key, with slow fades and steady, controlled slides.",
+ "fits": [
+  "outdoor and hiking apps",
+  "wildlife and conservation sites",
+  "quiet luxury brands"
+ ],
+ "careful": "Long canine teeth and a predator's stare can read as aggressive, so keep the animal out of a health or finance product and use the spot pattern only.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+  "author": "Irbis1983",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Snow leopard"
+}

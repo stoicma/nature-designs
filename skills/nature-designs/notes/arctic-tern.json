@@ -1,0 +1,75 @@
+{
+ "name": "Arctic tern",
+ "kind": "animal",
+ "habitat": "Mountains",
+ "line": "The longest migration in the animal world gives a design a route, a round trip and a very long total.",
+ "structures": [
+  {
+   "part": "a round trip of about 70,900 km",
+   "holds": "A path that loops out and back over a year.",
+   "use": "A travel log as a looped route, a year in review as a full circle, a mileage tally for a runner."
+  },
+  {
+   "part": "two summers each year",
+   "holds": "A cycle with two peaks.",
+   "use": "A calendar with two busy seasons, a twin-peak sales chart, a weather app with two highs."
+  },
+  {
+   "part": "a lifespan of 15 to 30 years",
+   "holds": "A very long life against a very small body.",
+   "use": "A big-number card for years of use, a milestone timeline, a small icon with a very long streak."
+  }
+ ],
+ "look": "Pale grey body with a black cap and a bright red beak and feet, on a soft olive-green blur, with a yellow and white post, in gentle, even light.",
+ "colours": [
+  {
+   "hex": "#9C945F",
+   "share": "41%"
+  },
+  {
+   "hex": "#656748",
+   "share": "29%"
+  },
+  {
+   "hex": "#77764E",
+   "share": "15%"
+  },
+  {
+   "hex": "#D6D8E3",
+   "share": "4%"
+  },
+  {
+   "hex": "#B4B7CA",
+   "share": "3%"
+  },
+  {
+   "hex": "#9395A5",
+   "share": "3%"
+  },
+  {
+   "hex": "#776F74",
+   "share": "2%"
+  },
+  {
+   "hex": "#CD9C2B",
+   "share": "1%"
+  },
+  {
+   "hex": "#473C43",
+   "share": "1%"
+  }
+ ],
+ "motion": "It keeps moving between the Arctic and the Antarctic, so motion can be constant and light, with a loop that repeats.",
+ "fits": [
+  "travel and trip planners",
+  "mileage and run trackers",
+  "annual report sites"
+ ],
+ "careful": "A small, plain grey bird has little visual weight, so the story needs the big number and the route and not the picture.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Arctic_tern_(Sterna_paradisaea)_Flatey_3.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Arctic tern"
+}

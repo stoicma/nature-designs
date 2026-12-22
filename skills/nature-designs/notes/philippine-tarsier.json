@@ -1,0 +1,79 @@
+{
+ "name": "Philippine tarsier",
+ "kind": "animal",
+ "habitat": "Jungle",
+ "line": "The largest eye to body weight ratio of any mammal and a head that turns 180 degrees show how to see a lot from one still spot.",
+ "structures": [
+  {
+   "part": "pupils that shrink in bright light and fill the eye in the dark",
+   "holds": "A range from small to fully open, set by the light level.",
+   "use": "A screen brightness slider, a camera exposure control, a night mode that opens up the interface."
+  },
+  {
+   "part": "a head that rotates 180 degrees on fixed eyes",
+   "holds": "A fixed base with one part that turns to face any direction.",
+   "use": "A fixed nav bar with a turning content pane, a carousel on a fixed frame, a map that rotates around a fixed pin."
+  },
+  {
+   "part": "home ranges that differ in size between males and females",
+   "holds": "Two groups with different sized ranges around resting places.",
+   "use": "A comparison of two user groups on one map, split range bars for two plans, a coverage map by tier."
+  }
+ ],
+ "look": "Soft olive brown fur with big, glassy, amber brown eyes, clinging to a pale branch against a large, bright lime green leaf with clear veins.",
+ "colours": [
+  {
+   "hex": "#A5D424",
+   "share": "18%"
+  },
+  {
+   "hex": "#C9F149",
+   "share": "14%"
+  },
+  {
+   "hex": "#8AB818",
+   "share": "13%"
+  },
+  {
+   "hex": "#5B5836",
+   "share": "10%"
+  },
+  {
+   "hex": "#9A8F67",
+   "share": "10%"
+  },
+  {
+   "hex": "#7C724E",
+   "share": "10%"
+  },
+  {
+   "hex": "#B8AF85",
+   "share": "9%"
+  },
+  {
+   "hex": "#DAD6B5",
+   "share": "6%"
+  },
+  {
+   "hex": "#6F861F",
+   "share": "5%"
+  },
+  {
+   "hex": "#403B32",
+   "share": "4%"
+  }
+ ],
+ "motion": "Its ears move almost all the time and it can jump at least 3 m from tree to tree, so motion in an interface can be small constant twitches with a rare long leap.",
+ "fits": [
+  "camera and photo apps",
+  "night and low light modes",
+  "kids and pet apps"
+ ],
+ "careful": "Huge round eyes pull all attention to the middle and can look pleading, so place the eyes at one focal point and keep text away from them.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg",
+  "author": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Philippine tarsier"
+}

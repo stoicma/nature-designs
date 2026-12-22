@@ -1,0 +1,71 @@
+{
+ "name": "Moon jellyfish",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A body you can see through, with four organs showing in the bell and a life that loops from polyp to medusa.",
+ "structures": [
+  {
+   "part": "see-through bell showing organs",
+   "holds": "One layer seen through another, so the inside shows without opening anything.",
+   "use": "Frosted panels that show data underneath, a card with its detail visible through the top, an under-the-hood toggle."
+  },
+  {
+   "part": "polyp to medusa and back",
+   "holds": "A cycle of stages that returns to its start.",
+   "use": "Subscription life as a loop, project phases that repeat each quarter, an onboarding ring that closes."
+  },
+  {
+   "part": "four horseshoe-shaped gonads",
+   "holds": "Four matching parts of one whole, arranged around a centre.",
+   "use": "A score split into four quarters, a four-part quadrant chart, a four-ring summary badge."
+  }
+ ],
+ "look": "Pale white and lilac glass bells with fine edges, glowing on pure black, cold and dark.",
+ "colours": [
+  {
+   "hex": "#000001",
+   "share": "72%"
+  },
+  {
+   "hex": "#848198",
+   "share": "6%"
+  },
+  {
+   "hex": "#A39EB1",
+   "share": "6%"
+  },
+  {
+   "hex": "#646178",
+   "share": "5%"
+  },
+  {
+   "hex": "#20222B",
+   "share": "4%"
+  },
+  {
+   "hex": "#3F3E4E",
+   "share": "3%"
+  },
+  {
+   "hex": "#C7C3D0",
+   "share": "3%"
+  },
+  {
+   "hex": "#F3F2F5",
+   "share": "1%"
+  }
+ ],
+ "motion": "It is capable of only limited motion and drifts with the current, so screens should drift slowly and use soft, long easing.",
+ "fits": [
+  "meditation and sleep apps",
+  "lifecycle trackers",
+  "dark mode dashboards"
+ ],
+ "careful": "Pale glass shapes on black look thin at small sizes, so body text and fine controls need a firmer colour than the bell.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg",
+  "author": "Luc Viatour",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wikipedia": "Aurelia aurita"
+}

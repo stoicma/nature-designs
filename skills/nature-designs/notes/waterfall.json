@@ -1,0 +1,75 @@
+{
+ "name": "Waterfall",
+ "kind": "place",
+ "habitat": "Places",
+ "line": "One river split into 150 to 300 falls, and the count changes with the water level.",
+ "structures": [
+  {
+   "part": "falls that split and merge with the water level",
+   "holds": "A count that grows and shrinks with one level.",
+   "use": "An open ticket count that widens as load rises, a calendar with more events on busy days, a stream of requests that splits into more lanes."
+  },
+  {
+   "part": "the Devil's Throat taking about half the flow",
+   "holds": "One part of a whole, with half in one place and the rest in many.",
+   "use": "A top customer as half of revenue, a donut with one half and many slivers, a traffic source split."
+  },
+  {
+   "part": "a two-step drop of 35 and 40 metres",
+   "holds": "A path that falls in steps.",
+   "use": "A funnel that drops in two big steps, a budget that steps down by tier, a price table in stages."
+  }
+ ],
+ "look": "Brown river water, white spray and dark green forest, seen from above in bright, humid light.",
+ "colours": [
+  {
+   "hex": "#3E6A76",
+   "share": "18%"
+  },
+  {
+   "hex": "#2E5057",
+   "share": "13%"
+  },
+  {
+   "hex": "#26482D",
+   "share": "12%"
+  },
+  {
+   "hex": "#7F8774",
+   "share": "11%"
+  },
+  {
+   "hex": "#99AAA5",
+   "share": "11%"
+  },
+  {
+   "hex": "#456636",
+   "share": "11%"
+  },
+  {
+   "hex": "#172C31",
+   "share": "11%"
+  },
+  {
+   "hex": "#B3C5C3",
+   "share": "10%"
+  },
+  {
+   "hex": "#E9EEE9",
+   "share": "3%"
+  }
+ ],
+ "motion": "Water flows without a pause and the edge wears back only 1.4 to 2.1 cm a year, so use steady downward flow with no sudden moves, and let the structure widen or merge as a level changes.",
+ "fits": [
+  "funnel and conversion analytics",
+  "traffic and load monitors",
+  "park and travel guides"
+ ],
+ "careful": "Constant white spray suggests noise and chaos, so keep the screen calm and use the fall as one directional cue.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+  "author": "Mariordo (Mario Roberto Durán Ortiz)",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia": "Iguazu Falls"
+}

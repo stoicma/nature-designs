@@ -1,0 +1,67 @@
+{
+ "name": "Orca",
+ "kind": "animal",
+ "habitat": "Underwater",
+ "line": "A family tree of pods, a bold black and white split, and groups that each specialise in their own prey.",
+ "structures": [
+  {
+   "part": "stable matrilineal family pods",
+   "holds": "A tree of parents and children.",
+   "use": "A family plan tree, an org chart by line, a referral tree that shows who invited whom."
+  },
+  {
+   "part": "black above, white below, white eye patches",
+   "holds": "A strong two-tone split between two states.",
+   "use": "A yes or no state in black and white, a high-contrast toggle, a before and after split."
+  },
+  {
+   "part": "populations that specialise in prey",
+   "holds": "Groups matched to a particular speciality.",
+   "use": "Team roles by skill, content filters by type, audiences grouped by habit."
+  }
+ ],
+ "look": "Glossy black and bright white on grey-blue sea with white spray, in bright overcast light, cool and stark.",
+ "colours": [
+  {
+   "hex": "#748EA2",
+   "share": "65%"
+  },
+  {
+   "hex": "#12161B",
+   "share": "10%"
+  },
+  {
+   "hex": "#567082",
+   "share": "9%"
+  },
+  {
+   "hex": "#B2BEC6",
+   "share": "5%"
+  },
+  {
+   "hex": "#E1E6E8",
+   "share": "4%"
+  },
+  {
+   "hex": "#415560",
+   "share": "4%"
+  },
+  {
+   "hex": "#273038",
+   "share": "4%"
+  }
+ ],
+ "motion": "Hunting methods pass from one generation to the next, so use rhythms the user can learn, with the same ease each time.",
+ "fits": [
+  "family and genealogy tools",
+  "team role dashboards",
+  "audience segmentation tools"
+ ],
+ "careful": "Black and white reads as stark and harsh, and the apex predator image can feel aggressive for a soft product.",
+ "photo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg",
+  "author": "Robert Pittman",
+  "licence": "Public domain"
+ },
+ "wikipedia": "Orca"
+}
