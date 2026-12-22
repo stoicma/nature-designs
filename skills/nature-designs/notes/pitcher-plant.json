@@ -1,79 +1,14 @@
 {
- "name": "Pitcher plant",
- "kind": "plant",
- "habitat": "Jungle",
- "line": "An urn-shaped trap up to 41 cm high that holds litres of fluid and a small crowd of specialised tenants.",
- "structures": [
-  {
-   "part": "urn holding fluid",
-   "holds": "A vessel filled to a level against its capacity.",
-   "use": "A budget as a pot with a fill line, a water intake tracker, a storage quota."
-  },
-  {
-   "part": "organisms living in the pitcher",
-   "holds": "A set of tenants living inside one host.",
-   "use": "A folder showing what lives inside, an apartment block view, a dashboard of services in one host."
-  },
-  {
-   "part": "prey from ants up to rats",
-   "holds": "Items ranked by how often they occur, from common to rare.",
-   "use": "A frequency list from common to rare events, an error log by count, a most to least bought chart."
-  }
- ],
- "look": "A deep maroon and purple urn with a rust-orange lid and a dark frilled rim around a golden pool, on dry straw and green blades, in warm, diffuse light.",
- "colours": [
-  {
-   "hex": "#40211D",
-   "share": "14%"
-  },
-  {
-   "hex": "#B77983",
-   "share": "13%"
-  },
-  {
-   "hex": "#925A5E",
-   "share": "13%"
-  },
-  {
-   "hex": "#160609",
-   "share": "13%"
-  },
-  {
-   "hex": "#C8A69A",
-   "share": "11%"
-  },
-  {
-   "hex": "#6A3B45",
-   "share": "10%"
-  },
-  {
-   "hex": "#D7D2B4",
-   "share": "10%"
-  },
-  {
-   "hex": "#823607",
-   "share": "7%"
-  },
-  {
-   "hex": "#4D4D23",
-   "share": "5%"
-  },
-  {
-   "hex": "#89884E",
-   "share": "5%"
-  }
- ],
- "motion": "The stem grows along the ground and climbs when it meets a support, so growth animations can creep along and then climb.",
- "fits": [
-  "hydration trackers",
-  "storage and quota dashboards",
-  "nature education sites"
- ],
- "careful": "The deep maroon and the frilled rim read as a trap or a mouth, so it suggests danger and fits badly on sign-up flows.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Nepenthes_rajah.png",
-  "author": "not named on the photo page, uploaded by Weft",
-  "licence": "Public domain"
- },
- "wikipedia": "Nepenthes rajah"
+"name":"Pitcher plant",
+"kind":"plant",
+"habitat":"Jungle",
+"line":"An urn-shaped trap up to 41 cm high that holds litres of fluid and a small crowd of specialised tenants.",
+"structures":[{"part":"urn holding fluid","holds":"A vessel filled to a level against its capacity.","use":"A budget as a pot with a fill line, a water intake tracker, a storage quota."},{"part":"organisms living in the pitcher","holds":"A set of tenants living inside one host.","use":"A folder showing what lives inside, an apartment block view, a dashboard of services in one host."},{"part":"prey from ants up to rats","holds":"Items ranked by how often they occur, from common to rare.","use":"A frequency list from common to rare events, an error log by count, a most to least bought chart."}],
+"look":"A deep maroon and purple urn with a rust-orange lid and a dark frilled rim around a golden pool, on dry straw and green blades, in warm, diffuse light.",
+"colours":["#40211D 14%","#B77983 13%","#925A5E 13%","#160609 13%","#C8A69A 11%","#6A3B45 10%","#D7D2B4 10%","#823607 7%","#4D4D23 5%","#89884E 5%"],
+"motion":"The stem grows along the ground and climbs when it meets a support, so growth animations can creep along and then climb.",
+"fits":["hydration trackers","storage and quota dashboards","nature education sites"],
+"careful":"The deep maroon and the frilled rim read as a trap or a mouth, so it suggests danger and fits badly on sign-up flows.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Nepenthes_rajah.png","author":"not named on the photo page, uploaded by Weft","licence":"Public domain"},
+"wikipedia":"Nepenthes rajah"
 }

@@ -1,75 +1,14 @@
 {
- "name": "Superb lyrebird",
- "kind": "animal",
- "habitat": "Forest",
- "line": "Mimicry and a fanned tail give a design layered signals from one body, in dark brown, copper and green.",
- "structures": [
-  {
-   "part": "mimicry of other sounds",
-   "holds": "Many sources layered into one output.",
-   "use": "A music mix with several tracks, a feed that combines sources, a voice tool with many voices."
-  },
-  {
-   "part": "an elaborate tail shown in courtship",
-   "holds": "One centre with many fine lines fanning out.",
-   "use": "A radial chart of lines from one point, a fan of related items from one selection, a branching preview."
-  },
-  {
-   "part": "small territories kept for a lifetime",
-   "holds": "A life spent inside one bounded area.",
-   "use": "A neighbourhood app, a long-term customer view in one account, a lifetime timeline in one place."
-  }
- ],
- "look": "A dark brown and grey body with red-tinged wings and a copper-banded tail in tangled green and tan branches, in soft green daylight.",
- "colours": [
-  {
-   "hex": "#9CA47A",
-   "share": "27%"
-  },
-  {
-   "hex": "#B2B59D",
-   "share": "16%"
-  },
-  {
-   "hex": "#727C47",
-   "share": "13%"
-  },
-  {
-   "hex": "#859551",
-   "share": "12%"
-  },
-  {
-   "hex": "#CCCEB9",
-   "share": "9%"
-  },
-  {
-   "hex": "#575F2E",
-   "share": "8%"
-  },
-  {
-   "hex": "#9DB75E",
-   "share": "7%"
-  },
-  {
-   "hex": "#76645E",
-   "share": "5%"
-  },
-  {
-   "hex": "#41392D",
-   "share": "3%"
-  }
- ],
- "motion": "Its wings are short and weak, used for balance and for gliding from trees to the ground, so motion should glide downward and land.",
- "fits": [
-  "music and audio apps",
-  "voice and speech tools",
-  "portfolio and showcase sites"
- ],
- "careful": "The fine tail filaments are lost at small sizes and on busy backgrounds, so use them large on a plain ground.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Superb_lyrbird_in_scrub.jpg",
-  "author": "Fir0002",
-  "licence": "GFDL 1.2"
- },
- "wikipedia": "Superb lyrebird"
+"name":"Superb lyrebird",
+"kind":"animal",
+"habitat":"Forest",
+"line":"Mimicry and a fanned tail give a design layered signals from one body, in dark brown, copper and green.",
+"structures":[{"part":"mimicry of other sounds","holds":"Many sources layered into one output.","use":"A music mix with several tracks, a feed that combines sources, a voice tool with many voices."},{"part":"an elaborate tail shown in courtship","holds":"One centre with many fine lines fanning out.","use":"A radial chart of lines from one point, a fan of related items from one selection, a branching preview."},{"part":"small territories kept for a lifetime","holds":"A life spent inside one bounded area.","use":"A neighbourhood app, a long-term customer view in one account, a lifetime timeline in one place."}],
+"look":"A dark brown and grey body with red-tinged wings and a copper-banded tail in tangled green and tan branches, in soft green daylight.",
+"colours":["#9CA47A 27%","#B2B59D 16%","#727C47 13%","#859551 12%","#CCCEB9 9%","#575F2E 8%","#9DB75E 7%","#76645E 5%","#41392D 3%"],
+"motion":"Its wings are short and weak, used for balance and for gliding from trees to the ground, so motion should glide downward and land.",
+"fits":["music and audio apps","voice and speech tools","portfolio and showcase sites"],
+"careful":"The fine tail filaments are lost at small sizes and on busy backgrounds, so use them large on a plain ground.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Superb_lyrbird_in_scrub.jpg","author":"Fir0002","licence":"GFDL 1.2"},
+"wikipedia":"Superb lyrebird"
 }

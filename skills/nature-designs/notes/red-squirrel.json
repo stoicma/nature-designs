@@ -1,75 +1,14 @@
 {
- "name": "Red squirrel",
- "kind": "animal",
- "habitat": "Forest",
- "line": "Hoarded caches, a coat that changes twice a year and leaps with pauses give a design stored reserves and quick, short motion.",
- "structures": [
-  {
-   "part": "food stored in middens",
-   "holds": "A reserve built up in hidden stores for later.",
-   "use": "A savings goal as a hidden stash that grows, a read-later list, a storage meter for offline downloads."
-  },
-  {
-   "part": "a coat that changes twice a year",
-   "holds": "Two states of one thing that swap with the season.",
-   "use": "A light and dark theme that follows the season, a two-state plan toggle, a seasonal pricing view."
-  },
-  {
-   "part": "leaps between trees up to four metres apart",
-   "holds": "A route made of separate jumps with a maximum gap.",
-   "use": "A trip as leaps between stops, a multi-step form with jumps, a trail of waypoints with distances."
-  }
- ],
- "look": "Chestnut red fur with a cream tail and a white belly on a blurred brown and sage woodland, in soft warm light.",
- "colours": [
-  {
-   "hex": "#6E613C",
-   "share": "32%"
-  },
-  {
-   "hex": "#79714D",
-   "share": "15%"
-  },
-  {
-   "hex": "#554124",
-   "share": "15%"
-  },
-  {
-   "hex": "#452F18",
-   "share": "8%"
-  },
-  {
-   "hex": "#150D05",
-   "share": "8%"
-  },
-  {
-   "hex": "#8E8365",
-   "share": "8%"
-  },
-  {
-   "hex": "#2D1D0D",
-   "share": "7%"
-  },
-  {
-   "hex": "#B3A187",
-   "share": "3%"
-  },
-  {
-   "hex": "#D0C4B6",
-   "share": "3%"
-  }
- ],
- "motion": "On the ground it alternates leaps with alert pauses, so interface motion can be quick hops followed by short stills.",
- "fits": [
-  "savings and budgeting apps",
-  "bookmark and read-later tools",
-  "outdoor and wildlife guides"
- ],
- "careful": "A cute rodent can tip a serious finance product into a pet-shop look, so take the tail curve and coat colours and leave the character out.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg",
-  "author": "Peter Trimming",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Red squirrel"
+"name":"Red squirrel",
+"kind":"animal",
+"habitat":"Forest",
+"line":"Hoarded caches, a coat that changes twice a year and leaps with pauses give a design stored reserves and quick, short motion.",
+"structures":[{"part":"food stored in middens","holds":"A reserve built up in hidden stores for later.","use":"A savings goal as a hidden stash that grows, a read-later list, a storage meter for offline downloads."},{"part":"a coat that changes twice a year","holds":"Two states of one thing that swap with the season.","use":"A light and dark theme that follows the season, a two-state plan toggle, a seasonal pricing view."},{"part":"leaps between trees up to four metres apart","holds":"A route made of separate jumps with a maximum gap.","use":"A trip as leaps between stops, a multi-step form with jumps, a trail of waypoints with distances."}],
+"look":"Chestnut red fur with a cream tail and a white belly on a blurred brown and sage woodland, in soft warm light.",
+"colours":["#6E613C 32%","#79714D 15%","#554124 15%","#452F18 8%","#150D05 8%","#8E8365 8%","#2D1D0D 7%","#B3A187 3%","#D0C4B6 3%"],
+"motion":"On the ground it alternates leaps with alert pauses, so interface motion can be quick hops followed by short stills.",
+"fits":["savings and budgeting apps","bookmark and read-later tools","outdoor and wildlife guides"],
+"careful":"A cute rodent can tip a serious finance product into a pet-shop look, so take the tail curve and coat colours and leave the character out.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg","author":"Peter Trimming","licence":"CC BY 2.0"},
+"wikipedia":"Red squirrel"
 }

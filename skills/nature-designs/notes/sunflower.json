@@ -1,79 +1,14 @@
 {
- "name": "Sunflower",
- "kind": "plant",
- "habitat": "Fields",
- "line": "A seed head packed in spirals, a ring of petals and one tall stem give a design a clear centre and a calm order.",
- "structures": [
-  {
-   "part": "seed head packed in a spiral",
-   "holds": "Many equal items packed tight in one spiral.",
-   "use": "A habit year as a disc of daily seeds, a photo library as a spiral of thumbnails, a poll with each vote as one seed."
-  },
-  {
-   "part": "one stem with leaves, largest at the bottom",
-   "holds": "A ranking that shrinks from the largest item to the smallest.",
-   "use": "Spending categories as leaves on a stem, tasks ordered by size, a leaderboard drawn as a plant."
-  },
-  {
-   "part": "ring of petals around a dark centre",
-   "holds": "One core value with its parts arranged around it.",
-   "use": "A daily score in the centre with petals for sub-scores, a week of activity around a total, a radial menu."
-  }
- ],
- "look": "Deep yellow-orange petals around a brown centre against a saturated blue sky, in bright midday sun.",
- "colours": [
-  {
-   "hex": "#0350AE",
-   "share": "22%"
-  },
-  {
-   "hex": "#4175C7",
-   "share": "16%"
-  },
-  {
-   "hex": "#2362BB",
-   "share": "13%"
-  },
-  {
-   "hex": "#5783CF",
-   "share": "12%"
-  },
-  {
-   "hex": "#8F4E17",
-   "share": "10%"
-  },
-  {
-   "hex": "#C87516",
-   "share": "8%"
-  },
-  {
-   "hex": "#F2B722",
-   "share": "8%"
-  },
-  {
-   "hex": "#363D18",
-   "share": "6%"
-  },
-  {
-   "hex": "#636B20",
-   "share": "5%"
-  },
-  {
-   "hex": "#8D9362",
-   "share": "2%"
-  }
- ],
- "motion": "It is an annual that grows from seed to a tall stem in one year, so growth animations run slow and steady and finish once.",
- "fits": [
-  "habit and streak trackers",
-  "farming and food brands",
-  "seed and garden shops"
- ],
- "careful": "Bright yellow on saturated blue reads as cheerful and can look childish on a serious finance or legal product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg",
-  "author": "Fir0002",
-  "licence": "GFDL 1.2"
- },
- "wikipedia": "Common sunflower"
+"name":"Sunflower",
+"kind":"plant",
+"habitat":"Fields",
+"line":"A seed head packed in spirals, a ring of petals and one tall stem give a design a clear centre and a calm order.",
+"structures":[{"part":"seed head packed in a spiral","holds":"Many equal items packed tight in one spiral.","use":"A habit year as a disc of daily seeds, a photo library as a spiral of thumbnails, a poll with each vote as one seed."},{"part":"one stem with leaves, largest at the bottom","holds":"A ranking that shrinks from the largest item to the smallest.","use":"Spending categories as leaves on a stem, tasks ordered by size, a leaderboard drawn as a plant."},{"part":"ring of petals around a dark centre","holds":"One core value with its parts arranged around it.","use":"A daily score in the centre with petals for sub-scores, a week of activity around a total, a radial menu."}],
+"look":"Deep yellow-orange petals around a brown centre against a saturated blue sky, in bright midday sun.",
+"colours":["#0350AE 22%","#4175C7 16%","#2362BB 13%","#5783CF 12%","#8F4E17 10%","#C87516 8%","#F2B722 8%","#363D18 6%","#636B20 5%","#8D9362 2%"],
+"motion":"It is an annual that grows from seed to a tall stem in one year, so growth animations run slow and steady and finish once.",
+"fits":["habit and streak trackers","farming and food brands","seed and garden shops"],
+"careful":"Bright yellow on saturated blue reads as cheerful and can look childish on a serious finance or legal product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg","author":"Fir0002","licence":"GFDL 1.2"},
+"wikipedia":"Common sunflower"
 }

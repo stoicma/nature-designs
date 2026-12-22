@@ -1,75 +1,14 @@
 {
- "name": "Morel",
- "kind": "fungus",
- "habitat": "Forest",
- "line": "A hollow cap pitted with ridges gives a design a surface of uneven cells, a compact form that opens and a short spring window.",
- "structures": [
-  {
-   "part": "pits and ridges on the cap",
-   "holds": "Many cells of unequal size on one surface.",
-   "use": "A photo grid with mixed sizes, a task board of cells in varied sizes, a coverage map of pits and ridges."
-  },
-  {
-   "part": "a tight sponge that expands",
-   "holds": "One thing that grows from compact to open.",
-   "use": "A compact summary that opens into the full view, a card that grows on tap, a collapsed list that opens into detail."
-  },
-  {
-   "part": "fruiting for a short period in spring",
-   "holds": "A short window on a calendar.",
-   "use": "A limited offer countdown, a seasonal event window, a spring booking slot bar."
-  }
- ],
- "look": "A pale tan cap on a cream-yellow stem over dark brown soil, in soft bright light with dry straw behind.",
- "colours": [
-  {
-   "hex": "#6C5C55",
-   "share": "17%"
-  },
-  {
-   "hex": "#83746C",
-   "share": "17%"
-  },
-  {
-   "hex": "#52443E",
-   "share": "15%"
-  },
-  {
-   "hex": "#372C27",
-   "share": "12%"
-  },
-  {
-   "hex": "#1B1512",
-   "share": "11%"
-  },
-  {
-   "hex": "#A09084",
-   "share": "11%"
-  },
-  {
-   "hex": "#C7B6A1",
-   "share": "8%"
-  },
-  {
-   "hex": "#EDE4D4",
-   "share": "5%"
-  },
-  {
-   "hex": "#A37846",
-   "share": "3%"
-  }
- ],
- "motion": "It expands from a tight sponge to a large one in a short spring season, so growth should be a brief outward opening.",
- "fits": [
-  "photo and gallery apps",
-  "seasonal food guides",
-  "pattern and texture libraries"
- ],
- "careful": "Dense pits can feel uncomfortable to some viewers, so keep the pattern low in contrast and away from photos of skin.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_-_DE_-_TH_-_2013-05-01_-_01.JPG",
-  "author": "TOMMES-WIKI",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Morchella esculenta"
+"name":"Morel",
+"kind":"fungus",
+"habitat":"Forest",
+"line":"A hollow cap pitted with ridges gives a design a surface of uneven cells, a compact form that opens and a short spring window.",
+"structures":[{"part":"pits and ridges on the cap","holds":"Many cells of unequal size on one surface.","use":"A photo grid with mixed sizes, a task board of cells in varied sizes, a coverage map of pits and ridges."},{"part":"a tight sponge that expands","holds":"One thing that grows from compact to open.","use":"A compact summary that opens into the full view, a card that grows on tap, a collapsed list that opens into detail."},{"part":"fruiting for a short period in spring","holds":"A short window on a calendar.","use":"A limited offer countdown, a seasonal event window, a spring booking slot bar."}],
+"look":"A pale tan cap on a cream-yellow stem over dark brown soil, in soft bright light with dry straw behind.",
+"colours":["#6C5C55 17%","#83746C 17%","#52443E 15%","#372C27 12%","#1B1512 11%","#A09084 11%","#C7B6A1 8%","#EDE4D4 5%","#A37846 3%"],
+"motion":"It expands from a tight sponge to a large one in a short spring season, so growth should be a brief outward opening.",
+"fits":["photo and gallery apps","seasonal food guides","pattern and texture libraries"],
+"careful":"Dense pits can feel uncomfortable to some viewers, so keep the pattern low in contrast and away from photos of skin.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Morchella_esculenta_-_DE_-_TH_-_2013-05-01_-_01.JPG","author":"TOMMES-WIKI","licence":"CC BY-SA 3.0"},
+"wikipedia":"Morchella esculenta"
 }

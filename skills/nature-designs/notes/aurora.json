@@ -1,79 +1,14 @@
 {
- "name": "Aurora",
- "kind": "place",
- "habitat": "Places",
- "line": "Curtains of light in coloured layers, green low and red high, that swell and fade with the sun's activity.",
- "structures": [
-  {
-   "part": "colour by height, red above green above blue",
-   "holds": "Parts of a whole stacked by height, each in its own colour.",
-   "use": "A stacked bar of categories in colour, a weather panel with layers by height, energy sources in layers."
-  },
-  {
-   "part": "the auroral oval widening in a storm",
-   "holds": "A zone that grows and shrinks around a centre with the level of activity.",
-   "use": "A risk radius around a point, a signal range, a ring on a map that widens as an alert level rises."
-  },
-  {
-   "part": "a forecast with 30 to 90 minutes of lead time",
-   "holds": "A short look ahead at a changing value.",
-   "use": "A next hour forecast strip, a countdown to an expected event, a short range prediction card."
-  }
- ],
- "look": "Pale green curtains with a pink-violet glow on a deep blue starry sky, over white snow and dark fir trees, dark and cold with a glowing top.",
- "colours": [
-  {
-   "hex": "#2F3769",
-   "share": "16%"
-  },
-  {
-   "hex": "#596398",
-   "share": "13%"
-  },
-  {
-   "hex": "#BCAED0",
-   "share": "11%"
-  },
-  {
-   "hex": "#B3F1DE",
-   "share": "10%"
-  },
-  {
-   "hex": "#918CA0",
-   "share": "10%"
-  },
-  {
-   "hex": "#1E192A",
-   "share": "10%"
-  },
-  {
-   "hex": "#5A7C77",
-   "share": "9%"
-  },
-  {
-   "hex": "#71A991",
-   "share": "8%"
-  },
-  {
-   "hex": "#93CEB4",
-   "share": "8%"
-  },
-  {
-   "hex": "#3F4A53",
-   "share": "6%"
-  }
- ],
- "motion": "Auroras show dynamic patterns and pulsating forms, and the lower edges end abruptly, so motion can sway slowly with soft pulses and a crisp bottom edge.",
- "fits": [
-  "night mode and sleep apps",
-  "weather and forecast tools",
-  "music and creative visualisers"
- ],
- "careful": "Glowing green on black is a cliché of generic tech and gaming looks, so use one curtain colour and not a full rainbow.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
-  "author": "Senior Airman Joshua Strang, United States Air Force",
-  "licence": "Public domain"
- },
- "wikipedia": "Aurora"
+"name":"Aurora",
+"kind":"place",
+"habitat":"Places",
+"line":"Curtains of light in coloured layers, green low and red high, that swell and fade with the sun's activity.",
+"structures":[{"part":"colour by height, red above green above blue","holds":"Parts of a whole stacked by height, each in its own colour.","use":"A stacked bar of categories in colour, a weather panel with layers by height, energy sources in layers."},{"part":"the auroral oval widening in a storm","holds":"A zone that grows and shrinks around a centre with the level of activity.","use":"A risk radius around a point, a signal range, a ring on a map that widens as an alert level rises."},{"part":"a forecast with 30 to 90 minutes of lead time","holds":"A short look ahead at a changing value.","use":"A next hour forecast strip, a countdown to an expected event, a short range prediction card."}],
+"look":"Pale green curtains with a pink-violet glow on a deep blue starry sky, over white snow and dark fir trees, dark and cold with a glowing top.",
+"colours":["#2F3769 16%","#596398 13%","#BCAED0 11%","#B3F1DE 10%","#918CA0 10%","#1E192A 10%","#5A7C77 9%","#71A991 8%","#93CEB4 8%","#3F4A53 6%"],
+"motion":"Auroras show dynamic patterns and pulsating forms, and the lower edges end abruptly, so motion can sway slowly with soft pulses and a crisp bottom edge.",
+"fits":["night mode and sleep apps","weather and forecast tools","music and creative visualisers"],
+"careful":"Glowing green on black is a cliché of generic tech and gaming looks, so use one curtain colour and not a full rainbow.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg","author":"Senior Airman Joshua Strang, United States Air Force","licence":"Public domain"},
+"wikipedia":"Aurora"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Brown bear",
- "kind": "animal",
- "habitat": "Forest",
- "line": "With 90 percent of its diet from plants, a thick winter coat and long cub care, this bear gives a design shares of a whole and slow seasons.",
- "structures": [
-  {
-   "part": "a diet of 90 percent plants",
-   "holds": "One part of a whole, with a very large share.",
-   "use": "A food log split into plants and animal protein, a budget with one dominant category, a time-use ring with one large slice."
-  },
-  {
-   "part": "cubs that stay 1.5 to 4.5 years",
-   "holds": "A range with a minimum and a maximum.",
-   "use": "A subscription length as a range band, a recovery time estimate, a delivery window with earliest and latest."
-  },
-  {
-   "part": "thick winter fur against sparse summer fur",
-   "holds": "One thing compared with itself in another season.",
-   "use": "Winter against summer usage as a thick band over a thin band, this year against last, a before and after view."
-  }
- ],
- "look": "Warm tawny brown fur over bright fresh green grass, in soft daylight.",
- "colours": [
-  {
-   "hex": "#B0B889",
-   "share": "22%"
-  },
-  {
-   "hex": "#A0B070",
-   "share": "21%"
-  },
-  {
-   "hex": "#8B9D5D",
-   "share": "12%"
-  },
-  {
-   "hex": "#604430",
-   "share": "8%"
-  },
-  {
-   "hex": "#836245",
-   "share": "8%"
-  },
-  {
-   "hex": "#3E2D21",
-   "share": "7%"
-  },
-  {
-   "hex": "#AA8563",
-   "share": "6%"
-  },
-  {
-   "hex": "#A8B852",
-   "share": "6%"
-  },
-  {
-   "hex": "#C9C7AC",
-   "share": "5%"
-  },
-  {
-   "hex": "#738147",
-   "share": "5%"
-  }
- ],
- "motion": "Its fur thickens for winter and thins in summer, so change should follow the season slowly, with one heavy step per change.",
- "fits": [
-  "nutrition and food trackers",
-  "outdoor and travel apps",
-  "wildlife and nature sites"
- ],
- "careful": "A large predator face can look threatening on a friendly product, so crop to fur texture and colour.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg",
-  "author": "Yathin S Krishnappa",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Brown bear"
+"name":"Brown bear",
+"kind":"animal",
+"habitat":"Forest",
+"line":"With 90 percent of its diet from plants, a thick winter coat and long cub care, this bear gives a design shares of a whole and slow seasons.",
+"structures":[{"part":"a diet of 90 percent plants","holds":"One part of a whole, with a very large share.","use":"A food log split into plants and animal protein, a budget with one dominant category, a time-use ring with one large slice."},{"part":"cubs that stay 1.5 to 4.5 years","holds":"A range with a minimum and a maximum.","use":"A subscription length as a range band, a recovery time estimate, a delivery window with earliest and latest."},{"part":"thick winter fur against sparse summer fur","holds":"One thing compared with itself in another season.","use":"Winter against summer usage as a thick band over a thin band, this year against last, a before and after view."}],
+"look":"Warm tawny brown fur over bright fresh green grass, in soft daylight.",
+"colours":["#B0B889 22%","#A0B070 21%","#8B9D5D 12%","#604430 8%","#836245 8%","#3E2D21 7%","#AA8563 6%","#A8B852 6%","#C9C7AC 5%","#738147 5%"],
+"motion":"Its fur thickens for winter and thins in summer, so change should follow the season slowly, with one heavy step per change.",
+"fits":["nutrition and food trackers","outdoor and travel apps","wildlife and nature sites"],
+"careful":"A large predator face can look threatening on a friendly product, so crop to fur texture and colour.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg","author":"Yathin S Krishnappa","licence":"CC BY-SA 3.0"},
+"wikipedia":"Brown bear"
 }

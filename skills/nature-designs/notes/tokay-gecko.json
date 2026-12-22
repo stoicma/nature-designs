@@ -1,79 +1,14 @@
 {
- "name": "Tokay gecko",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "A grip that holds a full body weight on a wall, orange spots on blue-grey skin and a call that gives it its name.",
- "structures": [
-  {
-   "part": "adhesive foot pads",
-   "holds": "One strong hold that stays in place under load.",
-   "use": "A sticky header that clings to the top, a pinned item, a lock state that holds."
-  },
-  {
-   "part": "red and orange spots on blue-grey",
-   "holds": "Many small marks in two colours on one base.",
-   "use": "A scatter chart in two colours on a muted ground, a heat grid of orange dots on blue-grey, a map of notification dots."
-  },
-  {
-   "part": "loud mating call",
-   "holds": "One signal that shows something is present.",
-   "use": "An online status, a ping that shows a person is near, a live indicator."
-  }
- ],
- "look": "Blue-grey skin with orange-red spots and a golden eye on a dark polished wood rail, against a soft green blur in muted daylight.",
- "colours": [
-  {
-   "hex": "#77685C",
-   "share": "16%"
-  },
-  {
-   "hex": "#5E4D40",
-   "share": "15%"
-  },
-  {
-   "hex": "#948273",
-   "share": "14%"
-  },
-  {
-   "hex": "#493224",
-   "share": "14%"
-  },
-  {
-   "hex": "#2E1F14",
-   "share": "12%"
-  },
-  {
-   "hex": "#677F38",
-   "share": "7%"
-  },
-  {
-   "hex": "#516127",
-   "share": "7%"
-  },
-  {
-   "hex": "#354016",
-   "share": "5%"
-  },
-  {
-   "hex": "#819F5E",
-   "share": "5%"
-  },
-  {
-   "hex": "#BB997D",
-   "share": "4%"
-  }
- ],
- "motion": "It is a strong climber that holds on to vertical surfaces for a long time, so motion can be a firm, quick grip followed by stillness.",
- "fits": [
-  "messaging and presence apps",
-  "outdoor gear shops",
-  "climbing and grip sports apps"
- ],
- "careful": "Dense orange dots on blue-grey can look like a skin rash at large scale, and an aggressive biter makes a poor mascot.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Gekko_gecko_192144834.jpg",
-  "author": "Gerard Chartier",
-  "licence": "CC BY 4.0"
- },
- "wikipedia": "Tokay gecko"
+"name":"Tokay gecko",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"A grip that holds a full body weight on a wall, orange spots on blue-grey skin and a call that gives it its name.",
+"structures":[{"part":"adhesive foot pads","holds":"One strong hold that stays in place under load.","use":"A sticky header that clings to the top, a pinned item, a lock state that holds."},{"part":"red and orange spots on blue-grey","holds":"Many small marks in two colours on one base.","use":"A scatter chart in two colours on a muted ground, a heat grid of orange dots on blue-grey, a map of notification dots."},{"part":"loud mating call","holds":"One signal that shows something is present.","use":"An online status, a ping that shows a person is near, a live indicator."}],
+"look":"Blue-grey skin with orange-red spots and a golden eye on a dark polished wood rail, against a soft green blur in muted daylight.",
+"colours":["#77685C 16%","#5E4D40 15%","#948273 14%","#493224 14%","#2E1F14 12%","#677F38 7%","#516127 7%","#354016 5%","#819F5E 5%","#BB997D 4%"],
+"motion":"It is a strong climber that holds on to vertical surfaces for a long time, so motion can be a firm, quick grip followed by stillness.",
+"fits":["messaging and presence apps","outdoor gear shops","climbing and grip sports apps"],
+"careful":"Dense orange dots on blue-grey can look like a skin rash at large scale, and an aggressive biter makes a poor mascot.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Gekko_gecko_192144834.jpg","author":"Gerard Chartier","licence":"CC BY 4.0"},
+"wikipedia":"Tokay gecko"
 }

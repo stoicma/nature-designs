@@ -1,79 +1,14 @@
 {
- "name": "Dandelion",
- "kind": "plant",
- "habitat": "Fields",
- "line": "One flower turns into a ball of seeds that drift on the wind, which gives a design a way to show a single source spreading out.",
- "structures": [
-  {
-   "part": "flower that becomes a round seed head",
-   "holds": "One source that scatters into many.",
-   "use": "One payment split into many shares, one post spreading to many readers, a campaign's reach as drifting seeds."
-  },
-  {
-   "part": "seed parachutes that close in damp air",
-   "holds": "A state that waits for the right conditions.",
-   "use": "Scheduled sends that wait for good conditions, weather-linked reminders, a ready-when status."
-  },
-  {
-   "part": "leaf rosette above one taproot",
-   "holds": "A small visible part above a deeper hidden base.",
-   "use": "A profile card above the full account history, a ring of recent items above a deep archive, a plant card showing root depth."
-  }
- ],
- "look": "Saturated yellow-orange petals with brown stamens on a near-black earthy ground with dark green leaves, in low warm light.",
- "colours": [
-  {
-   "hex": "#0D0B02",
-   "share": "28%"
-  },
-  {
-   "hex": "#201D05",
-   "share": "16%"
-  },
-  {
-   "hex": "#DB9E06",
-   "share": "11%"
-  },
-  {
-   "hex": "#3F2F0D",
-   "share": "9%"
-  },
-  {
-   "hex": "#B98215",
-   "share": "8%"
-  },
-  {
-   "hex": "#58501D",
-   "share": "7%"
-  },
-  {
-   "hex": "#EDC806",
-   "share": "7%"
-  },
-  {
-   "hex": "#906616",
-   "share": "6%"
-  },
-  {
-   "hex": "#223703",
-   "share": "6%"
-  },
-  {
-   "hex": "#3B2D48",
-   "share": "2%"
-  }
- ],
- "motion": "The head turns into a seed ball in a week or two, then the seeds detach easily and glide on the wind, so build slowly and release lightly with a long ease-out.",
- "fits": [
-  "newsletter and social tools",
-  "campaign and reach reports",
-  "weather and garden apps"
- ],
- "careful": "Saturated yellow on near-black is loud, so limit it to one accent and keep body text neutral.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:DandelionFlower.jpg",
-  "author": "Greg Hume",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Taraxacum"
+"name":"Dandelion",
+"kind":"plant",
+"habitat":"Fields",
+"line":"One flower turns into a ball of seeds that drift on the wind, which gives a design a way to show a single source spreading out.",
+"structures":[{"part":"flower that becomes a round seed head","holds":"One source that scatters into many.","use":"One payment split into many shares, one post spreading to many readers, a campaign's reach as drifting seeds."},{"part":"seed parachutes that close in damp air","holds":"A state that waits for the right conditions.","use":"Scheduled sends that wait for good conditions, weather-linked reminders, a ready-when status."},{"part":"leaf rosette above one taproot","holds":"A small visible part above a deeper hidden base.","use":"A profile card above the full account history, a ring of recent items above a deep archive, a plant card showing root depth."}],
+"look":"Saturated yellow-orange petals with brown stamens on a near-black earthy ground with dark green leaves, in low warm light.",
+"colours":["#0D0B02 28%","#201D05 16%","#DB9E06 11%","#3F2F0D 9%","#B98215 8%","#58501D 7%","#EDC806 7%","#906616 6%","#223703 6%","#3B2D48 2%"],
+"motion":"The head turns into a seed ball in a week or two, then the seeds detach easily and glide on the wind, so build slowly and release lightly with a long ease-out.",
+"fits":["newsletter and social tools","campaign and reach reports","weather and garden apps"],
+"careful":"Saturated yellow on near-black is loud, so limit it to one accent and keep body text neutral.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:DandelionFlower.jpg","author":"Greg Hume","licence":"CC BY-SA 3.0"},
+"wikipedia":"Taraxacum"
 }

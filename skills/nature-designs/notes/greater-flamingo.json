@@ -1,71 +1,14 @@
 {
- "name": "Greater flamingo",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "Pink comes from the food it eats, and groups of long-legged birds filter water through the bill.",
- "structures": [
-  {
-   "part": "colour from carotenoid pigments in food",
-   "holds": "One value shown as a colour intensity.",
-   "use": "A nutrition score shown as a pink gradient, a health level as colour depth, a freshness tint on a card."
-  },
-  {
-   "part": "legs and neck as a long single line",
-   "holds": "A thin stem with a head at one end.",
-   "use": "A lollipop chart, a timeline with a milestone at its head, a thin gauge with a handle."
-  },
-  {
-   "part": "feeding by stirring mud and filtering",
-   "holds": "Many small items gathered from a large pool.",
-   "use": "A filter that narrows a large list, a feed sorted from a pool, a catch of small tasks from an inbox."
-  }
- ],
- "look": "Pale pink and white birds on deep blue rippled water, bright, cool and clear light.",
- "colours": [
-  {
-   "hex": "#506C8C",
-   "share": "65%"
-  },
-  {
-   "hex": "#6B86A1",
-   "share": "22%"
-  },
-  {
-   "hex": "#F2EAE7",
-   "share": "3%"
-  },
-  {
-   "hex": "#E0CDC5",
-   "share": "3%"
-  },
-  {
-   "hex": "#756566",
-   "share": "2%"
-  },
-  {
-   "hex": "#C2A9A8",
-   "share": "2%"
-  },
-  {
-   "hex": "#A78183",
-   "share": "1%"
-  },
-  {
-   "hex": "#4B4144",
-   "share": "1%"
-  }
- ],
- "motion": "They stir the mud with their feet and then filter, so use rhythmic, repeated small movements and soft ripples.",
- "fits": [
-  "nutrition and food apps",
-  "beauty and wellness brands",
-  "filtering and search tools"
- ],
- "careful": "Pastel pink on blue can read as soft and playful, which weakens a finance or security product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
-  "author": "Giles Laurent",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Greater flamingo"
+"name":"Greater flamingo",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"Pink comes from the food it eats, and groups of long-legged birds filter water through the bill.",
+"structures":[{"part":"colour from carotenoid pigments in food","holds":"One value shown as a colour intensity.","use":"A nutrition score shown as a pink gradient, a health level as colour depth, a freshness tint on a card."},{"part":"legs and neck as a long single line","holds":"A thin stem with a head at one end.","use":"A lollipop chart, a timeline with a milestone at its head, a thin gauge with a handle."},{"part":"feeding by stirring mud and filtering","holds":"Many small items gathered from a large pool.","use":"A filter that narrows a large list, a feed sorted from a pool, a catch of small tasks from an inbox."}],
+"look":"Pale pink and white birds on deep blue rippled water, bright, cool and clear light.",
+"colours":["#506C8C 65%","#6B86A1 22%","#F2EAE7 3%","#E0CDC5 3%","#756566 2%","#C2A9A8 2%","#A78183 1%","#4B4144 1%"],
+"motion":"They stir the mud with their feet and then filter, so use rhythmic, repeated small movements and soft ripples.",
+"fits":["nutrition and food apps","beauty and wellness brands","filtering and search tools"],
+"careful":"Pastel pink on blue can read as soft and playful, which weakens a finance or security product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg","author":"Giles Laurent","licence":"CC BY-SA 4.0"},
+"wikipedia":"Greater flamingo"
 }

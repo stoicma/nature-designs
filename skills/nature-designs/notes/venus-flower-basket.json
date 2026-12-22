@@ -1,79 +1,14 @@
 {
- "name": "Venus' flower basket",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A woven glass lattice in a tall basket shape, with water that flows in through many pores and out of one opening.",
- "structures": [
-  {
-   "part": "a lattice of six-pointed spicules",
-   "holds": "A mesh of many equal cells.",
-   "use": "A grid of equal tiles for data, a mesh pattern as a background, a heat map built from small cells."
-  },
-  {
-   "part": "water from many pores to one opening",
-   "holds": "A flow in stages from many inputs to one output.",
-   "use": "A pipeline status in stages, a flow chart from income sources to one total, a data path with a visible exit."
-  },
-  {
-   "part": "a cluster of tubes of different heights",
-   "holds": "A set of vertical bars compared side by side.",
-   "use": "A bar chart drawn as tubes, capacity columns for a group of servers, a column list of budgets."
-  }
- ],
- "look": "Bright white and cream lattice on charcoal seabed and black water, cold, with one small orange crab as an accent.",
- "colours": [
-  {
-   "hex": "#050A19",
-   "share": "22%"
-  },
-  {
-   "hex": "#A6B9D3",
-   "share": "14%"
-  },
-  {
-   "hex": "#95A4B9",
-   "share": "13%"
-  },
-  {
-   "hex": "#B7CBE7",
-   "share": "13%"
-  },
-  {
-   "hex": "#818FA6",
-   "share": "13%"
-  },
-  {
-   "hex": "#3A4148",
-   "share": "8%"
-  },
-  {
-   "hex": "#717C90",
-   "share": "7%"
-  },
-  {
-   "hex": "#2A323B",
-   "share": "5%"
-  },
-  {
-   "hex": "#161E2D",
-   "share": "3%"
-  },
-  {
-   "hex": "#535D6E",
-   "share": "2%"
-  }
- ],
- "motion": "It filters water through its body and stays attached to rock, so motion is slow and steady flow with no sudden moves.",
- "fits": [
-  "data pipeline dashboards",
-  "materials and science sites",
-  "architecture and craft portfolios"
- ],
- "careful": "Pure white on black glows hard, fine lattice lines vanish at small sizes, and dense rows of holes can feel uneasy to some viewers.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Euplectella_aspergillum_Okeanos.jpg",
-  "author": "NOAA Okeanos Explorer Program, Gulf of Mexico 2012 Expedition",
-  "licence": "Public domain"
- },
- "wikipedia": "Venus' flower basket"
+"name":"Venus' flower basket",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A woven glass lattice in a tall basket shape, with water that flows in through many pores and out of one opening.",
+"structures":[{"part":"a lattice of six-pointed spicules","holds":"A mesh of many equal cells.","use":"A grid of equal tiles for data, a mesh pattern as a background, a heat map built from small cells."},{"part":"water from many pores to one opening","holds":"A flow in stages from many inputs to one output.","use":"A pipeline status in stages, a flow chart from income sources to one total, a data path with a visible exit."},{"part":"a cluster of tubes of different heights","holds":"A set of vertical bars compared side by side.","use":"A bar chart drawn as tubes, capacity columns for a group of servers, a column list of budgets."}],
+"look":"Bright white and cream lattice on charcoal seabed and black water, cold, with one small orange crab as an accent.",
+"colours":["#050A19 22%","#A6B9D3 14%","#95A4B9 13%","#B7CBE7 13%","#818FA6 13%","#3A4148 8%","#717C90 7%","#2A323B 5%","#161E2D 3%","#535D6E 2%"],
+"motion":"It filters water through its body and stays attached to rock, so motion is slow and steady flow with no sudden moves.",
+"fits":["data pipeline dashboards","materials and science sites","architecture and craft portfolios"],
+"careful":"Pure white on black glows hard, fine lattice lines vanish at small sizes, and dense rows of holes can feel uneasy to some viewers.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Euplectella_aspergillum_Okeanos.jpg","author":"NOAA Okeanos Explorer Program, Gulf of Mexico 2012 Expedition","licence":"Public domain"},
+"wikipedia":"Venus' flower basket"
 }

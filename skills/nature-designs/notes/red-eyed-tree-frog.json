@@ -1,79 +1,14 @@
 {
- "name": "Red-eyed tree frog",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "A frog that hides its colours until startled, then flashes red eyes, orange feet and blue and yellow sides.",
- "structures": [
-  {
-   "part": "flash colouration",
-   "holds": "One thing with a hidden state that shows only on a trigger.",
-   "use": "A card that shows warning colours only when an alert fires, a status dot that flashes only on an exception, a hidden action that appears on tap."
-  },
-  {
-   "part": "embryos that hatch early",
-   "holds": "A planned date that moves earlier when a threat appears.",
-   "use": "A delivery date that moves up, a reminder that jumps ahead, a task that triggers early."
-  },
-  {
-   "part": "males smaller than females",
-   "holds": "Two groups compared on one size.",
-   "use": "Two plans compared by size, paired bars for two groups, a before and after body metric."
-  }
- ],
- "look": "A bright green frog with orange feet and red eyes on a pitch-black ground, flash-lit, dark and high in contrast.",
- "colours": [
-  {
-   "hex": "#010100",
-   "share": "81%"
-  },
-  {
-   "hex": "#6DC529",
-   "share": "4%"
-  },
-  {
-   "hex": "#638F2D",
-   "share": "3%"
-  },
-  {
-   "hex": "#362415",
-   "share": "3%"
-  },
-  {
-   "hex": "#CE420D",
-   "share": "3%"
-  },
-  {
-   "hex": "#AFAF63",
-   "share": "2%"
-  },
-  {
-   "hex": "#4A5222",
-   "share": "1%"
-  },
-  {
-   "hex": "#292C52",
-   "share": "1%"
-  },
-  {
-   "hex": "#737270",
-   "share": "1%"
-  },
-  {
-   "hex": "#445EB3",
-   "share": "1%"
-  }
- ],
- "motion": "It sits still and blends in, then flashes colour when startled, so motion can be long stillness and then one quick flash.",
- "fits": [
-  "dark mode themes",
-  "alert and notification systems",
-  "science apps for children"
- ],
- "careful": "Neon green and red on black reads as a toy or a party poster, and red beside green is hard for colour-blind users.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Red-eyed_Tree_Frog_(Agalychnis_callidryas)_1.png",
-  "author": "Geoff Gallice, derivative work by B kimmel",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Agalychnis callidryas"
+"name":"Red-eyed tree frog",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"A frog that hides its colours until startled, then flashes red eyes, orange feet and blue and yellow sides.",
+"structures":[{"part":"flash colouration","holds":"One thing with a hidden state that shows only on a trigger.","use":"A card that shows warning colours only when an alert fires, a status dot that flashes only on an exception, a hidden action that appears on tap."},{"part":"embryos that hatch early","holds":"A planned date that moves earlier when a threat appears.","use":"A delivery date that moves up, a reminder that jumps ahead, a task that triggers early."},{"part":"males smaller than females","holds":"Two groups compared on one size.","use":"Two plans compared by size, paired bars for two groups, a before and after body metric."}],
+"look":"A bright green frog with orange feet and red eyes on a pitch-black ground, flash-lit, dark and high in contrast.",
+"colours":["#010100 81%","#6DC529 4%","#638F2D 3%","#362415 3%","#CE420D 3%","#AFAF63 2%","#4A5222 1%","#292C52 1%","#737270 1%","#445EB3 1%"],
+"motion":"It sits still and blends in, then flashes colour when startled, so motion can be long stillness and then one quick flash.",
+"fits":["dark mode themes","alert and notification systems","science apps for children"],
+"careful":"Neon green and red on black reads as a toy or a party poster, and red beside green is hard for colour-blind users.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Red-eyed_Tree_Frog_(Agalychnis_callidryas)_1.png","author":"Geoff Gallice, derivative work by B kimmel","licence":"CC BY 2.0"},
+"wikipedia":"Agalychnis callidryas"
 }

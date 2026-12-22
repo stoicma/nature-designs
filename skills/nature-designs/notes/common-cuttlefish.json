@@ -1,79 +1,14 @@
 {
- "name": "Common cuttlefish",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A skin that changes colour, pattern and texture in four named modes, with a yearly move between shallows and depth.",
- "structures": [
-  {
-   "part": "three kinds of colour cells working together",
-   "holds": "Layers stacked in order, each with its own job.",
-   "use": "A chart built from three layers, a theme with base, shimmer and pattern layers, a layered legend."
-  },
-  {
-   "part": "four camouflage types",
-   "holds": "One subject with four named modes.",
-   "use": "Four display themes, a view switcher with four modes, a mode selector that restyles the whole page."
-  },
-  {
-   "part": "inshore in summer, deeper water in winter",
-   "holds": "A yearly cycle between two places.",
-   "use": "A seasonal demand curve, a year dial with two zones, a two-state timeline across 12 months."
-  }
- ],
- "look": "Teal-green and sand tones with pale cream stripes and a pale blue eye among green algae and dull gold weed, soft green-blue light.",
- "colours": [
-  {
-   "hex": "#28707B",
-   "share": "14%"
-  },
-  {
-   "hex": "#195565",
-   "share": "13%"
-  },
-  {
-   "hex": "#14394A",
-   "share": "12%"
-  },
-  {
-   "hex": "#536152",
-   "share": "12%"
-  },
-  {
-   "hex": "#3B8891",
-   "share": "11%"
-  },
-  {
-   "hex": "#797868",
-   "share": "11%"
-  },
-  {
-   "hex": "#859891",
-   "share": "9%"
-  },
-  {
-   "hex": "#38453F",
-   "share": "8%"
-  },
-  {
-   "hex": "#151F23",
-   "share": "8%"
-  },
-  {
-   "hex": "#B6BBBC",
-   "share": "3%"
-  }
- ],
- "motion": "It undulates its fins to swim but jets away and inks when startled, so default motion is a gentle ripple and alerts are one sharp burst.",
- "fits": [
-  "theme and mode switchers",
-  "seasonal analytics",
-  "creative and design tools"
- ],
- "careful": "Its skin copies the background, so a design with constantly shifting colour confuses users who need steady cues.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg",
-  "author": "Diego Delso",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Common cuttlefish"
+"name":"Common cuttlefish",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A skin that changes colour, pattern and texture in four named modes, with a yearly move between shallows and depth.",
+"structures":[{"part":"three kinds of colour cells working together","holds":"Layers stacked in order, each with its own job.","use":"A chart built from three layers, a theme with base, shimmer and pattern layers, a layered legend."},{"part":"four camouflage types","holds":"One subject with four named modes.","use":"Four display themes, a view switcher with four modes, a mode selector that restyles the whole page."},{"part":"inshore in summer, deeper water in winter","holds":"A yearly cycle between two places.","use":"A seasonal demand curve, a year dial with two zones, a two-state timeline across 12 months."}],
+"look":"Teal-green and sand tones with pale cream stripes and a pale blue eye among green algae and dull gold weed, soft green-blue light.",
+"colours":["#28707B 14%","#195565 13%","#14394A 12%","#536152 12%","#3B8891 11%","#797868 11%","#859891 9%","#38453F 8%","#151F23 8%","#B6BBBC 3%"],
+"motion":"It undulates its fins to swim but jets away and inks when startled, so default motion is a gentle ripple and alerts are one sharp burst.",
+"fits":["theme and mode switchers","seasonal analytics","creative and design tools"],
+"careful":"Its skin copies the background, so a design with constantly shifting colour confuses users who need steady cues.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg","author":"Diego Delso","licence":"CC BY-SA 4.0"},
+"wikipedia":"Common cuttlefish"
 }

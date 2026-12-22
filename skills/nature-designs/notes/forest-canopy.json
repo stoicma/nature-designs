@@ -1,71 +1,14 @@
 {
- "name": "Forest canopy",
- "kind": "place",
- "habitat": "Places",
- "line": "Crowns that almost touch, with narrow gaps of sky between them, above a layer that holds most of the animals.",
- "structures": [
-  {
-   "part": "crowns separated by a few feet",
-   "holds": "Many neighbouring items packed close with a thin gap between them.",
-   "use": "Cards and tags with a fixed gutter, a team as separate shapes that never overlap, a photo grid with sky-coloured gaps."
-  },
-  {
-   "part": "the canopy layer that holds 90% of rainforest animals",
-   "holds": "One layer that carries most of the whole.",
-   "use": "A usage chart where one thick band dominates, time by app with one large top layer, a pie with one dominant segment."
-  },
-  {
-   "part": "sparse emergent trees above the canopy",
-   "holds": "A few rare outliers above a dense field.",
-   "use": "The top three scores above a crowded list, a heat map with rare peaks, a leaderboard with a podium over the rest."
-  }
- ],
- "look": "Dark green crowns against a blue sky with a violet cast, seen from below in cool, bright light.",
- "colours": [
-  {
-   "hex": "#6970A9",
-   "share": "27%"
-  },
-  {
-   "hex": "#272A27",
-   "share": "13%"
-  },
-  {
-   "hex": "#4A4F66",
-   "share": "13%"
-  },
-  {
-   "hex": "#393E49",
-   "share": "13%"
-  },
-  {
-   "hex": "#5D637F",
-   "share": "12%"
-  },
-  {
-   "hex": "#373D2D",
-   "share": "8%"
-  },
-  {
-   "hex": "#151712",
-   "share": "8%"
-  },
-  {
-   "hex": "#4D5449",
-   "share": "7%"
-  }
- ],
- "motion": "The canopy buffers incoming light, wind and temperature changes, so transitions can dampen sudden shifts and let a change arrive softly.",
- "fits": [
-  "team and org overviews",
-  "nature and wellbeing apps",
-  "usage analytics"
- ],
- "careful": "Dark foliage on blue gives low contrast for small text, so put text on a pale surface and use the crowns as an edge.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:JigsawCanopy.jpg",
-  "author": "Mark J. Fisher",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Canopy (botany)"
+"name":"Forest canopy",
+"kind":"place",
+"habitat":"Places",
+"line":"Crowns that almost touch, with narrow gaps of sky between them, above a layer that holds most of the animals.",
+"structures":[{"part":"crowns separated by a few feet","holds":"Many neighbouring items packed close with a thin gap between them.","use":"Cards and tags with a fixed gutter, a team as separate shapes that never overlap, a photo grid with sky-coloured gaps."},{"part":"the canopy layer that holds 90% of rainforest animals","holds":"One layer that carries most of the whole.","use":"A usage chart where one thick band dominates, time by app with one large top layer, a pie with one dominant segment."},{"part":"sparse emergent trees above the canopy","holds":"A few rare outliers above a dense field.","use":"The top three scores above a crowded list, a heat map with rare peaks, a leaderboard with a podium over the rest."}],
+"look":"Dark green crowns against a blue sky with a violet cast, seen from below in cool, bright light.",
+"colours":["#6970A9 27%","#272A27 13%","#4A4F66 13%","#393E49 13%","#5D637F 12%","#373D2D 8%","#151712 8%","#4D5449 7%"],
+"motion":"The canopy buffers incoming light, wind and temperature changes, so transitions can dampen sudden shifts and let a change arrive softly.",
+"fits":["team and org overviews","nature and wellbeing apps","usage analytics"],
+"careful":"Dark foliage on blue gives low contrast for small text, so put text on a pale surface and use the crowns as an edge.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:JigsawCanopy.jpg","author":"Mark J. Fisher","licence":"CC BY-SA 3.0"},
+"wikipedia":"Canopy (botany)"
 }

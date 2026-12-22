@@ -1,71 +1,14 @@
 {
- "name": "Naked mole-rat",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "A colony with a breeding queen and workers, living in tunnels with slow metabolism and a long life.",
- "structures": [
-  {
-   "part": "castes of breeders and non-breeders",
-   "holds": "A group split into a few roles with a clear division of labour.",
-   "use": "A team with owner and workers, a task board by role, a colony as a grid of members with different icons."
-  },
-  {
-   "part": "cooperative care of the young",
-   "holds": "Many members that share one task.",
-   "use": "A shared chore list, a group fund with many givers, a team rota on a single child's care."
-  },
-  {
-   "part": "very low metabolic and respiratory rates",
-   "holds": "A very low baseline measure that stays steady.",
-   "use": "A resting heart rate gauge, a low energy mode, a battery saving view."
-  }
- ],
- "look": "Pink wrinkled skin on a flat brown cardboard ground, plain, flat, indoor light.",
- "colours": [
-  {
-   "hex": "#B47F52",
-   "share": "40%"
-  },
-  {
-   "hex": "#BC8E67",
-   "share": "20%"
-  },
-  {
-   "hex": "#C29797",
-   "share": "18%"
-  },
-  {
-   "hex": "#D1A7A3",
-   "share": "7%"
-  },
-  {
-   "hex": "#98613B",
-   "share": "6%"
-  },
-  {
-   "hex": "#A57874",
-   "share": "5%"
-  },
-  {
-   "hex": "#E2BCBD",
-   "share": "3%"
-  },
-  {
-   "hex": "#4E2011",
-   "share": "1%"
-  }
- ],
- "motion": "It has a slow metabolism and digs fast in both directions, so use slow idle states with quick two-direction movement when active.",
- "fits": [
-  "team role management",
-  "low power and battery tools",
-  "health longevity apps"
- ],
- "careful": "Bare pink skin looks odd to many people, so use the tunnel and colony structure and leave the animal out of the picture.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Webs180130-rat.jpg",
-  "author": "Kein keen",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Naked mole-rat"
+"name":"Naked mole-rat",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"A colony with a breeding queen and workers, living in tunnels with slow metabolism and a long life.",
+"structures":[{"part":"castes of breeders and non-breeders","holds":"A group split into a few roles with a clear division of labour.","use":"A team with owner and workers, a task board by role, a colony as a grid of members with different icons."},{"part":"cooperative care of the young","holds":"Many members that share one task.","use":"A shared chore list, a group fund with many givers, a team rota on a single child's care."},{"part":"very low metabolic and respiratory rates","holds":"A very low baseline measure that stays steady.","use":"A resting heart rate gauge, a low energy mode, a battery saving view."}],
+"look":"Pink wrinkled skin on a flat brown cardboard ground, plain, flat, indoor light.",
+"colours":["#B47F52 40%","#BC8E67 20%","#C29797 18%","#D1A7A3 7%","#98613B 6%","#A57874 5%","#E2BCBD 3%","#4E2011 1%"],
+"motion":"It has a slow metabolism and digs fast in both directions, so use slow idle states with quick two-direction movement when active.",
+"fits":["team role management","low power and battery tools","health longevity apps"],
+"careful":"Bare pink skin looks odd to many people, so use the tunnel and colony structure and leave the animal out of the picture.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Webs180130-rat.jpg","author":"Kein keen","licence":"CC BY-SA 4.0"},
+"wikipedia":"Naked mole-rat"
 }

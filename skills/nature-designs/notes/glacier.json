@@ -1,75 +1,14 @@
 {
- "name": "Glacier",
- "kind": "place",
- "habitat": "Places",
- "line": "Ice gains snow above one line and loses mass below it, and moves slowly between the two.",
- "structures": [
-  {
-   "part": "accumulation and ablation zones",
-   "holds": "A gain and a loss on either side of a line where they balance.",
-   "use": "Money in above and out below a balance line, calories eaten against burned, new subscribers against churn."
-  },
-  {
-   "part": "99% of glacial ice held in ice sheets",
-   "holds": "A large share held in one place with a small remainder across many.",
-   "use": "A storage chart with one huge file group, a portfolio dominated by one holding, a pie with one big slice and a long tail."
-  },
-  {
-   "part": "ice stored in cold seasons and released as meltwater in summer",
-   "holds": "A store that fills in one season and empties in another.",
-   "use": "A seasonal budget, yearly energy use, a savings pot for annual bills."
-  }
- ],
- "look": "White snow and pale blue ice with grey-brown rock bands under a deep blue sky, cold and very bright.",
- "colours": [
-  {
-   "hex": "#9DAEC5",
-   "share": "21%"
-  },
-  {
-   "hex": "#B4BECD",
-   "share": "18%"
-  },
-  {
-   "hex": "#859BB9",
-   "share": "14%"
-  },
-  {
-   "hex": "#CBD5DF",
-   "share": "13%"
-  },
-  {
-   "hex": "#0E4FA9",
-   "share": "9%"
-  },
-  {
-   "hex": "#E7F0F5",
-   "share": "8%"
-  },
-  {
-   "hex": "#347ACA",
-   "share": "8%"
-  },
-  {
-   "hex": "#707E95",
-   "share": "6%"
-  },
-  {
-   "hex": "#4A495B",
-   "share": "3%"
-  }
- ],
- "motion": "Ice flows slowly under its own weight, so motion is slow and continuous with no bounce, and changes show only over long spans.",
- "fits": [
-  "climate and water dashboards",
-  "seasonal budget tools",
-  "storage and capacity views"
- ],
- "careful": "White on white removes edges and shadows, so give charts one dark rock-grey for lines and text.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Geikie_Plateau_Glacier.JPG",
-  "author": "NASA / Christy Hansen",
-  "licence": "Public domain"
- },
- "wikipedia": "Glacier"
+"name":"Glacier",
+"kind":"place",
+"habitat":"Places",
+"line":"Ice gains snow above one line and loses mass below it, and moves slowly between the two.",
+"structures":[{"part":"accumulation and ablation zones","holds":"A gain and a loss on either side of a line where they balance.","use":"Money in above and out below a balance line, calories eaten against burned, new subscribers against churn."},{"part":"99% of glacial ice held in ice sheets","holds":"A large share held in one place with a small remainder across many.","use":"A storage chart with one huge file group, a portfolio dominated by one holding, a pie with one big slice and a long tail."},{"part":"ice stored in cold seasons and released as meltwater in summer","holds":"A store that fills in one season and empties in another.","use":"A seasonal budget, yearly energy use, a savings pot for annual bills."}],
+"look":"White snow and pale blue ice with grey-brown rock bands under a deep blue sky, cold and very bright.",
+"colours":["#9DAEC5 21%","#B4BECD 18%","#859BB9 14%","#CBD5DF 13%","#0E4FA9 9%","#E7F0F5 8%","#347ACA 8%","#707E95 6%","#4A495B 3%"],
+"motion":"Ice flows slowly under its own weight, so motion is slow and continuous with no bounce, and changes show only over long spans.",
+"fits":["climate and water dashboards","seasonal budget tools","storage and capacity views"],
+"careful":"White on white removes edges and shadows, so give charts one dark rock-grey for lines and text.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Geikie_Plateau_Glacier.JPG","author":"NASA / Christy Hansen","licence":"Public domain"},
+"wikipedia":"Glacier"
 }

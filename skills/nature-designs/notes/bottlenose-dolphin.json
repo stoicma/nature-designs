@@ -1,75 +1,14 @@
 {
- "name": "Bottlenose dolphin",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "Groups from a pair to hundreds, sorted by age and sex, plus a sonar search that sends out a signal and reads the echo.",
- "structures": [
-  {
-   "part": "pods of very different size",
-   "holds": "Many members split into groups, where the groups vary from two to hundreds.",
-   "use": "Teams shown as pods of avatars, chat circles sized by member count, a family plan with its groups."
-  },
-  {
-   "part": "nursery, juvenile and adult male groups",
-   "holds": "Members sorted into named categories by age and sex.",
-   "use": "Users split into segments, a roster with role tabs, a household view grouped by who is in it."
-  },
-  {
-   "part": "echolocation to find prey",
-   "holds": "A signal goes out and a reply comes back from what it hit.",
-   "use": "A search field that pings outward and returns results as echoes, a nearby-items radar, a scan screen that lights up what it finds."
-  }
- ],
- "look": "Smooth grey body on dark blue-green water with white foam, in strong bright daylight.",
- "colours": [
-  {
-   "hex": "#2C3F47",
-   "share": "17%"
-  },
-  {
-   "hex": "#626F78",
-   "share": "16%"
-  },
-  {
-   "hex": "#365972",
-   "share": "12%"
-  },
-  {
-   "hex": "#7F8588",
-   "share": "12%"
-  },
-  {
-   "hex": "#1B251D",
-   "share": "11%"
-  },
-  {
-   "hex": "#535859",
-   "share": "11%"
-  },
-  {
-   "hex": "#E9EEEE",
-   "share": "8%"
-  },
-  {
-   "hex": "#9EA5A8",
-   "share": "7%"
-  },
-  {
-   "hex": "#CAD1D3",
-   "share": "6%"
-  }
- ],
- "motion": "Pods play, call and swim together in the mid-day and evening, so group motion can start together with a small stagger.",
- "fits": [
-  "community and chat apps",
-  "team dashboards",
-  "search and discovery tools"
- ],
- "careful": "The dolphin is known from marine parks and films, so it can read as a tourist attraction, and its grey skin on grey water has low contrast.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
-  "author": "NASA",
-  "licence": "Public domain"
- },
- "wikipedia": "Common bottlenose dolphin"
+"name":"Bottlenose dolphin",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"Groups from a pair to hundreds, sorted by age and sex, plus a sonar search that sends out a signal and reads the echo.",
+"structures":[{"part":"pods of very different size","holds":"Many members split into groups, where the groups vary from two to hundreds.","use":"Teams shown as pods of avatars, chat circles sized by member count, a family plan with its groups."},{"part":"nursery, juvenile and adult male groups","holds":"Members sorted into named categories by age and sex.","use":"Users split into segments, a roster with role tabs, a household view grouped by who is in it."},{"part":"echolocation to find prey","holds":"A signal goes out and a reply comes back from what it hit.","use":"A search field that pings outward and returns results as echoes, a nearby-items radar, a scan screen that lights up what it finds."}],
+"look":"Smooth grey body on dark blue-green water with white foam, in strong bright daylight.",
+"colours":["#2C3F47 17%","#626F78 16%","#365972 12%","#7F8588 12%","#1B251D 11%","#535859 11%","#E9EEEE 8%","#9EA5A8 7%","#CAD1D3 6%"],
+"motion":"Pods play, call and swim together in the mid-day and evening, so group motion can start together with a small stagger.",
+"fits":["community and chat apps","team dashboards","search and discovery tools"],
+"careful":"The dolphin is known from marine parks and films, so it can read as a tourist attraction, and its grey skin on grey water has low contrast.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg","author":"NASA","licence":"Public domain"},
+"wikipedia":"Common bottlenose dolphin"
 }

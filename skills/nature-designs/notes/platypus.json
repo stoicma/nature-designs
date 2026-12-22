@@ -1,55 +1,14 @@
 {
- "name": "Platypus",
- "kind": "animal",
- "habitat": "Forest",
- "line": "A sense that finds prey with eyes, ears and nostrils shut gives a design a focus mode, plus a look built from parts in water colours.",
- "structures": [
-  {
-   "part": "electrolocation with eyes, ears and nostrils closed",
-   "holds": "One active channel while the others are muted.",
-   "use": "A focus mode that mutes notifications, a call screen with only audio on, a reading view with the chrome hidden."
-  },
-  {
-   "part": "one of five egg-laying mammals",
-   "holds": "A small family of related items with one stand-out.",
-   "use": "A comparison of five plans, a ranked set of related options, a family of five products."
-  },
-  {
-   "part": "a body that looked sewn from several animals",
-   "holds": "A whole built from parts of other things.",
-   "use": "A bundle assembled from separate items, a dashboard built from widgets from different sources, a profile assembled from linked accounts."
-  }
- ],
- "look": "A dark brown body low in grey-green rippled water, in flat overcast light.",
- "colours": [
-  {
-   "hex": "#6D7569",
-   "share": "89%"
-  },
-  {
-   "hex": "#878B89",
-   "share": "6%"
-  },
-  {
-   "hex": "#5D504F",
-   "share": "3%"
-  },
-  {
-   "hex": "#403840",
-   "share": "2%"
-  }
- ],
- "motion": "It swims at the surface and leaves ripples, so motion can be a slow glide with soft ripples that spread out.",
- "fits": [
-  "focus and distraction-free tools",
-  "bundled subscription products",
-  "sensor and device dashboards"
- ],
- "careful": "A comic mix of parts invites a jokey tone, so for a serious product keep to the water and ripple colours.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
-  "author": "Charles J. Sharp",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Platypus"
+"name":"Platypus",
+"kind":"animal",
+"habitat":"Forest",
+"line":"A sense that finds prey with eyes, ears and nostrils shut gives a design a focus mode, plus a look built from parts in water colours.",
+"structures":[{"part":"electrolocation with eyes, ears and nostrils closed","holds":"One active channel while the others are muted.","use":"A focus mode that mutes notifications, a call screen with only audio on, a reading view with the chrome hidden."},{"part":"one of five egg-laying mammals","holds":"A small family of related items with one stand-out.","use":"A comparison of five plans, a ranked set of related options, a family of five products."},{"part":"a body that looked sewn from several animals","holds":"A whole built from parts of other things.","use":"A bundle assembled from separate items, a dashboard built from widgets from different sources, a profile assembled from linked accounts."}],
+"look":"A dark brown body low in grey-green rippled water, in flat overcast light.",
+"colours":["#6D7569 89%","#878B89 6%","#5D504F 3%","#403840 2%"],
+"motion":"It swims at the surface and leaves ripples, so motion can be a slow glide with soft ripples that spread out.",
+"fits":["focus and distraction-free tools","bundled subscription products","sensor and device dashboards"],
+"careful":"A comic mix of parts invites a jokey tone, so for a serious product keep to the water and ripple colours.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg","author":"Charles J. Sharp","licence":"CC BY-SA 4.0"},
+"wikipedia":"Platypus"
 }

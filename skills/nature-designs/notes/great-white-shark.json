@@ -1,75 +1,14 @@
 {
- "name": "Great white shark",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A body with teeth that never run out, a liver that holds a quarter of its weight, and dives from surface to 1,300 m.",
- "structures": [
-  {
-   "part": "teeth that are continuously replaced",
-   "holds": "A stream where new items push out old ones.",
-   "use": "A rolling feed of recent items, a window of the last 30 days, a recent files list that replaces itself."
-  },
-  {
-   "part": "a liver over a quarter of body weight",
-   "holds": "One large share inside a whole.",
-   "use": "A donut where one slice dominates, a budget with one heavy category, a storage view with one big consumer."
-  },
-  {
-   "part": "dives from surface to 1,300 m",
-   "holds": "A path that goes down and returns.",
-   "use": "A dive or run profile, a heart rate trace through a day, a depth chart of risk."
-  }
- ],
- "look": "Grey-green back and white belly in deep blue water with sunlit ripples and shoals of small fish, bright and cool.",
- "colours": [
-  {
-   "hex": "#0A5BB4",
-   "share": "47%"
-  },
-  {
-   "hex": "#1E7EBD",
-   "share": "18%"
-  },
-  {
-   "hex": "#115A9B",
-   "share": "7%"
-  },
-  {
-   "hex": "#3594C0",
-   "share": "6%"
-  },
-  {
-   "hex": "#59B5C6",
-   "share": "5%"
-  },
-  {
-   "hex": "#529697",
-   "share": "5%"
-  },
-  {
-   "hex": "#3D737D",
-   "share": "5%"
-  },
-  {
-   "hex": "#6BD9E6",
-   "share": "3%"
-  },
-  {
-   "hex": "#204A66",
-   "share": "3%"
-  }
- ],
- "motion": "It travels long distances between coast and open ocean, so use steady, long glides for page transitions.",
- "fits": [
-  "performance and fitness tools",
-  "risk and finance dashboards",
-  "storage and file managers"
- ],
- "careful": "The shark's reputation and teeth read as aggressive, so show the body and the depth, and keep the mouth out of a health or care app.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
-  "author": "Pterantula (Terry Goss)",
-  "licence": "CC BY 2.5"
- },
- "wikipedia": "Great white shark"
+"name":"Great white shark",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A body with teeth that never run out, a liver that holds a quarter of its weight, and dives from surface to 1,300 m.",
+"structures":[{"part":"teeth that are continuously replaced","holds":"A stream where new items push out old ones.","use":"A rolling feed of recent items, a window of the last 30 days, a recent files list that replaces itself."},{"part":"a liver over a quarter of body weight","holds":"One large share inside a whole.","use":"A donut where one slice dominates, a budget with one heavy category, a storage view with one big consumer."},{"part":"dives from surface to 1,300 m","holds":"A path that goes down and returns.","use":"A dive or run profile, a heart rate trace through a day, a depth chart of risk."}],
+"look":"Grey-green back and white belly in deep blue water with sunlit ripples and shoals of small fish, bright and cool.",
+"colours":["#0A5BB4 47%","#1E7EBD 18%","#115A9B 7%","#3594C0 6%","#59B5C6 5%","#529697 5%","#3D737D 5%","#6BD9E6 3%","#204A66 3%"],
+"motion":"It travels long distances between coast and open ocean, so use steady, long glides for page transitions.",
+"fits":["performance and fitness tools","risk and finance dashboards","storage and file managers"],
+"careful":"The shark's reputation and teeth read as aggressive, so show the body and the depth, and keep the mouth out of a health or care app.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:White_shark.jpg","author":"Pterantula (Terry Goss)","licence":"CC BY 2.5"},
+"wikipedia":"Great white shark"
 }

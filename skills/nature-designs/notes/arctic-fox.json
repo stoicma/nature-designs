@@ -1,63 +1,14 @@
 {
- "name": "Arctic fox",
- "kind": "animal",
- "habitat": "Mountains",
- "line": "A round body, a large fluffy tail and thick white fur show how an interface can stay warm and compact in a cold, empty field.",
- "structures": [
-  {
-   "part": "curling up with the tail over the head and legs",
-   "holds": "The smallest surface for the largest volume, a tight compact form.",
-   "use": "A card that collapses to a single line, a compact mobile mode of a dashboard, a header that shrinks to an icon."
-  },
-  {
-   "part": "fat reserves built in autumn, with body weight up by more than 50 percent",
-   "holds": "A store that builds in one season and is spent in another.",
-   "use": "A savings pot that grows before a big expense, a fuel gauge, a data allowance used over the month."
-  },
-  {
-   "part": "a white morph inland and a blue morph on the coast",
-   "holds": "Two colour variants of one thing, chosen by where it lives.",
-   "use": "A light and dark theme, a regional palette variant, a brand that swaps colour by context."
-  }
- ],
- "look": "Pure white fluffy fur with soft blue-grey shadows, a dark nose and amber eyes, on pale snow in cool, even, overcast light.",
- "colours": [
-  {
-   "hex": "#E3E9FD",
-   "share": "59%"
-  },
-  {
-   "hex": "#CDD6EE",
-   "share": "28%"
-  },
-  {
-   "hex": "#B3BED6",
-   "share": "10%"
-  },
-  {
-   "hex": "#A5AFC5",
-   "share": "3%"
-  },
-  {
-   "hex": "#63697E",
-   "share": "1%"
-  },
-  {
-   "hex": "#292E3D",
-   "share": "1%"
-  }
- ],
- "motion": "It stays active all winter but cuts its movement to save fat, so motion in an interface can be minimal and low in energy, with a tight curl as the closed state.",
- "fits": [
-  "weather and winter apps",
-  "energy and battery apps",
-  "premium minimal brands"
- ],
- "careful": "White on white drops contrast and text disappears, so add one dark anchor such as the nose and eyes and set text in near-black.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped_3).jpg",
-  "author": "Jonatan Pie (unsplash.com/@r3dmax)",
-  "licence": "CC0"
- },
- "wikipedia": "Arctic fox"
+"name":"Arctic fox",
+"kind":"animal",
+"habitat":"Mountains",
+"line":"A round body, a large fluffy tail and thick white fur show how an interface can stay warm and compact in a cold, empty field.",
+"structures":[{"part":"curling up with the tail over the head and legs","holds":"The smallest surface for the largest volume, a tight compact form.","use":"A card that collapses to a single line, a compact mobile mode of a dashboard, a header that shrinks to an icon."},{"part":"fat reserves built in autumn, with body weight up by more than 50 percent","holds":"A store that builds in one season and is spent in another.","use":"A savings pot that grows before a big expense, a fuel gauge, a data allowance used over the month."},{"part":"a white morph inland and a blue morph on the coast","holds":"Two colour variants of one thing, chosen by where it lives.","use":"A light and dark theme, a regional palette variant, a brand that swaps colour by context."}],
+"look":"Pure white fluffy fur with soft blue-grey shadows, a dark nose and amber eyes, on pale snow in cool, even, overcast light.",
+"colours":["#E3E9FD 59%","#CDD6EE 28%","#B3BED6 10%","#A5AFC5 3%","#63697E 1%","#292E3D 1%"],
+"motion":"It stays active all winter but cuts its movement to save fat, so motion in an interface can be minimal and low in energy, with a tight curl as the closed state.",
+"fits":["weather and winter apps","energy and battery apps","premium minimal brands"],
+"careful":"White on white drops contrast and text disappears, so add one dark anchor such as the nose and eyes and set text in near-black.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped_3).jpg","author":"Jonatan Pie (unsplash.com/@r3dmax)","licence":"CC0"},
+"wikipedia":"Arctic fox"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Basalt columns",
- "kind": "place",
- "habitat": "Places",
- "line": "About 40,000 interlocking columns, mostly six-sided, that fit together with no gaps.",
- "structures": [
-  {
-   "part": "interlocking hexagonal columns",
-   "holds": "Many equal cells that tile a surface with no gaps.",
-   "use": "A habit grid of hexagon tiles, a calendar of equal days, an inventory of equal slots."
-  },
-  {
-   "part": "stepping stones from the cliff into the sea",
-   "holds": "A path of steps leading from one place to another.",
-   "use": "A course as stepping tiles, an onboarding path across column tops, a route of milestones."
-  },
-  {
-   "part": "columns of different heights, up to 12 metres",
-   "holds": "Items of equal width with different heights.",
-   "use": "A bar chart drawn as column tops, a month of activity as stone heights, a ranking by height."
-  }
- ],
- "look": "Dark grey and near black stone with gold and orange on a few tops, against deep blue sea and sky, in hard bright light.",
- "colours": [
-  {
-   "hex": "#7D746C",
-   "share": "20%"
-  },
-  {
-   "hex": "#6B645E",
-   "share": "20%"
-  },
-  {
-   "hex": "#C5E8FC",
-   "share": "15%"
-  },
-  {
-   "hex": "#8E8783",
-   "share": "12%"
-  },
-  {
-   "hex": "#545151",
-   "share": "11%"
-  },
-  {
-   "hex": "#537094",
-   "share": "6%"
-  },
-  {
-   "hex": "#39383A",
-   "share": "6%"
-  },
-  {
-   "hex": "#AF997A",
-   "share": "4%"
-  },
-  {
-   "hex": "#AFB2BB",
-   "share": "3%"
-  },
-  {
-   "hex": "#151619",
-   "share": "3%"
-  }
- ],
- "motion": "The columns formed as cooling lava contracted and cracks spread downward, so the structure can appear as cracks spreading over a surface, and then stay fixed and still.",
- "fits": [
-  "grid and tile dashboards",
-  "course and milestone apps",
-  "bar charts and rankings"
- ],
- "careful": "Dark stone makes a heavy, hard look, so use the hexagon rule with generous light spacing and keep few corners.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg",
-  "author": "code poet on flickr.",
-  "licence": "CC BY-SA 2.0"
- },
- "wikipedia": "Giant's Causeway"
+"name":"Basalt columns",
+"kind":"place",
+"habitat":"Places",
+"line":"About 40,000 interlocking columns, mostly six-sided, that fit together with no gaps.",
+"structures":[{"part":"interlocking hexagonal columns","holds":"Many equal cells that tile a surface with no gaps.","use":"A habit grid of hexagon tiles, a calendar of equal days, an inventory of equal slots."},{"part":"stepping stones from the cliff into the sea","holds":"A path of steps leading from one place to another.","use":"A course as stepping tiles, an onboarding path across column tops, a route of milestones."},{"part":"columns of different heights, up to 12 metres","holds":"Items of equal width with different heights.","use":"A bar chart drawn as column tops, a month of activity as stone heights, a ranking by height."}],
+"look":"Dark grey and near black stone with gold and orange on a few tops, against deep blue sea and sky, in hard bright light.",
+"colours":["#7D746C 20%","#6B645E 20%","#C5E8FC 15%","#8E8783 12%","#545151 11%","#537094 6%","#39383A 6%","#AF997A 4%","#AFB2BB 3%","#151619 3%"],
+"motion":"The columns formed as cooling lava contracted and cracks spread downward, so the structure can appear as cracks spreading over a surface, and then stay fixed and still.",
+"fits":["grid and tile dashboards","course and milestone apps","bar charts and rankings"],
+"careful":"Dark stone makes a heavy, hard look, so use the hexagon rule with generous light spacing and keep few corners.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg","author":"code poet on flickr.","licence":"CC BY-SA 2.0"},
+"wikipedia":"Giant's Causeway"
 }

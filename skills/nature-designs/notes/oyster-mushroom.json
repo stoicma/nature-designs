@@ -1,79 +1,14 @@
 {
- "name": "Oyster mushroom",
- "kind": "fungus",
- "habitat": "Forest",
- "line": "Fan caps with gills running to one point give a design converging lines, tiers up a trunk and a curl that opens.",
- "structures": [
-  {
-   "part": "gills running to a stem on one side",
-   "holds": "Many lines that converge on one point.",
-   "use": "Sources flowing into one account, a radial index around a hub, a pleated fan menu with a pivot."
-  },
-  {
-   "part": "caps in tiers up a trunk",
-   "holds": "A stack of items in rising order.",
-   "use": "A ladder of levels, a ranked list that rises up the screen, a floor selector."
-  },
-  {
-   "part": "a primary decomposer of wood",
-   "holds": "One stock that turns into another.",
-   "use": "A recycling tracker, a budget moving from spending to saving, a flow from raw material to finished product."
-  }
- ],
- "look": "Pale pinkish-cream gills and cap seen from below, against grey-green bark and bright sky, in warm back light.",
- "colours": [
-  {
-   "hex": "#534B3E",
-   "share": "18%"
-  },
-  {
-   "hex": "#161613",
-   "share": "16%"
-  },
-  {
-   "hex": "#615B4D",
-   "share": "15%"
-  },
-  {
-   "hex": "#3F3B2E",
-   "share": "10%"
-  },
-  {
-   "hex": "#716E58",
-   "share": "9%"
-  },
-  {
-   "hex": "#88816D",
-   "share": "9%"
-  },
-  {
-   "hex": "#282821",
-   "share": "8%"
-  },
-  {
-   "hex": "#F7FCFB",
-   "share": "8%"
-  },
-  {
-   "hex": "#9F9C92",
-   "share": "4%"
-  },
-  {
-   "hex": "#BCC5C3",
-   "share": "3%"
-  }
- ],
- "motion": "The cap margin is inrolled when young and wavy later, so a card can open from a curl to a frill in one slow unrolling.",
- "fits": [
-  "recipe and food sites",
-  "data flow and funnel tools",
-  "sustainability apps"
- ],
- "careful": "Pale pink and beige can look soft and washed out, so check text contrast against the cap colours.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg",
-  "author": "voir ci-dessous / see below",
-  "licence": "CC BY 3.0"
- },
- "wikipedia": "Pleurotus ostreatus"
+"name":"Oyster mushroom",
+"kind":"fungus",
+"habitat":"Forest",
+"line":"Fan caps with gills running to one point give a design converging lines, tiers up a trunk and a curl that opens.",
+"structures":[{"part":"gills running to a stem on one side","holds":"Many lines that converge on one point.","use":"Sources flowing into one account, a radial index around a hub, a pleated fan menu with a pivot."},{"part":"caps in tiers up a trunk","holds":"A stack of items in rising order.","use":"A ladder of levels, a ranked list that rises up the screen, a floor selector."},{"part":"a primary decomposer of wood","holds":"One stock that turns into another.","use":"A recycling tracker, a budget moving from spending to saving, a flow from raw material to finished product."}],
+"look":"Pale pinkish-cream gills and cap seen from below, against grey-green bark and bright sky, in warm back light.",
+"colours":["#534B3E 18%","#161613 16%","#615B4D 15%","#3F3B2E 10%","#716E58 9%","#88816D 9%","#282821 8%","#F7FCFB 8%","#9F9C92 4%","#BCC5C3 3%"],
+"motion":"The cap margin is inrolled when young and wavy later, so a card can open from a curl to a frill in one slow unrolling.",
+"fits":["recipe and food sites","data flow and funnel tools","sustainability apps"],
+"careful":"Pale pink and beige can look soft and washed out, so check text contrast against the cap colours.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg","author":"voir ci-dessous / see below","licence":"CC BY 3.0"},
+"wikipedia":"Pleurotus ostreatus"
 }

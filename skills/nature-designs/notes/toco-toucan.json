@@ -1,79 +1,14 @@
 {
- "name": "Toco toucan",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "One oversized orange beak with a dark base and a dark tip, on a small black body with a white throat.",
- "structures": [
-  {
-   "part": "beak with dark base and tip spot",
-   "holds": "One range with a marked start and a marked end.",
-   "use": "A progress bar with a dark cap at each end, a price range slider, a fuel or battery gauge."
-  },
-  {
-   "part": "large but hollow beak",
-   "holds": "One big headline figure with little weight behind it.",
-   "use": "A hero number on a big colour block, a large call-to-action button, a summary panel with a single stat."
-  },
-  {
-   "part": "flapping and gliding flight",
-   "holds": "A path that rises and falls in a repeating rhythm.",
-   "use": "A heart-rate wave, weekly activity peaks, a loading arc that dips and lifts."
-  }
- ],
- "look": "A black body and white throat under a glossy orange beak, against a soft green and cream blur in warm daylight.",
- "colours": [
-  {
-   "hex": "#A9A665",
-   "share": "18%"
-  },
-  {
-   "hex": "#B5B9A0",
-   "share": "16%"
-  },
-  {
-   "hex": "#787E51",
-   "share": "15%"
-  },
-  {
-   "hex": "#949881",
-   "share": "13%"
-  },
-  {
-   "hex": "#1B1B18",
-   "share": "12%"
-  },
-  {
-   "hex": "#625F3B",
-   "share": "9%"
-  },
-  {
-   "hex": "#3E3C38",
-   "share": "7%"
-  },
-  {
-   "hex": "#D4DCD7",
-   "share": "6%"
-  },
-  {
-   "hex": "#DF4518",
-   "share": "3%"
-  },
-  {
-   "hex": "#FEBF1C",
-   "share": "2%"
-  }
- ],
- "motion": "It switches between heavy flapping and gliding, so animation can push hard, then coast on a long ease-out.",
- "fits": [
-  "travel and wildlife guides",
-  "brand and mascot sites",
-  "fuel and energy trackers"
- ],
- "careful": "The orange beak takes all the attention, and a toucan on a page can read as a cereal or tropical drink brand.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
-  "author": "Giles Laurent",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Toco toucan"
+"name":"Toco toucan",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"One oversized orange beak with a dark base and a dark tip, on a small black body with a white throat.",
+"structures":[{"part":"beak with dark base and tip spot","holds":"One range with a marked start and a marked end.","use":"A progress bar with a dark cap at each end, a price range slider, a fuel or battery gauge."},{"part":"large but hollow beak","holds":"One big headline figure with little weight behind it.","use":"A hero number on a big colour block, a large call-to-action button, a summary panel with a single stat."},{"part":"flapping and gliding flight","holds":"A path that rises and falls in a repeating rhythm.","use":"A heart-rate wave, weekly activity peaks, a loading arc that dips and lifts."}],
+"look":"A black body and white throat under a glossy orange beak, against a soft green and cream blur in warm daylight.",
+"colours":["#A9A665 18%","#B5B9A0 16%","#787E51 15%","#949881 13%","#1B1B18 12%","#625F3B 9%","#3E3C38 7%","#D4DCD7 6%","#DF4518 3%","#FEBF1C 2%"],
+"motion":"It switches between heavy flapping and gliding, so animation can push hard, then coast on a long ease-out.",
+"fits":["travel and wildlife guides","brand and mascot sites","fuel and energy trackers"],
+"careful":"The orange beak takes all the attention, and a toucan on a page can read as a cereal or tropical drink brand.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg","author":"Giles Laurent","licence":"CC BY-SA 4.0"},
+"wikipedia":"Toco toucan"
 }

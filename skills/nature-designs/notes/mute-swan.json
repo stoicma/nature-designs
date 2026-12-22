@@ -1,71 +1,14 @@
 {
- "name": "Mute swan",
- "kind": "animal",
- "habitat": "Fields",
- "line": "A long curved neck, a white body and an orange bill with a black edge show how one bold outline and one small accent can carry a whole identity.",
- "structures": [
-  {
-   "part": "a knob on the bill, larger in males",
-   "holds": "A small marker whose size tells two groups apart.",
-   "use": "A badge size that marks account tier, a verified mark beside a name, a size cue that separates admin from member."
-  },
-  {
-   "part": "cygnets that stay grey for at least a year",
-   "holds": "A stage of growth shown by a change of colour.",
-   "use": "A profile ring that goes from grey to white as it fills, a learning app where a skill brightens as it improves, a plant tracker that changes tone as the plant matures."
-  },
-  {
-   "part": "territories from a single pair to colonies of over 100 pairs",
-   "holds": "A range of group size, with fixed space around each group.",
-   "use": "A seating plan with pairs and large tables, a neighbourhood map with groups from small to large, a pricing page from solo plan to large team plan."
-  }
- ],
- "look": "A bright white body with an orange bill edged in black, on deep navy water with fine ripples and warm low light that gives the feathers a cream tint.",
- "colours": [
-  {
-   "hex": "#304D6E",
-   "share": "48%"
-  },
-  {
-   "hex": "#243748",
-   "share": "17%"
-  },
-  {
-   "hex": "#DDDCC1",
-   "share": "12%"
-  },
-  {
-   "hex": "#1C2932",
-   "share": "8%"
-  },
-  {
-   "hex": "#BABFB2",
-   "share": "5%"
-  },
-  {
-   "hex": "#4D4F40",
-   "share": "4%"
-  },
-  {
-   "hex": "#72725F",
-   "share": "4%"
-  },
-  {
-   "hex": "#8998A0",
-   "share": "3%"
-  }
- ],
- "motion": "Mute swans glide, run across the water at about 48 km/h to take off and paddle with jerky movement in a threat pose, so motion in an interface can be a smooth glide with rare sharp bursts.",
- "fits": [
-  "wedding and event sites",
-  "premium hospitality",
-  "ballet and arts companies"
- ],
- "careful": "Pure white on a plain ground loses its edge, and swans hiss at intruders, so keep a dark anchor such as the water and keep the animal out of friendly onboarding.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg",
-  "author": "Sanchezn",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Mute swan"
+"name":"Mute swan",
+"kind":"animal",
+"habitat":"Fields",
+"line":"A long curved neck, a white body and an orange bill with a black edge show how one bold outline and one small accent can carry a whole identity.",
+"structures":[{"part":"a knob on the bill, larger in males","holds":"A small marker whose size tells two groups apart.","use":"A badge size that marks account tier, a verified mark beside a name, a size cue that separates admin from member."},{"part":"cygnets that stay grey for at least a year","holds":"A stage of growth shown by a change of colour.","use":"A profile ring that goes from grey to white as it fills, a learning app where a skill brightens as it improves, a plant tracker that changes tone as the plant matures."},{"part":"territories from a single pair to colonies of over 100 pairs","holds":"A range of group size, with fixed space around each group.","use":"A seating plan with pairs and large tables, a neighbourhood map with groups from small to large, a pricing page from solo plan to large team plan."}],
+"look":"A bright white body with an orange bill edged in black, on deep navy water with fine ripples and warm low light that gives the feathers a cream tint.",
+"colours":["#304D6E 48%","#243748 17%","#DDDCC1 12%","#1C2932 8%","#BABFB2 5%","#4D4F40 4%","#72725F 4%","#8998A0 3%"],
+"motion":"Mute swans glide, run across the water at about 48 km/h to take off and paddle with jerky movement in a threat pose, so motion in an interface can be a smooth glide with rare sharp bursts.",
+"fits":["wedding and event sites","premium hospitality","ballet and arts companies"],
+"careful":"Pure white on a plain ground loses its edge, and swans hiss at intruders, so keep a dark anchor such as the water and keep the animal out of friendly onboarding.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:CygneVaires.jpg","author":"Sanchezn","licence":"CC BY-SA 3.0"},
+"wikipedia":"Mute swan"
 }

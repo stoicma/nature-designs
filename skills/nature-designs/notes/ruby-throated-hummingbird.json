@@ -1,79 +1,14 @@
 {
- "name": "Ruby-throated hummingbird",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "A 3 gram bird with a throat patch that glows ruby only at the right angle and a 20 hour non-stop sea crossing.",
- "structures": [
-  {
-   "part": "iridescent throat patch",
-   "holds": "One bright reading that shows only in the right context.",
-   "use": "A metric that lights up when a threshold is met, a hover highlight, a status that glows on tilt."
-  },
-  {
-   "part": "fat doubled, then burned on the crossing",
-   "holds": "One tank that fills, then drains over a trip.",
-   "use": "A battery for one trip, a calorie budget burned during a run, a savings pot for one big spend."
-  },
-  {
-   "part": "800 km Gulf crossing in 20 hours",
-   "holds": "A path with a known start, end and length.",
-   "use": "A flight tracker, a delivery progress line, a marathon progress map."
-  }
- ],
- "look": "An orange-red throat and green-brown back on a smooth olive and grey-green blur, with blurred wings and purple-brown tail feathers, in warm, even light.",
- "colours": [
-  {
-   "hex": "#8F8775",
-   "share": "22%"
-  },
-  {
-   "hex": "#313422",
-   "share": "15%"
-  },
-  {
-   "hex": "#202216",
-   "share": "14%"
-  },
-  {
-   "hex": "#464028",
-   "share": "12%"
-  },
-  {
-   "hex": "#80735D",
-   "share": "11%"
-  },
-  {
-   "hex": "#6C5645",
-   "share": "8%"
-  },
-  {
-   "hex": "#C6A189",
-   "share": "6%"
-  },
-  {
-   "hex": "#BD7958",
-   "share": "5%"
-  },
-  {
-   "hex": "#9D687D",
-   "share": "3%"
-  },
-  {
-   "hex": "#F1DCC7",
-   "share": "3%"
-  }
- ],
- "motion": "It has one of the highest metabolic rates of any animal, so motion can be fine and fast, with small rapid steps rather than big swoops.",
- "fits": [
-  "fitness and energy trackers",
-  "travel and flight apps",
-  "speed-focused payment products"
- ],
- "careful": "The ruby shine looks dull black from many angles, so a design that depends on that one bright colour can lose it on some screens.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Archilochus_colubris_-flying_-male-8.jpg",
-  "author": "jeffreyw",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Ruby-throated hummingbird"
+"name":"Ruby-throated hummingbird",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"A 3 gram bird with a throat patch that glows ruby only at the right angle and a 20 hour non-stop sea crossing.",
+"structures":[{"part":"iridescent throat patch","holds":"One bright reading that shows only in the right context.","use":"A metric that lights up when a threshold is met, a hover highlight, a status that glows on tilt."},{"part":"fat doubled, then burned on the crossing","holds":"One tank that fills, then drains over a trip.","use":"A battery for one trip, a calorie budget burned during a run, a savings pot for one big spend."},{"part":"800 km Gulf crossing in 20 hours","holds":"A path with a known start, end and length.","use":"A flight tracker, a delivery progress line, a marathon progress map."}],
+"look":"An orange-red throat and green-brown back on a smooth olive and grey-green blur, with blurred wings and purple-brown tail feathers, in warm, even light.",
+"colours":["#8F8775 22%","#313422 15%","#202216 14%","#464028 12%","#80735D 11%","#6C5645 8%","#C6A189 6%","#BD7958 5%","#9D687D 3%","#F1DCC7 3%"],
+"motion":"It has one of the highest metabolic rates of any animal, so motion can be fine and fast, with small rapid steps rather than big swoops.",
+"fits":["fitness and energy trackers","travel and flight apps","speed-focused payment products"],
+"careful":"The ruby shine looks dull black from many angles, so a design that depends on that one bright colour can lose it on some screens.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Archilochus_colubris_-flying_-male-8.jpg","author":"jeffreyw","licence":"CC BY 2.0"},
+"wikipedia":"Ruby-throated hummingbird"
 }

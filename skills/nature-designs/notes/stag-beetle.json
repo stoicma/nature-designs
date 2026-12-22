@@ -1,79 +1,14 @@
 {
- "name": "Stag beetle",
- "kind": "animal",
- "habitat": "Forest",
- "line": "Antler-like jaws on a dark armoured body give a design two sizes of one kind, a head to head contest and a hidden stage below.",
- "structures": [
-  {
-   "part": "males larger than females, with big jaws",
-   "holds": "Two groups of one kind compared on size.",
-   "use": "Two cohorts compared on one measure, plan A against plan B as bars, a pair of profiles side by side."
-  },
-  {
-   "part": "males fighting each other like deer",
-   "holds": "A head to head contest between two.",
-   "use": "A versus card for two products, a leaderboard duel, a match-up between two options."
-  },
-  {
-   "part": "larvae that feed on wood below ground",
-   "holds": "A hidden stage under a visible surface.",
-   "use": "A visible result above with hidden stages below, an order status with a buried history, a profile with a deep log under it."
-  }
- ],
- "look": "A glossy black and dark maroon body with red jaws on grey-green moss and weathered bark, in soft diffuse daylight.",
- "colours": [
-  {
-   "hex": "#80826A",
-   "share": "15%"
-  },
-  {
-   "hex": "#92957F",
-   "share": "13%"
-  },
-  {
-   "hex": "#5A5A47",
-   "share": "13%"
-  },
-  {
-   "hex": "#6D6C4D",
-   "share": "12%"
-  },
-  {
-   "hex": "#6C746D",
-   "share": "11%"
-  },
-  {
-   "hex": "#4B4531",
-   "share": "10%"
-  },
-  {
-   "hex": "#A9AC94",
-   "share": "9%"
-  },
-  {
-   "hex": "#333122",
-   "share": "8%"
-  },
-  {
-   "hex": "#1B1B12",
-   "share": "5%"
-  },
-  {
-   "hex": "#C8CEB7",
-   "share": "3%"
-  }
- ],
- "motion": "Its natural reaction to a large object is to stay motionless, so motion can be a freeze that holds a state still when the user is near.",
- "fits": [
-  "comparison and versus tools",
-  "game and card collections",
-  "insect and nature guides"
- ],
- "careful": "A large beetle with hooked jaws can read as a pest or a threat, so show a clean silhouette and keep it away from health and food products.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus.jpg",
-  "author": "J.F. Gaffard",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Lucanus cervus"
+"name":"Stag beetle",
+"kind":"animal",
+"habitat":"Forest",
+"line":"Antler-like jaws on a dark armoured body give a design two sizes of one kind, a head to head contest and a hidden stage below.",
+"structures":[{"part":"males larger than females, with big jaws","holds":"Two groups of one kind compared on size.","use":"Two cohorts compared on one measure, plan A against plan B as bars, a pair of profiles side by side."},{"part":"males fighting each other like deer","holds":"A head to head contest between two.","use":"A versus card for two products, a leaderboard duel, a match-up between two options."},{"part":"larvae that feed on wood below ground","holds":"A hidden stage under a visible surface.","use":"A visible result above with hidden stages below, an order status with a buried history, a profile with a deep log under it."}],
+"look":"A glossy black and dark maroon body with red jaws on grey-green moss and weathered bark, in soft diffuse daylight.",
+"colours":["#80826A 15%","#92957F 13%","#5A5A47 13%","#6D6C4D 12%","#6C746D 11%","#4B4531 10%","#A9AC94 9%","#333122 8%","#1B1B12 5%","#C8CEB7 3%"],
+"motion":"Its natural reaction to a large object is to stay motionless, so motion can be a freeze that holds a state still when the user is near.",
+"fits":["comparison and versus tools","game and card collections","insect and nature guides"],
+"careful":"A large beetle with hooked jaws can read as a pest or a threat, so show a clean silhouette and keep it away from health and food products.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Lucanus_cervus.jpg","author":"J.F. Gaffard","licence":"CC BY-SA 3.0"},
+"wikipedia":"Lucanus cervus"
 }

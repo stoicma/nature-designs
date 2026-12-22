@@ -1,79 +1,14 @@
 {
- "name": "Luna moth",
- "kind": "animal",
- "habitat": "Forest",
- "line": "Lime green wings with long tails and an eyespot on each wing make a soft form that still has built-in defences.",
- "structures": [
-  {
-   "part": "life stages from egg to larva to pupa to adult",
-   "holds": "A fixed sequence of stages with a set length for each.",
-   "use": "An order tracker with stages, an onboarding flow with steps, a project pipeline."
-  },
-  {
-   "part": "wings that start crumpled and grow to full size over several hours",
-   "holds": "One small shape that grows in place to its full size.",
-   "use": "An onboarding card that expands step by step, a loading state that unfolds, a chart that grows to its range."
-  },
-  {
-   "part": "fat stores that fuel a one week adult life",
-   "holds": "One fixed store that is spent down over a short time.",
-   "use": "A battery or credit meter, a trial countdown, a gift card balance."
-  }
- ],
- "look": "Pale lime green wings edged with plum purple, a yellow patch on the body and cream and brown eyespots, on grey weathered wood with green lichen.",
- "colours": [
-  {
-   "hex": "#6D6A71",
-   "share": "16%"
-  },
-  {
-   "hex": "#5E5B5E",
-   "share": "16%"
-  },
-  {
-   "hex": "#9FCE97",
-   "share": "14%"
-  },
-  {
-   "hex": "#7E7C84",
-   "share": "12%"
-  },
-  {
-   "hex": "#4D4A4A",
-   "share": "12%"
-  },
-  {
-   "hex": "#C6E6BA",
-   "share": "9%"
-  },
-  {
-   "hex": "#949297",
-   "share": "8%"
-  },
-  {
-   "hex": "#36352F",
-   "share": "5%"
-  },
-  {
-   "hex": "#ADACB0",
-   "share": "5%"
-  },
-  {
-   "hex": "#191915",
-   "share": "4%"
-  }
- ],
- "motion": "The wings unfold from crumpled to full size over several hours, so motion in an interface can be a slow unfolding that settles and then holds still.",
- "fits": [
-  "night mode and sleep apps",
-  "beauty and wellness brands",
-  "pipeline and onboarding tools"
- ],
- "careful": "Soft green on grey wood has low contrast and the thin tails look fragile, so set text on a dark neutral and use the green as one accent.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Actias_luna-male.jpg",
-  "author": "David notMD",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Luna moth"
+"name":"Luna moth",
+"kind":"animal",
+"habitat":"Forest",
+"line":"Lime green wings with long tails and an eyespot on each wing make a soft form that still has built-in defences.",
+"structures":[{"part":"life stages from egg to larva to pupa to adult","holds":"A fixed sequence of stages with a set length for each.","use":"An order tracker with stages, an onboarding flow with steps, a project pipeline."},{"part":"wings that start crumpled and grow to full size over several hours","holds":"One small shape that grows in place to its full size.","use":"An onboarding card that expands step by step, a loading state that unfolds, a chart that grows to its range."},{"part":"fat stores that fuel a one week adult life","holds":"One fixed store that is spent down over a short time.","use":"A battery or credit meter, a trial countdown, a gift card balance."}],
+"look":"Pale lime green wings edged with plum purple, a yellow patch on the body and cream and brown eyespots, on grey weathered wood with green lichen.",
+"colours":["#6D6A71 16%","#5E5B5E 16%","#9FCE97 14%","#7E7C84 12%","#4D4A4A 12%","#C6E6BA 9%","#949297 8%","#36352F 5%","#ADACB0 5%","#191915 4%"],
+"motion":"The wings unfold from crumpled to full size over several hours, so motion in an interface can be a slow unfolding that settles and then holds still.",
+"fits":["night mode and sleep apps","beauty and wellness brands","pipeline and onboarding tools"],
+"careful":"Soft green on grey wood has low contrast and the thin tails look fragile, so set text on a dark neutral and use the green as one accent.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Actias_luna-male.jpg","author":"David notMD","licence":"CC BY-SA 4.0"},
+"wikipedia":"Luna moth"
 }

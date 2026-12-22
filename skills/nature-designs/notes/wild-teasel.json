@@ -1,71 +1,14 @@
 {
- "name": "Wild teasel",
- "kind": "plant",
- "habitat": "Fields",
- "line": "A spiny flower head opens in a belt around its middle and then spreads towards both ends, held on a tall stem with rain cups.",
- "structures": [
-  {
-   "part": "flowers that open in a belt from the middle outwards",
-   "holds": "A sequence that starts at a centre and spreads in two directions at once.",
-   "use": "A progress bar that fills from the middle, a rollout map that spreads from one office, a timeline that grows both forwards and back."
-  },
-  {
-   "part": "leaves that join into a cup around the stem",
-   "holds": "A container that collects a small amount of something at a joint.",
-   "use": "A basket that collects saved items, a drawer that gathers notifications, a tab that holds a draft."
-  },
-  {
-   "part": "a tall stem that carries many flower heads",
-   "holds": "A tree with one trunk and many ends at different heights.",
-   "use": "A site map with one trunk and many pages, a thread with many replies, an org chart."
-  }
- ],
- "look": "Pale tan, spiky seed heads on tall green stems, with grey-green leaves and sunlit grass behind.",
- "colours": [
-  {
-   "hex": "#6E7658",
-   "share": "18%"
-  },
-  {
-   "hex": "#8C9071",
-   "share": "17%"
-  },
-  {
-   "hex": "#424E34",
-   "share": "15%"
-  },
-  {
-   "hex": "#546240",
-   "share": "14%"
-  },
-  {
-   "hex": "#313C29",
-   "share": "14%"
-  },
-  {
-   "hex": "#B0B48E",
-   "share": "9%"
-  },
-  {
-   "hex": "#20271B",
-   "share": "8%"
-  },
-  {
-   "hex": "#D0DAAF",
-   "share": "5%"
-  }
- ],
- "motion": "Flowers open in order across the head and the dried head stays on the plant until the seeds ripen in mid-autumn, so motion in an interface can be a slow ordered spread that then holds still.",
- "fits": [
-  "plant and garden apps",
-  "progress and rollout trackers",
-  "craft and textile shops"
- ],
- "careful": "Dense spines look sharp and unfriendly, so use the spikes as a thin texture on one element and keep the layout soft around it.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Dipsacus_fullonum1.jpg",
-  "author": "MPF",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Dipsacus fullonum"
+"name":"Wild teasel",
+"kind":"plant",
+"habitat":"Fields",
+"line":"A spiny flower head opens in a belt around its middle and then spreads towards both ends, held on a tall stem with rain cups.",
+"structures":[{"part":"flowers that open in a belt from the middle outwards","holds":"A sequence that starts at a centre and spreads in two directions at once.","use":"A progress bar that fills from the middle, a rollout map that spreads from one office, a timeline that grows both forwards and back."},{"part":"leaves that join into a cup around the stem","holds":"A container that collects a small amount of something at a joint.","use":"A basket that collects saved items, a drawer that gathers notifications, a tab that holds a draft."},{"part":"a tall stem that carries many flower heads","holds":"A tree with one trunk and many ends at different heights.","use":"A site map with one trunk and many pages, a thread with many replies, an org chart."}],
+"look":"Pale tan, spiky seed heads on tall green stems, with grey-green leaves and sunlit grass behind.",
+"colours":["#6E7658 18%","#8C9071 17%","#424E34 15%","#546240 14%","#313C29 14%","#B0B48E 9%","#20271B 8%","#D0DAAF 5%"],
+"motion":"Flowers open in order across the head and the dried head stays on the plant until the seeds ripen in mid-autumn, so motion in an interface can be a slow ordered spread that then holds still.",
+"fits":["plant and garden apps","progress and rollout trackers","craft and textile shops"],
+"careful":"Dense spines look sharp and unfriendly, so use the spikes as a thin texture on one element and keep the layout soft around it.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Dipsacus_fullonum1.jpg","author":"MPF","licence":"CC BY-SA 3.0"},
+"wikipedia":"Dipsacus fullonum"
 }

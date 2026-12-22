@@ -1,79 +1,14 @@
 {
- "name": "Lion",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "A pride of related females with a few males, a mane that marks the male, and about twenty hours of rest a day.",
- "structures": [
-  {
-   "part": "a pride of related females and cubs",
-   "holds": "A group of members with a few outsiders attached.",
-   "use": "A team page with core members and guests, a family plan with its children, a community with a founding group."
-  },
-  {
-   "part": "about twenty hours of rest a day",
-   "holds": "One day split into a large idle part and a small active part.",
-   "use": "A day-in-the-life chart of rest and activity, a screen time ring, an energy budget by hour."
-  },
-  {
-   "part": "the mane that sets the male apart",
-   "holds": "A visible badge that marks one member's rank.",
-   "use": "A status badge on a profile, a highlighted top account, a premium tier mark on a card."
-  }
- ],
- "look": "A deep amber mane over tawny fur on grey rock, with blurred green and gold grass behind, in bright warm sun.",
- "colours": [
-  {
-   "hex": "#C9AF78",
-   "share": "23%"
-  },
-  {
-   "hex": "#DFBF9B",
-   "share": "22%"
-  },
-  {
-   "hex": "#ABA452",
-   "share": "11%"
-  },
-  {
-   "hex": "#C4BABC",
-   "share": "9%"
-  },
-  {
-   "hex": "#E0D6D3",
-   "share": "8%"
-  },
-  {
-   "hex": "#644E41",
-   "share": "7%"
-  },
-  {
-   "hex": "#47362B",
-   "share": "6%"
-  },
-  {
-   "hex": "#8D6E54",
-   "share": "5%"
-  },
-  {
-   "hex": "#A99891",
-   "share": "4%"
-  },
-  {
-   "hex": "#1E1A18",
-   "share": "4%"
-  }
- ],
- "motion": "Lions rest most of the day and become active after dusk, so use long still periods broken by short, strong events.",
- "fits": [
-  "community and team apps",
-  "status and loyalty programmes",
-  "activity and rest trackers"
- ],
- "careful": "Strength and royalty can read as aggressive or arrogant in a health or family product, so keep the tone calm.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
-  "author": "Giles Laurent",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Lion"
+"name":"Lion",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"A pride of related females with a few males, a mane that marks the male, and about twenty hours of rest a day.",
+"structures":[{"part":"a pride of related females and cubs","holds":"A group of members with a few outsiders attached.","use":"A team page with core members and guests, a family plan with its children, a community with a founding group."},{"part":"about twenty hours of rest a day","holds":"One day split into a large idle part and a small active part.","use":"A day-in-the-life chart of rest and activity, a screen time ring, an energy budget by hour."},{"part":"the mane that sets the male apart","holds":"A visible badge that marks one member's rank.","use":"A status badge on a profile, a highlighted top account, a premium tier mark on a card."}],
+"look":"A deep amber mane over tawny fur on grey rock, with blurred green and gold grass behind, in bright warm sun.",
+"colours":["#C9AF78 23%","#DFBF9B 22%","#ABA452 11%","#C4BABC 9%","#E0D6D3 8%","#644E41 7%","#47362B 6%","#8D6E54 5%","#A99891 4%","#1E1A18 4%"],
+"motion":"Lions rest most of the day and become active after dusk, so use long still periods broken by short, strong events.",
+"fits":["community and team apps","status and loyalty programmes","activity and rest trackers"],
+"careful":"Strength and royalty can read as aggressive or arrogant in a health or family product, so keep the tone calm.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg","author":"Giles Laurent","licence":"CC BY-SA 4.0"},
+"wikipedia":"Lion"
 }

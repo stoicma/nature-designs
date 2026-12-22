@@ -1,75 +1,14 @@
 {
- "name": "European hare",
- "kind": "animal",
- "habitat": "Fields",
- "line": "Raised or lowered ears, a day split by foraging and overlapping home ranges give a design clear signals and shared space.",
- "structures": [
-  {
-   "part": "ears raised or lowered",
-   "holds": "One signal with two states.",
-   "use": "An online or away mark, a do-not-disturb toggle, a read or unread message state."
-  },
-  {
-   "part": "a third of its activity spent foraging",
-   "holds": "One part of a whole.",
-   "use": "A day split into rest, foraging and running, screen time in segments, a weekly time budget."
-  },
-  {
-   "part": "overlapping home ranges",
-   "holds": "Ranges that overlap without fixed borders.",
-   "use": "Shared calendars as overlapping bands, team working hours that overlap, coverage areas on a map."
-  }
- ],
- "look": "Grizzled golden-brown fur on green grass with orange autumn leaves, in low warm sunlight with long dark shadows and one white tail as the bright point.",
- "colours": [
-  {
-   "hex": "#735921",
-   "share": "15%"
-  },
-  {
-   "hex": "#7D722B",
-   "share": "13%"
-  },
-  {
-   "hex": "#5A4014",
-   "share": "13%"
-  },
-  {
-   "hex": "#CC9661",
-   "share": "12%"
-  },
-  {
-   "hex": "#998E43",
-   "share": "11%"
-  },
-  {
-   "hex": "#A5733E",
-   "share": "11%"
-  },
-  {
-   "hex": "#3D290C",
-   "share": "9%"
-  },
-  {
-   "hex": "#181104",
-   "share": "9%"
-  },
-  {
-   "hex": "#E5B88D",
-   "share": "6%"
-  }
- ],
- "motion": "It runs at 70 km/h to outrun predators, so screens can rest, then answer a tap with a quick, direct move.",
- "fits": [
-  "fitness and running apps",
-  "night-time and sleep apps",
-  "outdoor and wildlife guides"
- ],
- "careful": "Brown fur on brown and green ground has low contrast, so important marks need a light accent like the white tail.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:European_hare_(_Lepus_europaeus).jpg",
-  "author": "Nagusb",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "European hare"
+"name":"European hare",
+"kind":"animal",
+"habitat":"Fields",
+"line":"Raised or lowered ears, a day split by foraging and overlapping home ranges give a design clear signals and shared space.",
+"structures":[{"part":"ears raised or lowered","holds":"One signal with two states.","use":"An online or away mark, a do-not-disturb toggle, a read or unread message state."},{"part":"a third of its activity spent foraging","holds":"One part of a whole.","use":"A day split into rest, foraging and running, screen time in segments, a weekly time budget."},{"part":"overlapping home ranges","holds":"Ranges that overlap without fixed borders.","use":"Shared calendars as overlapping bands, team working hours that overlap, coverage areas on a map."}],
+"look":"Grizzled golden-brown fur on green grass with orange autumn leaves, in low warm sunlight with long dark shadows and one white tail as the bright point.",
+"colours":["#735921 15%","#7D722B 13%","#5A4014 13%","#CC9661 12%","#998E43 11%","#A5733E 11%","#3D290C 9%","#181104 9%","#E5B88D 6%"],
+"motion":"It runs at 70 km/h to outrun predators, so screens can rest, then answer a tap with a quick, direct move.",
+"fits":["fitness and running apps","night-time and sleep apps","outdoor and wildlife guides"],
+"careful":"Brown fur on brown and green ground has low contrast, so important marks need a light accent like the white tail.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:European_hare_(_Lepus_europaeus).jpg","author":"Nagusb","licence":"CC BY-SA 4.0"},
+"wikipedia":"European hare"
 }

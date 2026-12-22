@@ -1,79 +1,14 @@
 {
- "name": "Portuguese man o' war",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "One animal that is a colony of many parts, a float that sails by the wind, and groups that drift in the hundreds.",
- "structures": [
-  {
-   "part": "a colony of zooids with specialised jobs",
-   "holds": "Many different parts, each with a role, working as one.",
-   "use": "A status page where each tile has its own job, one score built from specialist modules, a team view where each member covers a function."
-  },
-  {
-   "part": "a sail that is left or right handed",
-   "holds": "One binary choice that sets the direction of travel.",
-   "use": "A left or right handed layout mode, a toggle that mirrors the interface, a direction switch."
-  },
-  {
-   "part": "groups of up to 1,000 drifting together",
-   "holds": "A large crowd of equal members moving as one.",
-   "use": "A cluster map of live visitors, a swarm of dots for active users, a group count bubble that grows."
-  }
- ],
- "look": "Clear glass float with a violet tip and blue-teal tentacles on a bare white ground, bright, cold and clinical.",
- "colours": [
-  {
-   "hex": "#FDFEFD",
-   "share": "39%"
-  },
-  {
-   "hex": "#CACEC7",
-   "share": "18%"
-  },
-  {
-   "hex": "#EEF3EC",
-   "share": "12%"
-  },
-  {
-   "hex": "#B4BDB6",
-   "share": "12%"
-  },
-  {
-   "hex": "#DDE3DD",
-   "share": "8%"
-  },
-  {
-   "hex": "#96A9A6",
-   "share": "4%"
-  },
-  {
-   "hex": "#568191",
-   "share": "3%"
-  },
-  {
-   "hex": "#214F5B",
-   "share": "2%"
-  },
-  {
-   "hex": "#091519",
-   "share": "1%"
-  },
-  {
-   "hex": "#57CAE7",
-   "share": "1%"
-  }
- ],
- "motion": "The wind pushes the sail and it drifts with it, so motion can follow input and drift rather than steer.",
- "fits": [
-  "system status pages",
-  "real-time crowd maps",
-  "multi-module platforms"
- ],
- "careful": "The sting can kill fish and in some cases people, and blue and violet on white reads as a warning with thin lines that tangle.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg",
-  "author": "Islands in the Sea 2002, NOAA/OER",
-  "licence": "Public domain"
- },
- "wikipedia": "Portuguese man o' war"
+"name":"Portuguese man o' war",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"One animal that is a colony of many parts, a float that sails by the wind, and groups that drift in the hundreds.",
+"structures":[{"part":"a colony of zooids with specialised jobs","holds":"Many different parts, each with a role, working as one.","use":"A status page where each tile has its own job, one score built from specialist modules, a team view where each member covers a function."},{"part":"a sail that is left or right handed","holds":"One binary choice that sets the direction of travel.","use":"A left or right handed layout mode, a toggle that mirrors the interface, a direction switch."},{"part":"groups of up to 1,000 drifting together","holds":"A large crowd of equal members moving as one.","use":"A cluster map of live visitors, a swarm of dots for active users, a group count bubble that grows."}],
+"look":"Clear glass float with a violet tip and blue-teal tentacles on a bare white ground, bright, cold and clinical.",
+"colours":["#FDFEFD 39%","#CACEC7 18%","#EEF3EC 12%","#B4BDB6 12%","#DDE3DD 8%","#96A9A6 4%","#568191 3%","#214F5B 2%","#091519 1%","#57CAE7 1%"],
+"motion":"The wind pushes the sail and it drifts with it, so motion can follow input and drift rather than steer.",
+"fits":["system status pages","real-time crowd maps","multi-module platforms"],
+"careful":"The sting can kill fish and in some cases people, and blue and violet on white reads as a warning with thin lines that tangle.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg","author":"Islands in the Sea 2002, NOAA/OER","licence":"Public domain"},
+"wikipedia":"Portuguese man o' war"
 }

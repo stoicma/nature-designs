@@ -1,75 +1,14 @@
 {
- "name": "Peacock butterfly",
- "kind": "animal",
- "habitat": "Fields",
- "line": "Eyespots on rust red wings work as an anti-predator mark, and the dark underside hides the insect like a dead leaf.",
- "structures": [
-  {
-   "part": "eyespots on the wingtips",
-   "holds": "One loud mark that pulls the eye to a single spot on a calm base.",
-   "use": "A single call to action on a quiet page, an alert badge on a card, a highlighted error field in a form."
-  },
-  {
-   "part": "a dull underside that mimics a dead leaf",
-   "holds": "Two faces of one object, one shown and one hidden, with a switch between them.",
-   "use": "A card that flips from a quiet front to a loud back, a light and dark mode pair, a privacy screen that hides content until opened."
-  },
-  {
-   "part": "one generation after winter and a second near the end of July",
-   "holds": "A cycle with fixed dates that repeats each year.",
-   "use": "A seasonal planner, a habit tracker with a yearly rhythm, a subscription renewal calendar."
-  }
- ],
- "look": "Rust red wings with black, violet and cream eyespots, set against white blossom and a soft, blurred brown background in warm, even light.",
- "colours": [
-  {
-   "hex": "#483E32",
-   "share": "57%"
-  },
-  {
-   "hex": "#69594A",
-   "share": "15%"
-  },
-  {
-   "hex": "#3B2D23",
-   "share": "10%"
-  },
-  {
-   "hex": "#BC3313",
-   "share": "5%"
-  },
-  {
-   "hex": "#1B100F",
-   "share": "3%"
-  },
-  {
-   "hex": "#EBE9E8",
-   "share": "3%"
-  },
-  {
-   "hex": "#857C7F",
-   "share": "3%"
-  },
-  {
-   "hex": "#BCB2B0",
-   "share": "2%"
-  },
-  {
-   "hex": "#C67C6C",
-   "share": "1%"
-  }
- ],
- "motion": "It winters over and appears early in spring, and males chase passing objects from a perch, so motion in an interface can wait still and then dart fast to one target.",
- "fits": [
-  "seasonal and event calendars",
-  "alert and notification design",
-  "nature and garden apps"
- ],
- "careful": "Four bright eyes on a screen can look like a stare or a warning, so keep the eyespots to one accent and let the rest stay calm.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg",
-  "author": "Charles J. Sharp",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Aglais io"
+"name":"Peacock butterfly",
+"kind":"animal",
+"habitat":"Fields",
+"line":"Eyespots on rust red wings work as an anti-predator mark, and the dark underside hides the insect like a dead leaf.",
+"structures":[{"part":"eyespots on the wingtips","holds":"One loud mark that pulls the eye to a single spot on a calm base.","use":"A single call to action on a quiet page, an alert badge on a card, a highlighted error field in a form."},{"part":"a dull underside that mimics a dead leaf","holds":"Two faces of one object, one shown and one hidden, with a switch between them.","use":"A card that flips from a quiet front to a loud back, a light and dark mode pair, a privacy screen that hides content until opened."},{"part":"one generation after winter and a second near the end of July","holds":"A cycle with fixed dates that repeats each year.","use":"A seasonal planner, a habit tracker with a yearly rhythm, a subscription renewal calendar."}],
+"look":"Rust red wings with black, violet and cream eyespots, set against white blossom and a soft, blurred brown background in warm, even light.",
+"colours":["#483E32 57%","#69594A 15%","#3B2D23 10%","#BC3313 5%","#1B100F 3%","#EBE9E8 3%","#857C7F 3%","#BCB2B0 2%","#C67C6C 1%"],
+"motion":"It winters over and appears early in spring, and males chase passing objects from a perch, so motion in an interface can wait still and then dart fast to one target.",
+"fits":["seasonal and event calendars","alert and notification design","nature and garden apps"],
+"careful":"Four bright eyes on a screen can look like a stare or a warning, so keep the eyespots to one accent and let the rest stay calm.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg","author":"Charles J. Sharp","licence":"CC BY-SA 3.0"},
+"wikipedia":"Aglais io"
 }

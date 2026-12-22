@@ -8,7 +8,7 @@
   "repository": "https://github.com/stoicma/nature-designs",
   "license": "MIT",
   "keywords": ["design", "design direction", "ui", "web design", "app design", "inspiration", "layout", "colour palette", "nature"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/stoicma/nature-designs#readme",
   "supportUrl": "https://github.com/stoicma/nature-designs/issues",
   "privacyPolicyUrl": "https://github.com/stoicma/nature-designs/blob/main/PRIVACY.md"

@@ -1,75 +1,14 @@
 {
- "name": "Veiled lady",
- "kind": "fungus",
- "habitat": "Jungle",
- "line": "A white lace skirt of linked cells that drops from a small cap, after the whole fungus bursts out of an egg.",
- "structures": [
-  {
-   "part": "net-like skirt",
-   "holds": "Many linked cells of varied shape.",
-   "use": "A mesh of connected topics, a honeycomb-style grid of tags, a lace overlay for a locked state."
-  },
-  {
-   "part": "rapid emergence from the egg",
-   "holds": "One thing that goes from sealed to open in one step.",
-   "use": "A loading card that unfolds, an unboxing reveal, a menu that drops down in one move."
-  },
-  {
-   "part": "slime that draws in flies",
-   "holds": "A flow from one source to many carriers that spread it.",
-   "use": "A referral flow, a share chain, a spread map."
-  }
- ],
- "look": "A pure white lace skirt under a brown-green cap on dark brown leaf litter with green leaves at the right, in dim, flat forest light.",
- "colours": [
-  {
-   "hex": "#160D10",
-   "share": "24%"
-  },
-  {
-   "hex": "#2A1D1C",
-   "share": "20%"
-  },
-  {
-   "hex": "#3F302A",
-   "share": "15%"
-  },
-  {
-   "hex": "#57483B",
-   "share": "12%"
-  },
-  {
-   "hex": "#736557",
-   "share": "9%"
-  },
-  {
-   "hex": "#8D8976",
-   "share": "8%"
-  },
-  {
-   "hex": "#AAB4A6",
-   "share": "5%"
-  },
-  {
-   "hex": "#C9D9D3",
-   "share": "3%"
-  },
-  {
-   "hex": "#466A3B",
-   "share": "3%"
-  }
- ],
- "motion": "The fruit body emerges rapidly from its egg, so animation can be one quick burst after a long wait underground.",
- "fits": [
-  "wedding and bridal sites",
-  "food and mushroom guides",
-  "privacy and security apps"
- ],
- "careful": "The delicate lace invites a bridal look, but the cap's foul-smelling slime can read as unpleasant, so show the lace and keep the cap small.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Phallus_indusiatus_02.JPG",
-  "author": "Vinayaraj",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Phallus indusiatus"
+"name":"Veiled lady",
+"kind":"fungus",
+"habitat":"Jungle",
+"line":"A white lace skirt of linked cells that drops from a small cap, after the whole fungus bursts out of an egg.",
+"structures":[{"part":"net-like skirt","holds":"Many linked cells of varied shape.","use":"A mesh of connected topics, a honeycomb-style grid of tags, a lace overlay for a locked state."},{"part":"rapid emergence from the egg","holds":"One thing that goes from sealed to open in one step.","use":"A loading card that unfolds, an unboxing reveal, a menu that drops down in one move."},{"part":"slime that draws in flies","holds":"A flow from one source to many carriers that spread it.","use":"A referral flow, a share chain, a spread map."}],
+"look":"A pure white lace skirt under a brown-green cap on dark brown leaf litter with green leaves at the right, in dim, flat forest light.",
+"colours":["#160D10 24%","#2A1D1C 20%","#3F302A 15%","#57483B 12%","#736557 9%","#8D8976 8%","#AAB4A6 5%","#C9D9D3 3%","#466A3B 3%"],
+"motion":"The fruit body emerges rapidly from its egg, so animation can be one quick burst after a long wait underground.",
+"fits":["wedding and bridal sites","food and mushroom guides","privacy and security apps"],
+"careful":"The delicate lace invites a bridal look, but the cap's foul-smelling slime can read as unpleasant, so show the lace and keep the cap small.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Phallus_indusiatus_02.JPG","author":"Vinayaraj","licence":"CC BY-SA 3.0"},
+"wikipedia":"Phallus indusiatus"
 }

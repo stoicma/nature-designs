@@ -1,75 +1,14 @@
 {
- "name": "Axolotl",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A body that regrows what it loses, stays in its youthful form as an adult, and survives as a few wild individuals.",
- "structures": [
-  {
-   "part": "regrowing limbs, gills, eyes and brain",
-   "holds": "A state that returns to its baseline after damage.",
-   "use": "An undo and restore flow, a health meter that refills, a backup that rebuilds a lost item."
-  },
-  {
-   "part": "staying in the larval form as an adult",
-   "holds": "A stage that is held on purpose.",
-   "use": "A free tier that stays free, a beta label that stays on, a profile that remains in draft."
-  },
-  {
-   "part": "few wild adults, many in captivity",
-   "holds": "A small scarce count against a larger one.",
-   "use": "A rarity counter, limited edition stock, remaining seats at an event."
-  }
- ],
- "look": "Olive-green and brown speckled body with dark feathery gills on pale gravel, soft murky green light, dim.",
- "colours": [
-  {
-   "hex": "#080F03",
-   "share": "18%"
-  },
-  {
-   "hex": "#162306",
-   "share": "18%"
-  },
-  {
-   "hex": "#25370F",
-   "share": "16%"
-  },
-  {
-   "hex": "#3E4C26",
-   "share": "10%"
-  },
-  {
-   "hex": "#C3CBBC",
-   "share": "9%"
-  },
-  {
-   "hex": "#5B6F3F",
-   "share": "9%"
-  },
-  {
-   "hex": "#788D5C",
-   "share": "8%"
-  },
-  {
-   "hex": "#97AF8B",
-   "share": "7%"
-  },
-  {
-   "hex": "#295A17",
-   "share": "4%"
-  }
- ],
- "motion": "It regrows lost parts, so a lost element can rebuild itself in place, slowly, instead of snapping back.",
- "fits": [
-  "backup and restore tools",
-  "scarcity and stock views",
-  "education and science apps"
- ],
- "careful": "The smiling face is a famous pet and meme figure, so it reads as a pet shop or children's brand, and the olive is dull.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
-  "author": "LoKiLeCh",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Axolotl"
+"name":"Axolotl",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A body that regrows what it loses, stays in its youthful form as an adult, and survives as a few wild individuals.",
+"structures":[{"part":"regrowing limbs, gills, eyes and brain","holds":"A state that returns to its baseline after damage.","use":"An undo and restore flow, a health meter that refills, a backup that rebuilds a lost item."},{"part":"staying in the larval form as an adult","holds":"A stage that is held on purpose.","use":"A free tier that stays free, a beta label that stays on, a profile that remains in draft."},{"part":"few wild adults, many in captivity","holds":"A small scarce count against a larger one.","use":"A rarity counter, limited edition stock, remaining seats at an event."}],
+"look":"Olive-green and brown speckled body with dark feathery gills on pale gravel, soft murky green light, dim.",
+"colours":["#080F03 18%","#162306 18%","#25370F 16%","#3E4C26 10%","#C3CBBC 9%","#5B6F3F 9%","#788D5C 8%","#97AF8B 7%","#295A17 4%"],
+"motion":"It regrows lost parts, so a lost element can rebuild itself in place, slowly, instead of snapping back.",
+"fits":["backup and restore tools","scarcity and stock views","education and science apps"],
+"careful":"The smiling face is a famous pet and meme figure, so it reads as a pet shop or children's brand, and the olive is dull.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg","author":"LoKiLeCh","licence":"CC BY-SA 3.0"},
+"wikipedia":"Axolotl"
 }

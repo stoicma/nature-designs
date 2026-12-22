@@ -1,67 +1,14 @@
 {
- "name": "Atoll",
- "kind": "place",
- "habitat": "Places",
- "line": "A ring with a calm centre, and a clear edge between pale shallow water and deep ocean.",
- "structures": [
-  {
-   "part": "a coral rim around a lagoon",
-   "holds": "One centre surrounded by a ring of items.",
-   "use": "A dashboard with one main number in the middle and its parts on the ring, a launch screen with options around one action, a team clock."
-  },
-  {
-   "part": "islets spaced along the rim",
-   "holds": "A few separate points set on a loop.",
-   "use": "A week or a year as a ring with marks on key days, a route of stops on a loop, a rota of people around a table."
-  },
-  {
-   "part": "an island that sinks while the reef grows up",
-   "holds": "Two lines moving in opposite directions over time.",
-   "use": "Debt falling while savings rise, a battery draining against charging, a backlog shrinking as shipped work grows."
-  }
- ],
- "look": "Pale turquoise lagoon and shallows inside a ring, on deep navy ocean with small dark green islets and white clouds, in bright overhead light.",
- "colours": [
-  {
-   "hex": "#4F6C92",
-   "share": "41%"
-  },
-  {
-   "hex": "#293F68",
-   "share": "18%"
-  },
-  {
-   "hex": "#344E78",
-   "share": "14%"
-  },
-  {
-   "hex": "#6D8B9F",
-   "share": "9%"
-  },
-  {
-   "hex": "#92B3B2",
-   "share": "7%"
-  },
-  {
-   "hex": "#859DA7",
-   "share": "7%"
-  },
-  {
-   "hex": "#AEC4BC",
-   "share": "4%"
-  }
- ],
- "motion": "The ring lasts only while coral growth keeps pace with sea level, so change is very slow and screens can build up gradually with no sudden moves.",
- "fits": [
-  "time ring and focus apps",
-  "island and travel guides",
-  "savings goal trackers"
- ],
- "careful": "A ring with an empty middle wastes the centre of a small screen unless the centre carries the key number.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Tetiaroa_from_sky.JPG",
-  "author": "Supertoff",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Atoll"
+"name":"Atoll",
+"kind":"place",
+"habitat":"Places",
+"line":"A ring with a calm centre, and a clear edge between pale shallow water and deep ocean.",
+"structures":[{"part":"a coral rim around a lagoon","holds":"One centre surrounded by a ring of items.","use":"A dashboard with one main number in the middle and its parts on the ring, a launch screen with options around one action, a team clock."},{"part":"islets spaced along the rim","holds":"A few separate points set on a loop.","use":"A week or a year as a ring with marks on key days, a route of stops on a loop, a rota of people around a table."},{"part":"an island that sinks while the reef grows up","holds":"Two lines moving in opposite directions over time.","use":"Debt falling while savings rise, a battery draining against charging, a backlog shrinking as shipped work grows."}],
+"look":"Pale turquoise lagoon and shallows inside a ring, on deep navy ocean with small dark green islets and white clouds, in bright overhead light.",
+"colours":["#4F6C92 41%","#293F68 18%","#344E78 14%","#6D8B9F 9%","#92B3B2 7%","#859DA7 7%","#AEC4BC 4%"],
+"motion":"The ring lasts only while coral growth keeps pace with sea level, so change is very slow and screens can build up gradually with no sudden moves.",
+"fits":["time ring and focus apps","island and travel guides","savings goal trackers"],
+"careful":"A ring with an empty middle wastes the centre of a small screen unless the centre carries the key number.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Tetiaroa_from_sky.JPG","author":"Supertoff","licence":"CC BY-SA 3.0"},
+"wikipedia":"Atoll"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Neptune grass",
- "kind": "plant",
- "habitat": "Underwater",
- "line": "A meadow of ribbon leaves, grown in layers of old and new, that stores carbon far beyond its size.",
- "structures": [
-  {
-   "part": "bushes with oldest leaves outside",
-   "holds": "Items ordered by age from the edge to the centre.",
-   "use": "A radial list with the newest in the middle, a stack of notifications ordered by age, versions arranged from old to new."
-  },
-  {
-   "part": "terraces of rhizomes, roots and sediment",
-   "holds": "Layers that build up over time, one on top of the other.",
-   "use": "A history of deposits as strata, an archive by year, contributions that stack up."
-  },
-  {
-   "part": "15 times more carbon than the Amazon",
-   "holds": "One value set against a baseline.",
-   "use": "Your impact against the average, a comparison bar with a benchmark line, a savings rate against a target."
-  }
- ],
- "look": "Bright green leaves with golden tips over clear blue water, lit from above, bright and fresh.",
- "colours": [
-  {
-   "hex": "#50A4F6",
-   "share": "15%"
-  },
-  {
-   "hex": "#72B6FA",
-   "share": "12%"
-  },
-  {
-   "hex": "#8DCEF8",
-   "share": "11%"
-  },
-  {
-   "hex": "#24311A",
-   "share": "11%"
-  },
-  {
-   "hex": "#3E4C25",
-   "share": "11%"
-  },
-  {
-   "hex": "#5B682F",
-   "share": "10%"
-  },
-  {
-   "hex": "#141A1B",
-   "share": "9%"
-  },
-  {
-   "hex": "#7E8835",
-   "share": "8%"
-  },
-  {
-   "hex": "#758781",
-   "share": "7%"
-  },
-  {
-   "hex": "#ADAD65",
-   "share": "5%"
-  }
- ],
- "motion": "It loses its outer leaves in autumn and grows new ones in winter, so screens can refresh by season, with old items fading out and new ones rising from the centre.",
- "fits": [
-  "sustainability and impact trackers",
-  "archive and history views",
-  "nature and outdoor apps"
- ],
- "careful": "Green leaves on blue water is the standard eco brand look, so it can read as greenwashing on a product with no environmental claim.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_(L).jpg",
-  "author": "Frédéric Ducarme",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Posidonia oceanica"
+"name":"Neptune grass",
+"kind":"plant",
+"habitat":"Underwater",
+"line":"A meadow of ribbon leaves, grown in layers of old and new, that stores carbon far beyond its size.",
+"structures":[{"part":"bushes with oldest leaves outside","holds":"Items ordered by age from the edge to the centre.","use":"A radial list with the newest in the middle, a stack of notifications ordered by age, versions arranged from old to new."},{"part":"terraces of rhizomes, roots and sediment","holds":"Layers that build up over time, one on top of the other.","use":"A history of deposits as strata, an archive by year, contributions that stack up."},{"part":"15 times more carbon than the Amazon","holds":"One value set against a baseline.","use":"Your impact against the average, a comparison bar with a benchmark line, a savings rate against a target."}],
+"look":"Bright green leaves with golden tips over clear blue water, lit from above, bright and fresh.",
+"colours":["#50A4F6 15%","#72B6FA 12%","#8DCEF8 11%","#24311A 11%","#3E4C25 11%","#5B682F 10%","#141A1B 9%","#7E8835 8%","#758781 7%","#ADAD65 5%"],
+"motion":"It loses its outer leaves in autumn and grows new ones in winter, so screens can refresh by season, with old items fading out and new ones rising from the centre.",
+"fits":["sustainability and impact trackers","archive and history views","nature and outdoor apps"],
+"careful":"Green leaves on blue water is the standard eco brand look, so it can read as greenwashing on a product with no environmental claim.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_(L).jpg","author":"Frédéric Ducarme","licence":"CC BY-SA 4.0"},
+"wikipedia":"Posidonia oceanica"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Orchid mantis",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "A hunter that looks like a flower, with petal shaped legs and a swaying walk, draws in its prey by blending into the bloom.",
- "structures": [
-  {
-   "part": "walking legs shaped like petals",
-   "holds": "One thing made to look like another, with the same shape and colour.",
-   "use": "A button styled from the shapes of the card it sits on, a tooltip that matches its host card, a hero image with controls built into it."
-  },
-  {
-   "part": "colour that changes between pink and brown to fit the background",
-   "holds": "A value that adjusts to match its surroundings.",
-   "use": "A theme that picks up the colour of a photo, a card tint that follows its content, an adaptive dark mode."
-  },
-  {
-   "part": "a small black spot on the abdomen that looks like a fly",
-   "holds": "One small bait mark that draws attention to a point.",
-   "use": "A pulsing dot that leads to a button, a badge that draws a click, a hotspot on an image."
-  }
- ],
- "look": "A cream and pale green body with soft translucent limbs on a pink petal streaked with purple, against a glowing yellow-green blur.",
- "colours": [
-  {
-   "hex": "#8A9E04",
-   "share": "25%"
-  },
-  {
-   "hex": "#A6AD0C",
-   "share": "22%"
-  },
-  {
-   "hex": "#BCBF30",
-   "share": "17%"
-  },
-  {
-   "hex": "#718C02",
-   "share": "11%"
-  },
-  {
-   "hex": "#D5DEC4",
-   "share": "6%"
-  },
-  {
-   "hex": "#B1B17E",
-   "share": "6%"
-  },
-  {
-   "hex": "#91884A",
-   "share": "5%"
-  },
-  {
-   "hex": "#CEBBC8",
-   "share": "3%"
-  },
-  {
-   "hex": "#5C5A0D",
-   "share": "3%"
-  },
-  {
-   "hex": "#AE7F98",
-   "share": "2%"
-  }
- ],
- "motion": "It sways from side to side like a branch in the wind and then grabs prey with sudden speed, so motion in an interface can be gentle, steady rocking that ends in one quick snap.",
- "fits": [
-  "nature and macro photography sites",
-  "product launches with a reveal",
-  "beauty and floral brands"
- ],
- "careful": "Hiding an action inside a pretty shape tricks users, so keep controls clearly marked and use the blending only for decoration.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg",
-  "author": "Luc Viatour",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Hymenopus coronatus"
+"name":"Orchid mantis",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"A hunter that looks like a flower, with petal shaped legs and a swaying walk, draws in its prey by blending into the bloom.",
+"structures":[{"part":"walking legs shaped like petals","holds":"One thing made to look like another, with the same shape and colour.","use":"A button styled from the shapes of the card it sits on, a tooltip that matches its host card, a hero image with controls built into it."},{"part":"colour that changes between pink and brown to fit the background","holds":"A value that adjusts to match its surroundings.","use":"A theme that picks up the colour of a photo, a card tint that follows its content, an adaptive dark mode."},{"part":"a small black spot on the abdomen that looks like a fly","holds":"One small bait mark that draws attention to a point.","use":"A pulsing dot that leads to a button, a badge that draws a click, a hotspot on an image."}],
+"look":"A cream and pale green body with soft translucent limbs on a pink petal streaked with purple, against a glowing yellow-green blur.",
+"colours":["#8A9E04 25%","#A6AD0C 22%","#BCBF30 17%","#718C02 11%","#D5DEC4 6%","#B1B17E 6%","#91884A 5%","#CEBBC8 3%","#5C5A0D 3%","#AE7F98 2%"],
+"motion":"It sways from side to side like a branch in the wind and then grabs prey with sudden speed, so motion in an interface can be gentle, steady rocking that ends in one quick snap.",
+"fits":["nature and macro photography sites","product launches with a reveal","beauty and floral brands"],
+"careful":"Hiding an action inside a pretty shape tricks users, so keep controls clearly marked and use the blending only for decoration.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg","author":"Luc Viatour","licence":"CC BY-SA 3.0"},
+"wikipedia":"Hymenopus coronatus"
 }

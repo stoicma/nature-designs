@@ -1,79 +1,14 @@
 {
- "name": "Japanese maple",
- "kind": "plant",
- "habitat": "Forest",
- "line": "A leaf fans out from one point into five, seven or nine pointed lobes, and seedlings of one tree differ in leaf size, shape and colour.",
- "structures": [
-  {
-   "part": "palmate lobes of five, seven or nine",
-   "holds": "Equal parts that spread from one centre point.",
-   "use": "A radial menu with up to nine options, a score split into sub-scores around one total, a hub page with spokes."
-  },
-  {
-   "part": "three subspecies that change with altitude",
-   "holds": "A range where leaf and seed size change along one scale, here height above sea level.",
-   "use": "A size guide that changes by tier, a pricing ladder with steps, a plan comparison along one scale."
-  },
-  {
-   "part": "several trunks that join close to the ground under a dome canopy",
-   "holds": "A tree with several branches from one root and a rounded crown.",
-   "use": "A file tree with several branches from one root, a topic map under one home page, a team structure with several leads."
-  }
- ],
- "look": "Fresh light green leaves with sharp toothed edges and pale green seed pairs, layered over each other in soft, dappled daylight with a dark green blur behind.",
- "colours": [
-  {
-   "hex": "#749E66",
-   "share": "20%"
-  },
-  {
-   "hex": "#608F4A",
-   "share": "17%"
-  },
-  {
-   "hex": "#8BB17A",
-   "share": "15%"
-  },
-  {
-   "hex": "#4F7C2F",
-   "share": "12%"
-  },
-  {
-   "hex": "#355A1E",
-   "share": "8%"
-  },
-  {
-   "hex": "#55673E",
-   "share": "7%"
-  },
-  {
-   "hex": "#71A243",
-   "share": "6%"
-  },
-  {
-   "hex": "#6A7C59",
-   "share": "6%"
-  },
-  {
-   "hex": "#B3CE8E",
-   "share": "5%"
-  },
-  {
-   "hex": "#263F17",
-   "share": "5%"
-  }
- ],
- "motion": "It is deciduous and its form can range from upright to weeping, so motion in an interface can follow the seasons, with slow colour change and a soft, hanging sway.",
- "fits": [
-  "calm journaling and tea brands",
-  "seasonal and travel sites",
-  "radial menu and hub designs"
- ],
- "careful": "Leaf shapes can drift into autumn cliche and sharp lobes blur at small sizes, so keep icons to five lobes and use one calm colour.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Acer_palmatum0.jpg",
-  "author": "Kurt Stüber [1]",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Acer palmatum"
+"name":"Japanese maple",
+"kind":"plant",
+"habitat":"Forest",
+"line":"A leaf fans out from one point into five, seven or nine pointed lobes, and seedlings of one tree differ in leaf size, shape and colour.",
+"structures":[{"part":"palmate lobes of five, seven or nine","holds":"Equal parts that spread from one centre point.","use":"A radial menu with up to nine options, a score split into sub-scores around one total, a hub page with spokes."},{"part":"three subspecies that change with altitude","holds":"A range where leaf and seed size change along one scale, here height above sea level.","use":"A size guide that changes by tier, a pricing ladder with steps, a plan comparison along one scale."},{"part":"several trunks that join close to the ground under a dome canopy","holds":"A tree with several branches from one root and a rounded crown.","use":"A file tree with several branches from one root, a topic map under one home page, a team structure with several leads."}],
+"look":"Fresh light green leaves with sharp toothed edges and pale green seed pairs, layered over each other in soft, dappled daylight with a dark green blur behind.",
+"colours":["#749E66 20%","#608F4A 17%","#8BB17A 15%","#4F7C2F 12%","#355A1E 8%","#55673E 7%","#71A243 6%","#6A7C59 6%","#B3CE8E 5%","#263F17 5%"],
+"motion":"It is deciduous and its form can range from upright to weeping, so motion in an interface can follow the seasons, with slow colour change and a soft, hanging sway.",
+"fits":["calm journaling and tea brands","seasonal and travel sites","radial menu and hub designs"],
+"careful":"Leaf shapes can drift into autumn cliche and sharp lobes blur at small sizes, so keep icons to five lobes and use one calm colour.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Acer_palmatum0.jpg","author":"Kurt Stüber [1]","licence":"CC BY-SA 3.0"},
+"wikipedia":"Acer palmatum"
 }

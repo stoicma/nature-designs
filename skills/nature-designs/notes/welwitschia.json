@@ -1,75 +1,14 @@
 {
- "name": "Welwitschia",
- "kind": "plant",
- "habitat": "Savannah",
- "line": "A plant with only two leaves that grow for thousands of years, a very long single line of growth.",
- "structures": [
-  {
-   "part": "two leaves that grow all life long",
-   "holds": "A line that keeps growing from one end.",
-   "use": "A very long timeline that extends, a scroll-length progress bar, a streak line that keeps growing."
-  },
-  {
-   "part": "a woody crown that holds the whole plant",
-   "holds": "One base that carries everything above it.",
-   "use": "A base account under many sub-pages, a hub that holds all devices, a summary root."
-  },
-  {
-   "part": "a life of thousands of years",
-   "holds": "An age scale far beyond a normal range.",
-   "use": "A long-term chart with decades on one axis, an archive age counter, a legacy plan."
-  }
- ],
- "look": "Green ribbon leaves with grey and brown tangled edges on pale yellow sand under a clear blue sky, hot, bright light.",
- "colours": [
-  {
-   "hex": "#D3AC6F",
-   "share": "22%"
-  },
-  {
-   "hex": "#ABC0D5",
-   "share": "18%"
-  },
-  {
-   "hex": "#89B0D7",
-   "share": "16%"
-  },
-  {
-   "hex": "#DFBB83",
-   "share": "15%"
-  },
-  {
-   "hex": "#B39A5A",
-   "share": "10%"
-  },
-  {
-   "hex": "#947C4F",
-   "share": "6%"
-  },
-  {
-   "hex": "#18150E",
-   "share": "5%"
-  },
-  {
-   "hex": "#6C5939",
-   "share": "5%"
-  },
-  {
-   "hex": "#413420",
-   "share": "4%"
-  }
- ],
- "motion": "Leaves grow continuously over a very long life, so use very slow constant growth, with no sudden changes.",
- "fits": [
-  "long-term savings tools",
-  "archives and records",
-  "habit and streak apps"
- ],
- "careful": "Torn tangled leaves can look broken or messy, so use the growth line and drop the damaged edges.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Welwitschia_mirabilis(2).jpg",
-  "author": "Thomas Schoch",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Welwitschia"
+"name":"Welwitschia",
+"kind":"plant",
+"habitat":"Savannah",
+"line":"A plant with only two leaves that grow for thousands of years, a very long single line of growth.",
+"structures":[{"part":"two leaves that grow all life long","holds":"A line that keeps growing from one end.","use":"A very long timeline that extends, a scroll-length progress bar, a streak line that keeps growing."},{"part":"a woody crown that holds the whole plant","holds":"One base that carries everything above it.","use":"A base account under many sub-pages, a hub that holds all devices, a summary root."},{"part":"a life of thousands of years","holds":"An age scale far beyond a normal range.","use":"A long-term chart with decades on one axis, an archive age counter, a legacy plan."}],
+"look":"Green ribbon leaves with grey and brown tangled edges on pale yellow sand under a clear blue sky, hot, bright light.",
+"colours":["#D3AC6F 22%","#ABC0D5 18%","#89B0D7 16%","#DFBB83 15%","#B39A5A 10%","#947C4F 6%","#18150E 5%","#6C5939 5%","#413420 4%"],
+"motion":"Leaves grow continuously over a very long life, so use very slow constant growth, with no sudden changes.",
+"fits":["long-term savings tools","archives and records","habit and streak apps"],
+"careful":"Torn tangled leaves can look broken or messy, so use the growth line and drop the damaged edges.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Welwitschia_mirabilis(2).jpg","author":"Thomas Schoch","licence":"CC BY-SA 3.0"},
+"wikipedia":"Welwitschia"
 }

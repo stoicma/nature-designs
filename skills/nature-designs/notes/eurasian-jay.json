@@ -1,71 +1,14 @@
 {
- "name": "Eurasian jay",
- "kind": "animal",
- "habitat": "Forest",
- "line": "One blue wing panel on a pink-brown body shows how a single accent can lead a muted palette.",
- "structures": [
-  {
-   "part": "one blue panel on a pinkish brown body",
-   "holds": "One accent against a muted baseline.",
-   "use": "A single highlighted metric on a quiet dashboard, one active tab among neutral ones, a key number in blue on a beige card."
-  },
-  {
-   "part": "acorns carried away and spread",
-   "holds": "One source sending items to many places.",
-   "use": "A flow from one source to many places, a map of shares, a referral network from one user."
-  },
-  {
-   "part": "fine black and white bars on the wing",
-   "holds": "Many fine equal bars in a row.",
-   "use": "A week of activity as fine bars, a sound level meter, a progress bar in segments."
-  }
- ],
- "look": "Soft pink-brown plumage with a bright blue wing patch and a black moustache stripe on a blurred olive-green ground, in gentle daylight.",
- "colours": [
-  {
-   "hex": "#656E42",
-   "share": "53%"
-  },
-  {
-   "hex": "#4B5842",
-   "share": "21%"
-  },
-  {
-   "hex": "#3A4639",
-   "share": "10%"
-  },
-  {
-   "hex": "#68605C",
-   "share": "6%"
-  },
-  {
-   "hex": "#8F8B86",
-   "share": "3%"
-  },
-  {
-   "hex": "#282722",
-   "share": "3%"
-  },
-  {
-   "hex": "#B2B2AF",
-   "share": "3%"
-  },
-  {
-   "hex": "#E9E1DD",
-   "share": "2%"
-  }
- ],
- "motion": "Each bird carries acorns away and spreads them over the years, so motion can be small repeated carries that go outward from one point.",
- "fits": [
-  "dashboards with one key metric",
-  "colour and design tools",
-  "bird and nature guides"
- ],
- "careful": "The blue panel is small by design, so spreading that colour over a large area loses the effect.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
-  "author": "Luc Viatour",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Eurasian jay"
+"name":"Eurasian jay",
+"kind":"animal",
+"habitat":"Forest",
+"line":"One blue wing panel on a pink-brown body shows how a single accent can lead a muted palette.",
+"structures":[{"part":"one blue panel on a pinkish brown body","holds":"One accent against a muted baseline.","use":"A single highlighted metric on a quiet dashboard, one active tab among neutral ones, a key number in blue on a beige card."},{"part":"acorns carried away and spread","holds":"One source sending items to many places.","use":"A flow from one source to many places, a map of shares, a referral network from one user."},{"part":"fine black and white bars on the wing","holds":"Many fine equal bars in a row.","use":"A week of activity as fine bars, a sound level meter, a progress bar in segments."}],
+"look":"Soft pink-brown plumage with a bright blue wing patch and a black moustache stripe on a blurred olive-green ground, in gentle daylight.",
+"colours":["#656E42 53%","#4B5842 21%","#3A4639 10%","#68605C 6%","#8F8B86 3%","#282722 3%","#B2B2AF 3%","#E9E1DD 2%"],
+"motion":"Each bird carries acorns away and spreads them over the years, so motion can be small repeated carries that go outward from one point.",
+"fits":["dashboards with one key metric","colour and design tools","bird and nature guides"],
+"careful":"The blue panel is small by design, so spreading that colour over a large area loses the effect.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg","author":"Luc Viatour","licence":"CC BY-SA 3.0"},
+"wikipedia":"Eurasian jay"
 }

@@ -1,75 +1,14 @@
 {
- "name": "Volcano",
- "kind": "place",
- "habitat": "Places",
- "line": "A round cone with a small steady pulse, where the island is only the upper third of a larger mountain.",
- "structures": [
-  {
-   "part": "an island that is the upper third of the volcano",
-   "holds": "One part of a whole, with the rest out of sight.",
-   "use": "A progress dial that shows one third done, a storage ring with the used share, a goal with its visible part above the line."
-  },
-  {
-   "part": "constant minor eruptions",
-   "holds": "A steady run of small events in time order.",
-   "use": "A heartbeat or ping log, a server status with small regular pulses, a notification count by minute."
-  },
-  {
-   "part": "the Lighthouse of the Mediterranean",
-   "holds": "One signal that is visible from far away.",
-   "use": "A status light on a home screen, a live dot on an app icon, a beacon for an on-call alert."
-  }
- ],
- "look": "A dark grey-green cone with a white village at its foot, on deep blue sea under a pale, hazy sky, in calm cool daylight.",
- "colours": [
-  {
-   "hex": "#D1E4F6",
-   "share": "22%"
-  },
-  {
-   "hex": "#566784",
-   "share": "15%"
-  },
-  {
-   "hex": "#285394",
-   "share": "12%"
-  },
-  {
-   "hex": "#3263A8",
-   "share": "11%"
-  },
-  {
-   "hex": "#B3D1F0",
-   "share": "11%"
-  },
-  {
-   "hex": "#707B8F",
-   "share": "9%"
-  },
-  {
-   "hex": "#4777B7",
-   "share": "9%"
-  },
-  {
-   "hex": "#94B6E2",
-   "share": "8%"
-  },
-  {
-   "hex": "#6F94CB",
-   "share": "4%"
-  }
- ],
- "motion": "The volcano is constantly active with minor eruptions, so use short repeated pulses over a steady base and avoid one large burst.",
- "fits": [
-  "live status and monitoring tools",
-  "alert and on-call apps",
-  "island travel guides"
- ],
- "careful": "Fire and a dark cone suggest danger, so a calm product should show the beacon as a small steady light and not as an explosion.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Stromboli_(view_from_the_northeast).jpg",
-  "author": "Carsten Steger",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Stromboli"
+"name":"Volcano",
+"kind":"place",
+"habitat":"Places",
+"line":"A round cone with a small steady pulse, where the island is only the upper third of a larger mountain.",
+"structures":[{"part":"an island that is the upper third of the volcano","holds":"One part of a whole, with the rest out of sight.","use":"A progress dial that shows one third done, a storage ring with the used share, a goal with its visible part above the line."},{"part":"constant minor eruptions","holds":"A steady run of small events in time order.","use":"A heartbeat or ping log, a server status with small regular pulses, a notification count by minute."},{"part":"the Lighthouse of the Mediterranean","holds":"One signal that is visible from far away.","use":"A status light on a home screen, a live dot on an app icon, a beacon for an on-call alert."}],
+"look":"A dark grey-green cone with a white village at its foot, on deep blue sea under a pale, hazy sky, in calm cool daylight.",
+"colours":["#D1E4F6 22%","#566784 15%","#285394 12%","#3263A8 11%","#B3D1F0 11%","#707B8F 9%","#4777B7 9%","#94B6E2 8%","#6F94CB 4%"],
+"motion":"The volcano is constantly active with minor eruptions, so use short repeated pulses over a steady base and avoid one large burst.",
+"fits":["live status and monitoring tools","alert and on-call apps","island travel guides"],
+"careful":"Fire and a dark cone suggest danger, so a calm product should show the beacon as a small steady light and not as an explosion.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Aerial_image_of_Stromboli_(view_from_the_northeast).jpg","author":"Carsten Steger","licence":"CC BY-SA 4.0"},
+"wikipedia":"Stromboli"
 }

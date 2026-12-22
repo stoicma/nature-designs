@@ -1,79 +1,14 @@
 {
- "name": "Plains zebra",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "Bold black and white stripes where no two coats match, a pattern of high contrast and clear rows.",
- "structures": [
-  {
-   "part": "stripes running vertical then horizontal",
-   "holds": "A set of bands that change direction across one body.",
-   "use": "Stacked bars that turn into rows, a timetable of blocks, a split between two data sources as alternating bands."
-  },
-  {
-   "part": "a harem of one stallion and several mares",
-   "holds": "A small group around one lead with several members.",
-   "use": "A project with one owner and a few members, a playlist with a curator, a household list of devices."
-  },
-  {
-   "part": "no two individuals alike",
-   "holds": "A unique fingerprint made from a repeating pattern.",
-   "use": "A personal barcode style ID, a unique avatar from a user's data, a signature graphic on a profile."
-  }
- ],
- "look": "Black and white stripes on a grey-green plain under a deep blue sky, with warm, low side light.",
- "colours": [
-  {
-   "hex": "#474C41",
-   "share": "17%"
-  },
-  {
-   "hex": "#34362C",
-   "share": "17%"
-  },
-  {
-   "hex": "#606250",
-   "share": "14%"
-  },
-  {
-   "hex": "#757957",
-   "share": "12%"
-  },
-  {
-   "hex": "#4E6CA6",
-   "share": "9%"
-  },
-  {
-   "hex": "#838381",
-   "share": "9%"
-  },
-  {
-   "hex": "#A09E94",
-   "share": "8%"
-  },
-  {
-   "hex": "#18171A",
-   "share": "6%"
-  },
-  {
-   "hex": "#D2C1B4",
-   "share": "4%"
-  },
-  {
-   "hex": "#F6EADD",
-   "share": "4%"
-  }
- ],
- "motion": "Zebras are nomadic and graze most of the day, so use steady, unhurried movement with a quick alert snap when something needs attention.",
- "fits": [
-  "calendar and planning tools",
-  "fintech with clear status",
-  "identity and ID products"
- ],
- "careful": "Full-strength stripes cause eye strain and block text, so use them for small accents and never behind body copy.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg",
-  "author": "Yathin S Krishnappa",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Plains zebra"
+"name":"Plains zebra",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"Bold black and white stripes where no two coats match, a pattern of high contrast and clear rows.",
+"structures":[{"part":"stripes running vertical then horizontal","holds":"A set of bands that change direction across one body.","use":"Stacked bars that turn into rows, a timetable of blocks, a split between two data sources as alternating bands."},{"part":"a harem of one stallion and several mares","holds":"A small group around one lead with several members.","use":"A project with one owner and a few members, a playlist with a curator, a household list of devices."},{"part":"no two individuals alike","holds":"A unique fingerprint made from a repeating pattern.","use":"A personal barcode style ID, a unique avatar from a user's data, a signature graphic on a profile."}],
+"look":"Black and white stripes on a grey-green plain under a deep blue sky, with warm, low side light.",
+"colours":["#474C41 17%","#34362C 17%","#606250 14%","#757957 12%","#4E6CA6 9%","#838381 9%","#A09E94 8%","#18171A 6%","#D2C1B4 4%","#F6EADD 4%"],
+"motion":"Zebras are nomadic and graze most of the day, so use steady, unhurried movement with a quick alert snap when something needs attention.",
+"fits":["calendar and planning tools","fintech with clear status","identity and ID products"],
+"careful":"Full-strength stripes cause eye strain and block text, so use them for small accents and never behind body copy.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg","author":"Yathin S Krishnappa","licence":"CC BY-SA 3.0"},
+"wikipedia":"Plains zebra"
 }

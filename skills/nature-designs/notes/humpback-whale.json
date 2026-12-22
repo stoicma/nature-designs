@@ -1,75 +1,14 @@
 {
- "name": "Humpback whale",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A long migration from pole to equator, a fall and a recovery in numbers, and nets made of bubbles.",
- "structures": [
-  {
-   "part": "migration between the poles and the equator",
-   "holds": "A seasonal trip there and back.",
-   "use": "A route between two homes, a seasonal travel map, a year dial with two ends."
-  },
-  {
-   "part": "a fall to 5,000, then recovery to 135,000",
-   "holds": "A path that falls and then rises.",
-   "use": "A recovery chart after an incident, stock that rebuilds after a dip, user numbers with a low point and a climb."
-  },
-  {
-   "part": "bubble nets in spirals and double loops",
-   "holds": "Many small items gathered by a ring into one cluster.",
-   "use": "A collect animation that pulls scattered items together, a loop drawn around selected items, a spiral that groups related tasks."
-  }
- ],
- "look": "Dark slate whale with white patches on fin and chin against bright blue sea, pale sky and a coastline behind, bright daylight.",
- "colours": [
-  {
-   "hex": "#D2E4F6",
-   "share": "28%"
-  },
-  {
-   "hex": "#8BB4D6",
-   "share": "16%"
-  },
-  {
-   "hex": "#A7A698",
-   "share": "10%"
-  },
-  {
-   "hex": "#5D96BC",
-   "share": "9%"
-  },
-  {
-   "hex": "#C7C5C2",
-   "share": "9%"
-  },
-  {
-   "hex": "#11212C",
-   "share": "7%"
-  },
-  {
-   "hex": "#2F4455",
-   "share": "7%"
-  },
-  {
-   "hex": "#546A7C",
-   "share": "7%"
-  },
-  {
-   "hex": "#868988",
-   "share": "7%"
-  }
- ],
- "motion": "It dives for minutes and then breaches in one big leap, so long quiet holds can break with one heavy rising move that falls back with spray.",
- "fits": [
-  "travel and route apps",
-  "recovery and trend charts",
-  "conservation and nonprofit sites"
- ],
- "careful": "A breach photo with buildings behind it reads as a tourist ad, and large body motion pushes a design to feel heavy.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
-  "author": "Juan Cruzado Cortés",
-  "licence": "CC BY 4.0"
- },
- "wikipedia": "Humpback whale"
+"name":"Humpback whale",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A long migration from pole to equator, a fall and a recovery in numbers, and nets made of bubbles.",
+"structures":[{"part":"migration between the poles and the equator","holds":"A seasonal trip there and back.","use":"A route between two homes, a seasonal travel map, a year dial with two ends."},{"part":"a fall to 5,000, then recovery to 135,000","holds":"A path that falls and then rises.","use":"A recovery chart after an incident, stock that rebuilds after a dip, user numbers with a low point and a climb."},{"part":"bubble nets in spirals and double loops","holds":"Many small items gathered by a ring into one cluster.","use":"A collect animation that pulls scattered items together, a loop drawn around selected items, a spiral that groups related tasks."}],
+"look":"Dark slate whale with white patches on fin and chin against bright blue sea, pale sky and a coastline behind, bright daylight.",
+"colours":["#D2E4F6 28%","#8BB4D6 16%","#A7A698 10%","#5D96BC 9%","#C7C5C2 9%","#11212C 7%","#2F4455 7%","#546A7C 7%","#868988 7%"],
+"motion":"It dives for minutes and then breaches in one big leap, so long quiet holds can break with one heavy rising move that falls back with spray.",
+"fits":["travel and route apps","recovery and trend charts","conservation and nonprofit sites"],
+"careful":"A breach photo with buildings behind it reads as a tourist ad, and large body motion pushes a design to feel heavy.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg","author":"Juan Cruzado Cortés","licence":"CC BY 4.0"},
+"wikipedia":"Humpback whale"
 }

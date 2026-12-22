@@ -1,67 +1,14 @@
 {
- "name": "Giant kelp",
- "kind": "alga",
- "habitat": "Underwater",
- "line": "A tree-like body that adds growth every day, with fronds that each have a lifespan of about 100 days.",
- "structures": [
-  {
-   "part": "growth of up to 60 cm per day",
-   "holds": "One value that rises by a steady step each day.",
-   "use": "A daily growth line, a savings tower that gains a segment per day, a streak shown as a stalk that lengthens."
-  },
-  {
-   "part": "holdfast, branching stipes and blades",
-   "holds": "A tree of parents and children rooted in one base.",
-   "use": "An organisation chart, a file tree, a navigation menu with branches."
-  },
-  {
-   "part": "fronds that last about 100 days",
-   "holds": "Items that each carry a time left before they expire.",
-   "use": "A subscriptions list with days remaining, food freshness tags, a batch of tasks with fading deadlines."
-  }
- ],
- "look": "Very dark green blades on gold-brown stems with small pale bubbles and spots of light, deep and dim.",
- "colours": [
-  {
-   "hex": "#183029",
-   "share": "54%"
-  },
-  {
-   "hex": "#0D1316",
-   "share": "16%"
-  },
-  {
-   "hex": "#374B3A",
-   "share": "13%"
-  },
-  {
-   "hex": "#555D45",
-   "share": "9%"
-  },
-  {
-   "hex": "#7C7752",
-   "share": "5%"
-  },
-  {
-   "hex": "#AC9C6B",
-   "share": "2%"
-  },
-  {
-   "hex": "#E0DBB9",
-   "share": "1%"
-  }
- ],
- "motion": "It grows steadily every day and leans diagonally with the current, so add growth in small daily steps and let items lean into movement.",
- "fits": [
-  "habit and streak trackers",
-  "file and org trees",
-  "expiry and renewal trackers"
- ],
- "careful": "Dense dark green with fine gold lines is busy and low in contrast, so text laid over it becomes hard to read.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Giantkelp2_300.jpg",
-  "author": "not named on the photo page, uploaded by Xhienne",
-  "licence": "Public domain"
- },
- "wikipedia": "Macrocystis"
+"name":"Giant kelp",
+"kind":"alga",
+"habitat":"Underwater",
+"line":"A tree-like body that adds growth every day, with fronds that each have a lifespan of about 100 days.",
+"structures":[{"part":"growth of up to 60 cm per day","holds":"One value that rises by a steady step each day.","use":"A daily growth line, a savings tower that gains a segment per day, a streak shown as a stalk that lengthens."},{"part":"holdfast, branching stipes and blades","holds":"A tree of parents and children rooted in one base.","use":"An organisation chart, a file tree, a navigation menu with branches."},{"part":"fronds that last about 100 days","holds":"Items that each carry a time left before they expire.","use":"A subscriptions list with days remaining, food freshness tags, a batch of tasks with fading deadlines."}],
+"look":"Very dark green blades on gold-brown stems with small pale bubbles and spots of light, deep and dim.",
+"colours":["#183029 54%","#0D1316 16%","#374B3A 13%","#555D45 9%","#7C7752 5%","#AC9C6B 2%","#E0DBB9 1%"],
+"motion":"It grows steadily every day and leans diagonally with the current, so add growth in small daily steps and let items lean into movement.",
+"fits":["habit and streak trackers","file and org trees","expiry and renewal trackers"],
+"careful":"Dense dark green with fine gold lines is busy and low in contrast, so text laid over it becomes hard to read.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Giantkelp2_300.jpg","author":"not named on the photo page, uploaded by Xhienne","licence":"Public domain"},
+"wikipedia":"Macrocystis"
 }

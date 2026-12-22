@@ -1,79 +1,14 @@
 {
- "name": "Stemless gentian",
- "kind": "plant",
- "habitat": "Mountains",
- "line": "Trumpet flowers that sit low in a mat give a design one pure blue to use on top of a dense green base.",
- "structures": [
-  {
-   "part": "a mat up to 50 cm wide",
-   "holds": "Many equal items spread across one even surface.",
-   "use": "A grid of tiles in one flat colour, a habit tracker as a field of flowers, a garden or plant collection screen."
-  },
-  {
-   "part": "a basal rosette of leaves",
-   "holds": "Items that spread out evenly from one centre.",
-   "use": "A radial chart with a core metric, a contact card with spokes to channels, a loading ring."
-  },
-  {
-   "part": "one blue bloom against green leaves",
-   "holds": "One accent against a baseline.",
-   "use": "A single action button in blue on a green screen, a today marker in a calendar, an alert dot that stands out from a quiet list."
-  }
- ],
- "look": "Deep saturated blue trumpets with dark throats on a dense green and olive leaf mat, in bright daylight with a hint of rust.",
- "colours": [
-  {
-   "hex": "#627441",
-   "share": "16%"
-  },
-  {
-   "hex": "#8C9E4E",
-   "share": "13%"
-  },
-  {
-   "hex": "#1257E7",
-   "share": "12%"
-  },
-  {
-   "hex": "#484D39",
-   "share": "12%"
-  },
-  {
-   "hex": "#243784",
-   "share": "10%"
-  },
-  {
-   "hex": "#C0C18A",
-   "share": "9%"
-  },
-  {
-   "hex": "#919179",
-   "share": "9%"
-  },
-  {
-   "hex": "#3284F4",
-   "share": "9%"
-  },
-  {
-   "hex": "#242423",
-   "share": "7%"
-  },
-  {
-   "hex": "#516391",
-   "share": "5%"
-  }
- ],
- "motion": "It flowers in late spring and summer and keeps its leaves all year, so the leaves are always there and the flowers appear in season as a slow bloom.",
- "fits": [
-  "gardening and plant apps",
-  "wellness and mindfulness brands",
-  "calendar and seasonal planners"
- ],
- "careful": "A very strong blue can read as an error or a link colour in a data product, so limit it to one role.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Gentiana_acaulis_Goryczka_2016-05-02_03.jpg",
-  "author": "Agnieszka Kwiecień, Nova",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Gentiana acaulis"
+"name":"Stemless gentian",
+"kind":"plant",
+"habitat":"Mountains",
+"line":"Trumpet flowers that sit low in a mat give a design one pure blue to use on top of a dense green base.",
+"structures":[{"part":"a mat up to 50 cm wide","holds":"Many equal items spread across one even surface.","use":"A grid of tiles in one flat colour, a habit tracker as a field of flowers, a garden or plant collection screen."},{"part":"a basal rosette of leaves","holds":"Items that spread out evenly from one centre.","use":"A radial chart with a core metric, a contact card with spokes to channels, a loading ring."},{"part":"one blue bloom against green leaves","holds":"One accent against a baseline.","use":"A single action button in blue on a green screen, a today marker in a calendar, an alert dot that stands out from a quiet list."}],
+"look":"Deep saturated blue trumpets with dark throats on a dense green and olive leaf mat, in bright daylight with a hint of rust.",
+"colours":["#627441 16%","#8C9E4E 13%","#1257E7 12%","#484D39 12%","#243784 10%","#C0C18A 9%","#919179 9%","#3284F4 9%","#242423 7%","#516391 5%"],
+"motion":"It flowers in late spring and summer and keeps its leaves all year, so the leaves are always there and the flowers appear in season as a slow bloom.",
+"fits":["gardening and plant apps","wellness and mindfulness brands","calendar and seasonal planners"],
+"careful":"A very strong blue can read as an error or a link colour in a data product, so limit it to one role.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Gentiana_acaulis_Goryczka_2016-05-02_03.jpg","author":"Agnieszka Kwiecień, Nova","licence":"CC BY-SA 4.0"},
+"wikipedia":"Gentiana acaulis"
 }

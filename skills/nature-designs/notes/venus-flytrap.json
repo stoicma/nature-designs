@@ -1,79 +1,14 @@
 {
- "name": "Venus flytrap",
- "kind": "plant",
- "habitat": "Jungle",
- "line": "A trap that needs two touches within about 20 seconds, then counts five more before it starts to digest.",
- "structures": [
-  {
-   "part": "two trigger touches within 20 seconds",
-   "holds": "A rule that needs two events inside a time window.",
-   "use": "A double-tap to confirm, a delete that asks twice within seconds, a two-step verification timer."
-  },
-  {
-   "part": "five more stimuli before digestion",
-   "holds": "A counter that must reach a number before the next step.",
-   "use": "A counter with five slots, a loyalty card that triggers a reward, a goal with five check marks."
-  },
-  {
-   "part": "rosette of four to seven leaves",
-   "holds": "A few equal items arranged in a ring.",
-   "use": "A week as a rosette of seven, a team as a ring of slots, a set of cards around a hub."
-  }
- ],
- "look": "Crimson inner trap lobes edged with pale green and pink teeth against dark brown and green, in warm, saturated close-up light.",
- "colours": [
-  {
-   "hex": "#0B0100",
-   "share": "18%"
-  },
-  {
-   "hex": "#E45963",
-   "share": "15%"
-  },
-  {
-   "hex": "#491503",
-   "share": "10%"
-  },
-  {
-   "hex": "#594509",
-   "share": "10%"
-  },
-  {
-   "hex": "#D63C31",
-   "share": "8%"
-  },
-  {
-   "hex": "#2E0A02",
-   "share": "8%"
-  },
-  {
-   "hex": "#E2AC66",
-   "share": "8%"
-  },
-  {
-   "hex": "#720E05",
-   "share": "8%"
-  },
-  {
-   "hex": "#9B7729",
-   "share": "7%"
-  },
-  {
-   "hex": "#A72619",
-   "share": "7%"
-  }
- ],
- "motion": "The trap can snap shut in about a tenth of a second after the triggers, so motion can be a short pause, then a very fast close.",
- "fits": [
-  "security and confirmation flows",
-  "loyalty and rewards apps",
-  "game and quiz products"
- ],
- "careful": "Red lobes with spikes read as a mouth or a trap, so keep them off sign-up and consent screens where users should feel free.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg",
-  "author": "Noah Elhardt",
-  "licence": "CC BY-SA 2.5"
- },
- "wikipedia": "Venus flytrap"
+"name":"Venus flytrap",
+"kind":"plant",
+"habitat":"Jungle",
+"line":"A trap that needs two touches within about 20 seconds, then counts five more before it starts to digest.",
+"structures":[{"part":"two trigger touches within 20 seconds","holds":"A rule that needs two events inside a time window.","use":"A double-tap to confirm, a delete that asks twice within seconds, a two-step verification timer."},{"part":"five more stimuli before digestion","holds":"A counter that must reach a number before the next step.","use":"A counter with five slots, a loyalty card that triggers a reward, a goal with five check marks."},{"part":"rosette of four to seven leaves","holds":"A few equal items arranged in a ring.","use":"A week as a rosette of seven, a team as a ring of slots, a set of cards around a hub."}],
+"look":"Crimson inner trap lobes edged with pale green and pink teeth against dark brown and green, in warm, saturated close-up light.",
+"colours":["#0B0100 18%","#E45963 15%","#491503 10%","#594509 10%","#D63C31 8%","#2E0A02 8%","#E2AC66 8%","#720E05 8%","#9B7729 7%","#A72619 7%"],
+"motion":"The trap can snap shut in about a tenth of a second after the triggers, so motion can be a short pause, then a very fast close.",
+"fits":["security and confirmation flows","loyalty and rewards apps","game and quiz products"],
+"careful":"Red lobes with spikes read as a mouth or a trap, so keep them off sign-up and consent screens where users should feel free.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg","author":"Noah Elhardt","licence":"CC BY-SA 2.5"},
+"wikipedia":"Venus flytrap"
 }

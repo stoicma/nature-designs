@@ -1,75 +1,14 @@
 {
- "name": "White rhinoceros",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "A massive low body, a wide square mouth and a thick folded hide show how weight, breadth and a plain surface can feel safe and grounded.",
- "structures": [
-  {
-   "part": "a front horn with a smaller horn behind it",
-   "holds": "A main item with a smaller second item in a fixed order.",
-   "use": "A primary button with a smaller secondary action behind it, a headline with a subline, a featured product with a runner-up."
-  },
-  {
-   "part": "scent marks every 30 m around the territory edge",
-   "holds": "Markers at regular spacing along an edge.",
-   "use": "Milestone ticks on a progress line, step markers on a route, a ruler along a timeline."
-  },
-  {
-   "part": "crashes of up to 14 animals, with most adult bulls alone",
-   "holds": "A small group with a capped size, with solitary members beside it.",
-   "use": "A team view of up to a dozen members, a family plan with a seat limit, a chat group with a size cap."
-  }
- ],
- "look": "Dusty grey-brown hide with a pale horn, on red-brown dry ground with a soft blurred band of pale grass behind, in flat dry daylight.",
- "colours": [
-  {
-   "hex": "#A9918F",
-   "share": "37%"
-  },
-  {
-   "hex": "#8E7676",
-   "share": "15%"
-  },
-  {
-   "hex": "#B1A0A1",
-   "share": "13%"
-  },
-  {
-   "hex": "#7F6766",
-   "share": "11%"
-  },
-  {
-   "hex": "#BFB4AF",
-   "share": "8%"
-  },
-  {
-   "hex": "#D3C7CA",
-   "share": "7%"
-  },
-  {
-   "hex": "#695451",
-   "share": "5%"
-  },
-  {
-   "hex": "#4C3B35",
-   "share": "3%"
-  },
-  {
-   "hex": "#231A15",
-   "share": "1%"
-  }
- ],
- "motion": "It can run up to 64 km/h in short bursts but spends about half the day eating and a third resting, so motion in an interface can be mostly slow and heavy with rare fast moves.",
- "fits": [
-  "logistics and fleet tools",
-  "conservation charity sites",
-  "heavy equipment brands"
- ],
- "careful": "A prominent horn can read as aggressive and the northern subspecies is on the brink of extinction, so keep the animal for conservation themes and use the broad base shape elsewhere.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
-  "author": "Giles Laurent",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "White rhinoceros"
+"name":"White rhinoceros",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"A massive low body, a wide square mouth and a thick folded hide show how weight, breadth and a plain surface can feel safe and grounded.",
+"structures":[{"part":"a front horn with a smaller horn behind it","holds":"A main item with a smaller second item in a fixed order.","use":"A primary button with a smaller secondary action behind it, a headline with a subline, a featured product with a runner-up."},{"part":"scent marks every 30 m around the territory edge","holds":"Markers at regular spacing along an edge.","use":"Milestone ticks on a progress line, step markers on a route, a ruler along a timeline."},{"part":"crashes of up to 14 animals, with most adult bulls alone","holds":"A small group with a capped size, with solitary members beside it.","use":"A team view of up to a dozen members, a family plan with a seat limit, a chat group with a size cap."}],
+"look":"Dusty grey-brown hide with a pale horn, on red-brown dry ground with a soft blurred band of pale grass behind, in flat dry daylight.",
+"colours":["#A9918F 37%","#8E7676 15%","#B1A0A1 13%","#7F6766 11%","#BFB4AF 8%","#D3C7CA 7%","#695451 5%","#4C3B35 3%","#231A15 1%"],
+"motion":"It can run up to 64 km/h in short bursts but spends about half the day eating and a third resting, so motion in an interface can be mostly slow and heavy with rare fast moves.",
+"fits":["logistics and fleet tools","conservation charity sites","heavy equipment brands"],
+"careful":"A prominent horn can read as aggressive and the northern subspecies is on the brink of extinction, so keep the animal for conservation themes and use the broad base shape elsewhere.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg","author":"Giles Laurent","licence":"CC BY-SA 4.0"},
+"wikipedia":"White rhinoceros"
 }

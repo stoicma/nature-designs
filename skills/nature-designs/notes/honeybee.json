@@ -1,75 +1,14 @@
 {
- "name": "Honeybee",
- "kind": "animal",
- "habitat": "Fields",
- "line": "Equal comb cells packed with no gaps and a colony of many roles give a design a way to hold many small items as one whole.",
- "structures": [
-  {
-   "part": "one queen, many workers, few drones",
-   "holds": "Parts of a whole with a very lopsided split.",
-   "use": "Team roles as a stacked bar, customers by plan tier, a few large items next to many small ones."
-  },
-  {
-   "part": "hexagonal comb cells",
-   "holds": "Many equal items packed side by side with no gaps.",
-   "use": "The sets of a workout as cells that fill, a month as a comb of days, a gallery of equal tiles."
-  },
-  {
-   "part": "pheromones and the waggle dance",
-   "holds": "Messages passed between many members of one group.",
-   "use": "A team activity feed, a map of who told whom, a notification timeline for a shared project."
-  }
- ],
- "look": "Honey-yellow flower and a furry brown and black striped bee on a flat saturated green ground, in bright close-up daylight with one orange pollen accent.",
- "colours": [
-  {
-   "hex": "#39681E",
-   "share": "48%"
-  },
-  {
-   "hex": "#EDC012",
-   "share": "10%"
-  },
-  {
-   "hex": "#D3A80D",
-   "share": "8%"
-  },
-  {
-   "hex": "#5E542D",
-   "share": "7%"
-  },
-  {
-   "hex": "#7C6B2D",
-   "share": "7%"
-  },
-  {
-   "hex": "#413C22",
-   "share": "7%"
-  },
-  {
-   "hex": "#B28119",
-   "share": "5%"
-  },
-  {
-   "hex": "#222315",
-   "share": "4%"
-  },
-  {
-   "hex": "#948A62",
-   "share": "4%"
-  }
- ],
- "motion": "Many individuals act at once and pass signals along, so screens update in small staggered steps rather than one big move.",
- "fits": [
-  "team and workflow tools",
-  "community platforms",
-  "food and farming brands"
- ],
- "careful": "Bee and honey imagery brings a sweet craft-shop tone, and yellow with black stripes can read as a warning on a data-heavy screen.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg",
-  "author": "Andreas Trepte",
-  "licence": "CC BY-SA 2.5"
- },
- "wikipedia": "Western honey bee"
+"name":"Honeybee",
+"kind":"animal",
+"habitat":"Fields",
+"line":"Equal comb cells packed with no gaps and a colony of many roles give a design a way to hold many small items as one whole.",
+"structures":[{"part":"one queen, many workers, few drones","holds":"Parts of a whole with a very lopsided split.","use":"Team roles as a stacked bar, customers by plan tier, a few large items next to many small ones."},{"part":"hexagonal comb cells","holds":"Many equal items packed side by side with no gaps.","use":"The sets of a workout as cells that fill, a month as a comb of days, a gallery of equal tiles."},{"part":"pheromones and the waggle dance","holds":"Messages passed between many members of one group.","use":"A team activity feed, a map of who told whom, a notification timeline for a shared project."}],
+"look":"Honey-yellow flower and a furry brown and black striped bee on a flat saturated green ground, in bright close-up daylight with one orange pollen accent.",
+"colours":["#39681E 48%","#EDC012 10%","#D3A80D 8%","#5E542D 7%","#7C6B2D 7%","#413C22 7%","#B28119 5%","#222315 4%","#948A62 4%"],
+"motion":"Many individuals act at once and pass signals along, so screens update in small staggered steps rather than one big move.",
+"fits":["team and workflow tools","community platforms","food and farming brands"],
+"careful":"Bee and honey imagery brings a sweet craft-shop tone, and yellow with black stripes can read as a warning on a data-heavy screen.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg","author":"Andreas Trepte","licence":"CC BY-SA 2.5"},
+"wikipedia":"Western honey bee"
 }

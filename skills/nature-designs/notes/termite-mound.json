@@ -1,79 +1,14 @@
 {
- "name": "Termite mound",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "A tower of soil, saliva and dung holds a network of tunnels and shafts that ventilate a nest far below it.",
- "structures": [
-  {
-   "part": "tunnels and conduits that ventilate the nest",
-   "holds": "A network of paths that carry flow between a source and many rooms.",
-   "use": "A data pipeline map, a settings menu that reaches many pages, a notification routing view."
-  },
-  {
-   "part": "a nest of many gallery chambers in different shapes and sizes",
-   "holds": "Many rooms of varied size inside one shell.",
-   "use": "A dashboard of different sized cards, a bento layout, a file manager of folders."
-  },
-  {
-   "part": "mounds that form islands of dense trees on the savanna",
-   "holds": "A few dense spots in a wide empty field.",
-   "use": "A map of hot spots, a feed with featured clusters, a cluster of stores on a city map."
-  }
- ],
- "look": "A tall, narrow tower of tan and rusty red earth with vertical ridges, rising out of long green and gold grass under a pale cloudy sky.",
- "colours": [
-  {
-   "hex": "#FBFCFD",
-   "share": "17%"
-  },
-  {
-   "hex": "#667135",
-   "share": "14%"
-  },
-  {
-   "hex": "#4E5B2A",
-   "share": "13%"
-  },
-  {
-   "hex": "#41442C",
-   "share": "12%"
-  },
-  {
-   "hex": "#695E4C",
-   "share": "11%"
-  },
-  {
-   "hex": "#82805D",
-   "share": "10%"
-  },
-  {
-   "hex": "#E1EAF6",
-   "share": "8%"
-  },
-  {
-   "hex": "#C7D3EA",
-   "share": "6%"
-  },
-  {
-   "hex": "#2D2A23",
-   "share": "6%"
-  },
-  {
-   "hex": "#9C9E9E",
-   "share": "4%"
-  }
- ],
- "motion": "The mound often outlives its colony and others may move in later, so motion in an interface can be slow, small additions that stay in place.",
- "fits": [
-  "infrastructure and network tools",
-  "file and knowledge managers",
-  "climate and building products"
- ],
- "careful": "A bare earth tower reads as heavy and dull and its tunnels cannot be seen from outside, so show the inner structure with a cutaway or section view.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Litchfield_National_Park-03.jpg",
-  "author": "Hansjoerg Morandell from Bolzano, Italy",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Mound-building termites"
+"name":"Termite mound",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"A tower of soil, saliva and dung holds a network of tunnels and shafts that ventilate a nest far below it.",
+"structures":[{"part":"tunnels and conduits that ventilate the nest","holds":"A network of paths that carry flow between a source and many rooms.","use":"A data pipeline map, a settings menu that reaches many pages, a notification routing view."},{"part":"a nest of many gallery chambers in different shapes and sizes","holds":"Many rooms of varied size inside one shell.","use":"A dashboard of different sized cards, a bento layout, a file manager of folders."},{"part":"mounds that form islands of dense trees on the savanna","holds":"A few dense spots in a wide empty field.","use":"A map of hot spots, a feed with featured clusters, a cluster of stores on a city map."}],
+"look":"A tall, narrow tower of tan and rusty red earth with vertical ridges, rising out of long green and gold grass under a pale cloudy sky.",
+"colours":["#FBFCFD 17%","#667135 14%","#4E5B2A 13%","#41442C 12%","#695E4C 11%","#82805D 10%","#E1EAF6 8%","#C7D3EA 6%","#2D2A23 6%","#9C9E9E 4%"],
+"motion":"The mound often outlives its colony and others may move in later, so motion in an interface can be slow, small additions that stay in place.",
+"fits":["infrastructure and network tools","file and knowledge managers","climate and building products"],
+"careful":"A bare earth tower reads as heavy and dull and its tunnels cannot be seen from outside, so show the inner structure with a cutaway or section view.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Litchfield_National_Park-03.jpg","author":"Hansjoerg Morandell from Bolzano, Italy","licence":"CC BY 2.0"},
+"wikipedia":"Mound-building termites"
 }

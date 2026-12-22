@@ -1,75 +1,14 @@
 {
- "name": "Porcini",
- "kind": "fungus",
- "habitat": "Forest",
- "line": "A stout stem under a broad cap, pores that change with age and roots joined to trees give a design a clear form and a hidden link.",
- "structures": [
-  {
-   "part": "pores that go from white to greenish-yellow",
-   "holds": "One colour that tracks age.",
-   "use": "A freshness indicator, an item ageing from white to green-yellow, a ticket that changes colour as it waits."
-  },
-  {
-   "part": "a partnership with living tree roots",
-   "holds": "A hidden link between two visible things.",
-   "use": "A connection map linking two accounts, a link between app and device, a shared wallet joining two people."
-  },
-  {
-   "part": "a cap up to 30 cm wide",
-   "holds": "One thing measured against a maximum.",
-   "use": "A weight or size gauge against its limit, a file against a quota, a bag against an allowance."
-  }
- ],
- "look": "A tan-brown cap on a white stem over fallen leaves in rust, gold and green, in dim woodland light.",
- "colours": [
-  {
-   "hex": "#AC9D6A",
-   "share": "15%"
-  },
-  {
-   "hex": "#8D814F",
-   "share": "14%"
-  },
-  {
-   "hex": "#756540",
-   "share": "14%"
-  },
-  {
-   "hex": "#C7BD83",
-   "share": "13%"
-  },
-  {
-   "hex": "#5B4A2E",
-   "share": "13%"
-  },
-  {
-   "hex": "#3D2F1C",
-   "share": "10%"
-  },
-  {
-   "hex": "#E8E1B8",
-   "share": "7%"
-  },
-  {
-   "hex": "#1B130A",
-   "share": "7%"
-  },
-  {
-   "hex": "#8BAE50",
-   "share": "6%"
-  }
- ],
- "motion": "The fruit bodies appear above ground in summer and autumn, so a new item can appear in place after quiet work that nobody saw.",
- "fits": [
-  "recipe and cooking apps",
-  "food delivery menus",
-  "connection and integration tools"
- ],
- "careful": "Fallen leaves and brown tones can look dull and dated, so give the cap a clean light panel to sit on.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_IT.jpg",
-  "author": "ReddishClover",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Boletus edulis"
+"name":"Porcini",
+"kind":"fungus",
+"habitat":"Forest",
+"line":"A stout stem under a broad cap, pores that change with age and roots joined to trees give a design a clear form and a hidden link.",
+"structures":[{"part":"pores that go from white to greenish-yellow","holds":"One colour that tracks age.","use":"A freshness indicator, an item ageing from white to green-yellow, a ticket that changes colour as it waits."},{"part":"a partnership with living tree roots","holds":"A hidden link between two visible things.","use":"A connection map linking two accounts, a link between app and device, a shared wallet joining two people."},{"part":"a cap up to 30 cm wide","holds":"One thing measured against a maximum.","use":"A weight or size gauge against its limit, a file against a quota, a bag against an allowance."}],
+"look":"A tan-brown cap on a white stem over fallen leaves in rust, gold and green, in dim woodland light.",
+"colours":["#AC9D6A 15%","#8D814F 14%","#756540 14%","#C7BD83 13%","#5B4A2E 13%","#3D2F1C 10%","#E8E1B8 7%","#1B130A 7%","#8BAE50 6%"],
+"motion":"The fruit bodies appear above ground in summer and autumn, so a new item can appear in place after quiet work that nobody saw.",
+"fits":["recipe and cooking apps","food delivery menus","connection and integration tools"],
+"careful":"Fallen leaves and brown tones can look dull and dated, so give the cap a clean light panel to sit on.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Boletus_edulis_IT.jpg","author":"ReddishClover","licence":"CC BY-SA 4.0"},
+"wikipedia":"Boletus edulis"
 }

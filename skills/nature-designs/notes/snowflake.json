@@ -1,75 +1,14 @@
 {
- "name": "Snowflake",
- "kind": "place",
- "habitat": "Places",
- "line": "Six arms that grow from one centre in the same hexagonal pattern, yet never match another flake, show symmetry with variation in a single mark.",
- "structures": [
-  {
-   "part": "six arms around a nucleus",
-   "holds": "A radial set of equal parts around one centre.",
-   "use": "A hub with six features around the main product, a score broken into six sub-scores, a loading mark with six points."
-  },
-  {
-   "part": "eight broad classes and at least 80 variants",
-   "holds": "A set of classes with variants inside each class.",
-   "use": "A filter list with categories and sub-types, a design library of base types and variants, a product catalogue."
-  },
-  {
-   "part": "growth through zones of different temperature and humidity",
-   "holds": "A result shaped by every stage it passed through.",
-   "use": "A funnel where each step changes the outcome, a custom product built through option steps, a journey view that shows how each stage left a mark."
-  }
- ],
- "look": "Clear ice with fine edges on a pale grey-green field that warms to yellow at the lower left and cools to blue at the lower right.",
- "colours": [
-  {
-   "hex": "#E6E6D7",
-   "share": "37%"
-  },
-  {
-   "hex": "#C4CAC9",
-   "share": "14%"
-  },
-  {
-   "hex": "#EEE3B6",
-   "share": "13%"
-  },
-  {
-   "hex": "#AEBCCB",
-   "share": "12%"
-  },
-  {
-   "hex": "#92ABCE",
-   "share": "8%"
-  },
-  {
-   "hex": "#A6A7A1",
-   "share": "6%"
-  },
-  {
-   "hex": "#85878A",
-   "share": "4%"
-  },
-  {
-   "hex": "#6E90CA",
-   "share": "4%"
-  },
-  {
-   "hex": "#595963",
-   "share": "2%"
-  }
- ],
- "motion": "A flake grows as it falls and may stick to others in clusters, so motion in an interface can be a slow build outward from the centre and a soft join of items into one group.",
- "fits": [
-  "winter and holiday campaigns",
-  "design systems and pattern libraries",
-  "science and education tools"
- ],
- "careful": "The snowflake is a Christmas and winter cliche that can look cheap and generic, so draw the real hexagonal structure in fine detail and keep it out of year-round products.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
-  "author": "Janek Lass",
-  "licence": "CC BY 4.0"
- },
- "wikipedia": "Snowflake"
+"name":"Snowflake",
+"kind":"place",
+"habitat":"Places",
+"line":"Six arms that grow from one centre in the same hexagonal pattern, yet never match another flake, show symmetry with variation in a single mark.",
+"structures":[{"part":"six arms around a nucleus","holds":"A radial set of equal parts around one centre.","use":"A hub with six features around the main product, a score broken into six sub-scores, a loading mark with six points."},{"part":"eight broad classes and at least 80 variants","holds":"A set of classes with variants inside each class.","use":"A filter list with categories and sub-types, a design library of base types and variants, a product catalogue."},{"part":"growth through zones of different temperature and humidity","holds":"A result shaped by every stage it passed through.","use":"A funnel where each step changes the outcome, a custom product built through option steps, a journey view that shows how each stage left a mark."}],
+"look":"Clear ice with fine edges on a pale grey-green field that warms to yellow at the lower left and cools to blue at the lower right.",
+"colours":["#E6E6D7 37%","#C4CAC9 14%","#EEE3B6 13%","#AEBCCB 12%","#92ABCE 8%","#A6A7A1 6%","#85878A 4%","#6E90CA 4%","#595963 2%"],
+"motion":"A flake grows as it falls and may stick to others in clusters, so motion in an interface can be a slow build outward from the centre and a soft join of items into one group.",
+"fits":["winter and holiday campaigns","design systems and pattern libraries","science and education tools"],
+"careful":"The snowflake is a Christmas and winter cliche that can look cheap and generic, so draw the real hexagonal structure in fine detail and keep it out of year-round products.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg","author":"Janek Lass","licence":"CC BY 4.0"},
+"wikipedia":"Snowflake"
 }

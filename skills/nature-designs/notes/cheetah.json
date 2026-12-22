@@ -1,75 +1,14 @@
 {
- "name": "Cheetah",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "The fastest land animal, with about 2,000 evenly spaced spots and a short charge after a slow stalk.",
- "structures": [
-  {
-   "part": "a stalk, then a short fast charge",
-   "holds": "One path that builds slowly and ends in a short burst.",
-   "use": "A race progress bar that speeds up at the end, a sales funnel with a final push, a run pace chart with a sprint."
-  },
-  {
-   "part": "evenly spaced solid black spots",
-   "holds": "Many equal items on a regular grid.",
-   "use": "A habit tracker as dots, a contribution grid, a set of small equal data points over a surface."
-  },
-  {
-   "part": "three social groups of different kinds",
-   "holds": "Parts of a whole by group type.",
-   "use": "Users split into solo, pair and team, a share of a population by segment, a split of members by role."
-  }
- ],
- "look": "Tawny fur with black spots against dark green leaves and bare branches, lit by low warm gold light.",
- "colours": [
-  {
-   "hex": "#292920",
-   "share": "16%"
-  },
-  {
-   "hex": "#413E2F",
-   "share": "15%"
-  },
-  {
-   "hex": "#141512",
-   "share": "13%"
-  },
-  {
-   "hex": "#5E5441",
-   "share": "13%"
-  },
-  {
-   "hex": "#7F6C57",
-   "share": "12%"
-  },
-  {
-   "hex": "#938A7C",
-   "share": "11%"
-  },
-  {
-   "hex": "#C29F73",
-   "share": "10%"
-  },
-  {
-   "hex": "#F4C78B",
-   "share": "7%"
-  },
-  {
-   "hex": "#B5B9C0",
-   "share": "4%"
-  }
- ],
- "motion": "It stalks to within 30 to 200 metres and then charges at speed, so use slow build up and one fast, sharp finish.",
- "fits": [
-  "running and speed trackers",
-  "analytics with a sudden event",
-  "performance dashboards"
- ],
- "careful": "Spots on a pale ground can look like noise behind text, and a predator can feel too fierce for a gentle product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
-  "author": "AfricanConservation",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Cheetah"
+"name":"Cheetah",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"The fastest land animal, with about 2,000 evenly spaced spots and a short charge after a slow stalk.",
+"structures":[{"part":"a stalk, then a short fast charge","holds":"One path that builds slowly and ends in a short burst.","use":"A race progress bar that speeds up at the end, a sales funnel with a final push, a run pace chart with a sprint."},{"part":"evenly spaced solid black spots","holds":"Many equal items on a regular grid.","use":"A habit tracker as dots, a contribution grid, a set of small equal data points over a surface."},{"part":"three social groups of different kinds","holds":"Parts of a whole by group type.","use":"Users split into solo, pair and team, a share of a population by segment, a split of members by role."}],
+"look":"Tawny fur with black spots against dark green leaves and bare branches, lit by low warm gold light.",
+"colours":["#292920 16%","#413E2F 15%","#141512 13%","#5E5441 13%","#7F6C57 12%","#938A7C 11%","#C29F73 10%","#F4C78B 7%","#B5B9C0 4%"],
+"motion":"It stalks to within 30 to 200 metres and then charges at speed, so use slow build up and one fast, sharp finish.",
+"fits":["running and speed trackers","analytics with a sudden event","performance dashboards"],
+"careful":"Spots on a pale ground can look like noise behind text, and a predator can feel too fierce for a gentle product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg","author":"AfricanConservation","licence":"CC BY-SA 4.0"},
+"wikipedia":"Cheetah"
 }

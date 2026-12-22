@@ -1,79 +1,14 @@
 {
- "name": "Okapi",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "A chocolate-brown body, white stripes on the legs and a pale face show how bold marks can sit on one part of a calm form.",
- "structures": [
-  {
-   "part": "white stripes and rings on the legs only",
-   "holds": "A pattern on one region of an otherwise plain form.",
-   "use": "A plain screen with one striped footer, a data table with stripes on the key column only, a brand with one patterned edge."
-  },
-  {
-   "part": "male home ranges of 13 km2 against female ranges of 3 to 5 km2",
-   "holds": "Two groups with different range sizes that overlap.",
-   "use": "A map with overlapping coverage areas, a calendar with different default views for two roles, a delivery zone tool."
-  },
-  {
-   "part": "three sounds, chuff, moan and bleat",
-   "holds": "A small fixed set of signals, each for one situation.",
-   "use": "Three notification sounds for three alerts, a status set with three states, a short set of reaction icons."
-  }
- ],
- "look": "A deep chocolate-brown body with a reddish tint, crisp white stripes on the legs and a grey-white face, against golden dry reeds and green grass in bright sun.",
- "colours": [
-  {
-   "hex": "#9C9054",
-   "share": "17%"
-  },
-  {
-   "hex": "#B9B085",
-   "share": "17%"
-  },
-  {
-   "hex": "#7C763C",
-   "share": "14%"
-  },
-  {
-   "hex": "#57582C",
-   "share": "10%"
-  },
-  {
-   "hex": "#383628",
-   "share": "10%"
-  },
-  {
-   "hex": "#B9AB55",
-   "share": "8%"
-  },
-  {
-   "hex": "#564847",
-   "share": "7%"
-  },
-  {
-   "hex": "#746460",
-   "share": "6%"
-  },
-  {
-   "hex": "#211E1A",
-   "share": "6%"
-  },
-  {
-   "hex": "#DCCEB5",
-   "share": "5%"
-  }
- ],
- "motion": "It walks with a pacing gait, moving both legs on one side together, so motion in an interface can step in matched pairs, one side after the other.",
- "fits": [
-  "fashion and textile brands",
-  "wildlife and zoo sites",
-  "editorial and magazine layouts"
- ],
- "careful": "Strong stripes pull the eye away from content, so limit them to one small area.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
-  "author": "Daniel Jolivet",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Okapi"
+"name":"Okapi",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"A chocolate-brown body, white stripes on the legs and a pale face show how bold marks can sit on one part of a calm form.",
+"structures":[{"part":"white stripes and rings on the legs only","holds":"A pattern on one region of an otherwise plain form.","use":"A plain screen with one striped footer, a data table with stripes on the key column only, a brand with one patterned edge."},{"part":"male home ranges of 13 km2 against female ranges of 3 to 5 km2","holds":"Two groups with different range sizes that overlap.","use":"A map with overlapping coverage areas, a calendar with different default views for two roles, a delivery zone tool."},{"part":"three sounds, chuff, moan and bleat","holds":"A small fixed set of signals, each for one situation.","use":"Three notification sounds for three alerts, a status set with three states, a short set of reaction icons."}],
+"look":"A deep chocolate-brown body with a reddish tint, crisp white stripes on the legs and a grey-white face, against golden dry reeds and green grass in bright sun.",
+"colours":["#9C9054 17%","#B9B085 17%","#7C763C 14%","#57582C 10%","#383628 10%","#B9AB55 8%","#564847 7%","#746460 6%","#211E1A 6%","#DCCEB5 5%"],
+"motion":"It walks with a pacing gait, moving both legs on one side together, so motion in an interface can step in matched pairs, one side after the other.",
+"fits":["fashion and textile brands","wildlife and zoo sites","editorial and magazine layouts"],
+"careful":"Strong stripes pull the eye away from content, so limit them to one small area.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg","author":"Daniel Jolivet","licence":"CC BY 2.0"},
+"wikipedia":"Okapi"
 }

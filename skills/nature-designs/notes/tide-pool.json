@@ -1,79 +1,14 @@
 {
- "name": "Tide pool",
- "kind": "place",
- "habitat": "Places",
- "line": "Bands set by the tide, and a small pool that is cut off at low water and refilled twice a day.",
- "structures": [
-  {
-   "part": "zones from the splash zone down to the subtidal",
-   "holds": "A stack of levels from top to bottom, each with its own residents.",
-   "use": "A priority list as tide zones, storage tiers from hot to cold, a depth view of a dive."
-  },
-  {
-   "part": "a tidal cycle of about 25 hours",
-   "holds": "A cycle that repeats, with two highs and two lows.",
-   "use": "A day as a rising and falling water line, a hydration or fasting cycle, a shift pattern."
-  },
-  {
-   "part": "a pool cut off from the sea at low tide",
-   "holds": "One level in a container that drains and refills.",
-   "use": "A water intake tracker as a pool that refills, a data allowance as a pool level, a wallet balance that rises on payday."
-  }
- ],
- "look": "Dark grey-brown rock around a still, dark pool, with teal sea and white foam beyond, in hard bright daylight.",
- "colours": [
-  {
-   "hex": "#4A7E92",
-   "share": "18%"
-  },
-  {
-   "hex": "#3E6676",
-   "share": "14%"
-  },
-  {
-   "hex": "#4E5049",
-   "share": "13%"
-  },
-  {
-   "hex": "#6996A5",
-   "share": "12%"
-  },
-  {
-   "hex": "#9CB4B7",
-   "share": "10%"
-  },
-  {
-   "hex": "#383731",
-   "share": "9%"
-  },
-  {
-   "hex": "#6F695D",
-   "share": "9%"
-  },
-  {
-   "hex": "#8F8778",
-   "share": "5%"
-  },
-  {
-   "hex": "#1B1B1B",
-   "share": "5%"
-  },
-  {
-   "hex": "#D1DBDE",
-   "share": "5%"
-  }
- ],
- "motion": "Water rises and falls on a tidal cycle of about 25 hours, so motion can be slow and regular, with levels that ebb and return rather than jump.",
- "fits": [
-  "hydration and habit trackers",
-  "daily rhythm planners",
-  "weather and tide tools"
- ],
- "careful": "Dark wet rock makes a heavy, dull base, so use the teal as the main accent and keep the rock for borders.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Porto_Covo_February_2009-2.jpg",
-  "author": "Alvesgaspar",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Tide pool"
+"name":"Tide pool",
+"kind":"place",
+"habitat":"Places",
+"line":"Bands set by the tide, and a small pool that is cut off at low water and refilled twice a day.",
+"structures":[{"part":"zones from the splash zone down to the subtidal","holds":"A stack of levels from top to bottom, each with its own residents.","use":"A priority list as tide zones, storage tiers from hot to cold, a depth view of a dive."},{"part":"a tidal cycle of about 25 hours","holds":"A cycle that repeats, with two highs and two lows.","use":"A day as a rising and falling water line, a hydration or fasting cycle, a shift pattern."},{"part":"a pool cut off from the sea at low tide","holds":"One level in a container that drains and refills.","use":"A water intake tracker as a pool that refills, a data allowance as a pool level, a wallet balance that rises on payday."}],
+"look":"Dark grey-brown rock around a still, dark pool, with teal sea and white foam beyond, in hard bright daylight.",
+"colours":["#4A7E92 18%","#3E6676 14%","#4E5049 13%","#6996A5 12%","#9CB4B7 10%","#383731 9%","#6F695D 9%","#8F8778 5%","#1B1B1B 5%","#D1DBDE 5%"],
+"motion":"Water rises and falls on a tidal cycle of about 25 hours, so motion can be slow and regular, with levels that ebb and return rather than jump.",
+"fits":["hydration and habit trackers","daily rhythm planners","weather and tide tools"],
+"careful":"Dark wet rock makes a heavy, dull base, so use the teal as the main accent and keep the rock for borders.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Porto_Covo_February_2009-2.jpg","author":"Alvesgaspar","licence":"CC BY-SA 3.0"},
+"wikipedia":"Tide pool"
 }

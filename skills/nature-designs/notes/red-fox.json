@@ -1,75 +1,14 @@
 {
- "name": "Red fox",
- "kind": "animal",
- "habitat": "Forest",
- "line": "A bushy tail, family groups and a wide range give a design one warm accent, a small linked group and a clear territory.",
- "structures": [
-  {
-   "part": "pairs and small family groups",
-   "holds": "A small group of linked members, a pair plus their young.",
-   "use": "A household as a pair with smaller dots for children, a team as a lead with helpers, a shared account as a tight cluster."
-  },
-  {
-   "part": "marked home ranges",
-   "holds": "One area with a boundary and an owner.",
-   "use": "A service area as one outlined shape, a workspace with marked edges, a delivery zone on a map."
-  },
-  {
-   "part": "forty-six subspecies in two groups",
-   "holds": "A tree of parents and children.",
-   "use": "A product catalogue as a branching tree, a plan family split into two branches, a filter tree for variants."
-  }
- ],
- "look": "White snow as the ground, one saturated orange body and a grey tail with a dark tip, in bright cold daylight.",
- "colours": [
-  {
-   "hex": "#F9FBFE",
-   "share": "64%"
-  },
-  {
-   "hex": "#CBCEDE",
-   "share": "6%"
-  },
-  {
-   "hex": "#8F5222",
-   "share": "6%"
-  },
-  {
-   "hex": "#7E604C",
-   "share": "5%"
-  },
-  {
-   "hex": "#B76F2B",
-   "share": "5%"
-  },
-  {
-   "hex": "#AEACB9",
-   "share": "4%"
-  },
-  {
-   "hex": "#5D3B26",
-   "share": "4%"
-  },
-  {
-   "hex": "#9B857D",
-   "share": "4%"
-  },
-  {
-   "hex": "#241816",
-   "share": "2%"
-  }
- ],
- "motion": "Its name in Ojibwe refers to the bouncing flicker of the fox or its tail, so a small quick bounce that settles fast suits a single signal.",
- "fits": [
-  "family and household apps",
-  "location and territory maps",
-  "winter and outdoor gear shops"
- ],
- "careful": "The saturated orange on white is loud, so use it once per screen or it starts to read as a warning.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
-  "author": "ClaudiaTen",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Red fox"
+"name":"Red fox",
+"kind":"animal",
+"habitat":"Forest",
+"line":"A bushy tail, family groups and a wide range give a design one warm accent, a small linked group and a clear territory.",
+"structures":[{"part":"pairs and small family groups","holds":"A small group of linked members, a pair plus their young.","use":"A household as a pair with smaller dots for children, a team as a lead with helpers, a shared account as a tight cluster."},{"part":"marked home ranges","holds":"One area with a boundary and an owner.","use":"A service area as one outlined shape, a workspace with marked edges, a delivery zone on a map."},{"part":"forty-six subspecies in two groups","holds":"A tree of parents and children.","use":"A product catalogue as a branching tree, a plan family split into two branches, a filter tree for variants."}],
+"look":"White snow as the ground, one saturated orange body and a grey tail with a dark tip, in bright cold daylight.",
+"colours":["#F9FBFE 64%","#CBCEDE 6%","#8F5222 6%","#7E604C 5%","#B76F2B 5%","#AEACB9 4%","#5D3B26 4%","#9B857D 4%","#241816 2%"],
+"motion":"Its name in Ojibwe refers to the bouncing flicker of the fox or its tail, so a small quick bounce that settles fast suits a single signal.",
+"fits":["family and household apps","location and territory maps","winter and outdoor gear shops"],
+"careful":"The saturated orange on white is loud, so use it once per screen or it starts to read as a warning.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg","author":"ClaudiaTen","licence":"CC BY-SA 4.0"},
+"wikipedia":"Red fox"
 }

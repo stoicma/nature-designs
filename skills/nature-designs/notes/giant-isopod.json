@@ -1,79 +1,14 @@
 {
- "name": "Giant isopod",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A body of overlapping plates that can curl into a ball, found in size classes from large to supergiant.",
- "structures": [
-  {
-   "part": "overlapping rigid body segments",
-   "holds": "A row of linked parts in a fixed order.",
-   "use": "A progress track shown as overlapping plates, a stack of step cards that overlap, a timeline of linked segments."
-  },
-  {
-   "part": "curling into a ball",
-   "holds": "One thing that has an open state and a compact protected state.",
-   "use": "A card that folds into a compact pill, a privacy mode that hides detail, a list that rolls up to one line."
-  },
-  {
-   "part": "giant and supergiant size classes",
-   "holds": "Items grouped into size bands.",
-   "use": "Plan tiers by size, file size bands, a catalogue sorted into small, large and extra large."
-  }
- ],
- "look": "Pale ivory and tan shell on a black ground with a light glass base, evenly lit like a museum case.",
- "colours": [
-  {
-   "hex": "#18181A",
-   "share": "36%"
-  },
-  {
-   "hex": "#ADA48A",
-   "share": "14%"
-  },
-  {
-   "hex": "#A09277",
-   "share": "11%"
-  },
-  {
-   "hex": "#DEE0C5",
-   "share": "10%"
-  },
-  {
-   "hex": "#A8B7B3",
-   "share": "9%"
-  },
-  {
-   "hex": "#CDC5A1",
-   "share": "7%"
-  },
-  {
-   "hex": "#020202",
-   "share": "5%"
-  },
-  {
-   "hex": "#8B785A",
-   "share": "4%"
-  },
-  {
-   "hex": "#575549",
-   "share": "2%"
-  },
-  {
-   "hex": "#2F312F",
-   "share": "2%"
-  }
- ],
- "motion": "It can curl into a ball to shield its soft underside, so a collapse can fold inward in one smooth move.",
- "fits": [
-  "catalogue and tier views",
-  "collapsible cards",
-  "archive and museum sites"
- ],
- "careful": "Its look is close to a woodlouse, so it can read as a pest, and the pale bone colours feel clinical.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Bathynomus_kensleyi_and_Bathynomus_doederleinii_NMMBA.jpg",
-  "author": "Tiouraren (Y.-C. Tsai)",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Giant isopod"
+"name":"Giant isopod",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A body of overlapping plates that can curl into a ball, found in size classes from large to supergiant.",
+"structures":[{"part":"overlapping rigid body segments","holds":"A row of linked parts in a fixed order.","use":"A progress track shown as overlapping plates, a stack of step cards that overlap, a timeline of linked segments."},{"part":"curling into a ball","holds":"One thing that has an open state and a compact protected state.","use":"A card that folds into a compact pill, a privacy mode that hides detail, a list that rolls up to one line."},{"part":"giant and supergiant size classes","holds":"Items grouped into size bands.","use":"Plan tiers by size, file size bands, a catalogue sorted into small, large and extra large."}],
+"look":"Pale ivory and tan shell on a black ground with a light glass base, evenly lit like a museum case.",
+"colours":["#18181A 36%","#ADA48A 14%","#A09277 11%","#DEE0C5 10%","#A8B7B3 9%","#CDC5A1 7%","#020202 5%","#8B785A 4%","#575549 2%","#2F312F 2%"],
+"motion":"It can curl into a ball to shield its soft underside, so a collapse can fold inward in one smooth move.",
+"fits":["catalogue and tier views","collapsible cards","archive and museum sites"],
+"careful":"Its look is close to a woodlouse, so it can read as a pest, and the pale bone colours feel clinical.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Bathynomus_kensleyi_and_Bathynomus_doederleinii_NMMBA.jpg","author":"Tiouraren (Y.-C. Tsai)","licence":"CC BY-SA 4.0"},
+"wikipedia":"Giant isopod"
 }

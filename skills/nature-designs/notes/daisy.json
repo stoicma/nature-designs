@@ -1,79 +1,14 @@
 {
- "name": "Daisy",
- "kind": "plant",
- "habitat": "Fields",
- "line": "A head that opens by day and shuts at night, many tiny florets and a March to September season give a design a daily rhythm.",
- "structures": [
-  {
-   "part": "head opening by day, closing at night",
-   "holds": "A daily cycle with two states.",
-   "use": "An open or closed shop status, a day and night dial, a morning and evening check-in."
-  },
-  {
-   "part": "many small florets forming one head",
-   "holds": "Many equal small items that form one visible whole.",
-   "use": "A team of contributors as one flower, a poll with each vote as a floret, a petition count as one disc."
-  },
-  {
-   "part": "blooming from March to September",
-   "holds": "A row of 7 in time order.",
-   "use": "Seven months as seven petals, a season calendar strip, a growing-season tracker."
-  }
- ],
- "look": "White petals with a yellow centre on a patch of bright moss green and dark earth, in warm low light.",
- "colours": [
-  {
-   "hex": "#7C7137",
-   "share": "18%"
-  },
-  {
-   "hex": "#938831",
-   "share": "15%"
-  },
-  {
-   "hex": "#645A2D",
-   "share": "13%"
-  },
-  {
-   "hex": "#AEA53F",
-   "share": "13%"
-  },
-  {
-   "hex": "#998A5E",
-   "share": "12%"
-  },
-  {
-   "hex": "#494021",
-   "share": "9%"
-  },
-  {
-   "hex": "#B9AB7E",
-   "share": "7%"
-  },
-  {
-   "hex": "#272314",
-   "share": "6%"
-  },
-  {
-   "hex": "#CAD05F",
-   "share": "5%"
-  },
-  {
-   "hex": "#F2F0D7",
-   "share": "3%"
-  }
- ],
- "motion": "It follows the sun and closes at night, so use slow daily open and close transitions with long, gentle easing.",
- "fits": [
-  "daily check-in apps",
-  "calm journaling apps",
-  "gardening apps"
- ],
- "careful": "A small white flower on a busy mossy ground gets lost, and plain white and yellow can read as basic clip art without scale and contrast.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg",
-  "author": "Stefan.lefnaer",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Bellis perennis"
+"name":"Daisy",
+"kind":"plant",
+"habitat":"Fields",
+"line":"A head that opens by day and shuts at night, many tiny florets and a March to September season give a design a daily rhythm.",
+"structures":[{"part":"head opening by day, closing at night","holds":"A daily cycle with two states.","use":"An open or closed shop status, a day and night dial, a morning and evening check-in."},{"part":"many small florets forming one head","holds":"Many equal small items that form one visible whole.","use":"A team of contributors as one flower, a poll with each vote as a floret, a petition count as one disc."},{"part":"blooming from March to September","holds":"A row of 7 in time order.","use":"Seven months as seven petals, a season calendar strip, a growing-season tracker."}],
+"look":"White petals with a yellow centre on a patch of bright moss green and dark earth, in warm low light.",
+"colours":["#7C7137 18%","#938831 15%","#645A2D 13%","#AEA53F 13%","#998A5E 12%","#494021 9%","#B9AB7E 7%","#272314 6%","#CAD05F 5%","#F2F0D7 3%"],
+"motion":"It follows the sun and closes at night, so use slow daily open and close transitions with long, gentle easing.",
+"fits":["daily check-in apps","calm journaling apps","gardening apps"],
+"careful":"A small white flower on a busy mossy ground gets lost, and plain white and yellow can read as basic clip art without scale and contrast.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg","author":"Stefan.lefnaer","licence":"CC BY-SA 4.0"},
+"wikipedia":"Bellis perennis"
 }

@@ -1,79 +1,14 @@
 {
- "name": "English oak",
- "kind": "plant",
- "habitat": "Forest",
- "line": "Alternating leaves, a big crop every second year and a life of 500 years give a design slow rhythm and a long record.",
- "structures": [
-  {
-   "part": "large acorn crops every other year",
-   "holds": "A two-beat cycle of high then low.",
-   "use": "Heavy and light weeks of training as paired bars, an income cycle as alternating columns, a renewal rhythm for a subscription."
-  },
-  {
-   "part": "leaves set alternately along a twig",
-   "holds": "A row of equal items in order along one stem.",
-   "use": "A habit log as leaves along a branch, a timeline of steps on a twig, a checklist with items on alternate sides."
-  },
-  {
-   "part": "a tree that hosts many species",
-   "holds": "One host that supports many dependents.",
-   "use": "A project page with its contributors beneath, a platform with its apps, a parent folder with the files that depend on it."
-  }
- ],
- "look": "Dark olive-green leaves with brown acorns on a pale grey-white ground, in soft even light.",
- "colours": [
-  {
-   "hex": "#DCD9C7",
-   "share": "19%"
-  },
-  {
-   "hex": "#C6C0AB",
-   "share": "18%"
-  },
-  {
-   "hex": "#4A5622",
-   "share": "15%"
-  },
-  {
-   "hex": "#353F15",
-   "share": "13%"
-  },
-  {
-   "hex": "#666E32",
-   "share": "11%"
-  },
-  {
-   "hex": "#F5F5EA",
-   "share": "8%"
-  },
-  {
-   "hex": "#24260C",
-   "share": "5%"
-  },
-  {
-   "hex": "#9F9B7F",
-   "share": "4%"
-  },
-  {
-   "hex": "#888C37",
-   "share": "4%"
-  },
-  {
-   "hex": "#654020",
-   "share": "2%"
-  }
- ],
- "motion": "It lives for over 500 years and recovers well from pruning or lightning damage, so screens should grow slowly and bounce back calmly after an error.",
- "fits": [
-  "reading and learning streaks",
-  "knowledge bases",
-  "heritage and archive sites"
- ],
- "careful": "A scanned leaf with brown blemishes can look like a school botany sheet, so give the layout a modern frame.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg",
-  "author": "not named on the photo page, uploaded by NickShaforostoff",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Quercus robur"
+"name":"English oak",
+"kind":"plant",
+"habitat":"Forest",
+"line":"Alternating leaves, a big crop every second year and a life of 500 years give a design slow rhythm and a long record.",
+"structures":[{"part":"large acorn crops every other year","holds":"A two-beat cycle of high then low.","use":"Heavy and light weeks of training as paired bars, an income cycle as alternating columns, a renewal rhythm for a subscription."},{"part":"leaves set alternately along a twig","holds":"A row of equal items in order along one stem.","use":"A habit log as leaves along a branch, a timeline of steps on a twig, a checklist with items on alternate sides."},{"part":"a tree that hosts many species","holds":"One host that supports many dependents.","use":"A project page with its contributors beneath, a platform with its apps, a parent folder with the files that depend on it."}],
+"look":"Dark olive-green leaves with brown acorns on a pale grey-white ground, in soft even light.",
+"colours":["#DCD9C7 19%","#C6C0AB 18%","#4A5622 15%","#353F15 13%","#666E32 11%","#F5F5EA 8%","#24260C 5%","#9F9B7F 4%","#888C37 4%","#654020 2%"],
+"motion":"It lives for over 500 years and recovers well from pruning or lightning damage, so screens should grow slowly and bounce back calmly after an error.",
+"fits":["reading and learning streaks","knowledge bases","heritage and archive sites"],
+"careful":"A scanned leaf with brown blemishes can look like a school botany sheet, so give the layout a modern frame.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg","author":"not named on the photo page, uploaded by NickShaforostoff","licence":"CC BY-SA 3.0"},
+"wikipedia":"Quercus robur"
 }

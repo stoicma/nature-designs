@@ -1,79 +1,14 @@
 {
- "name": "Lined seahorse",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A daily morning dance, a fixed brood time of 20 to 21 days, and two eyes that look in different directions at once.",
- "structures": [
-  {
-   "part": "a morning dance to renew the bond",
-   "holds": "A daily event that repeats.",
-   "use": "A streak calendar, a daily check-in ring, a morning habit tracker."
-  },
-  {
-   "part": "20 to 21 days of incubation",
-   "holds": "A countdown of fixed length with a clear start and end.",
-   "use": "A trial period countdown, a 21-day challenge ring, a project clock with a due date."
-  },
-  {
-   "part": "eyes that move independently",
-   "holds": "Two separate views of the same space.",
-   "use": "A split screen that compares two plans, a dual panel for two timelines, a side-by-side before and after."
-  }
- ],
- "look": "Mottled brown, cream and black skin on pale mint-aqua water with a red-orange ring around the eye, soft cool light with one warm spot.",
- "colours": [
-  {
-   "hex": "#B4F7E9",
-   "share": "34%"
-  },
-  {
-   "hex": "#9EDBC4",
-   "share": "17%"
-  },
-  {
-   "hex": "#5C4A27",
-   "share": "8%"
-  },
-  {
-   "hex": "#91B297",
-   "share": "8%"
-  },
-  {
-   "hex": "#3C2F1B",
-   "share": "7%"
-  },
-  {
-   "hex": "#88652F",
-   "share": "6%"
-  },
-  {
-   "hex": "#AE9256",
-   "share": "6%"
-  },
-  {
-   "hex": "#1B1614",
-   "share": "5%"
-  },
-  {
-   "hex": "#6E7667",
-   "share": "5%"
-  },
-  {
-   "hex": "#D4C98B",
-   "share": "5%"
-  }
- ],
- "motion": "It swims upright with small fins and waits to ambush prey, so motion is small, slow and mostly waiting.",
- "fits": [
-  "habit and streak apps",
-  "countdown and goal trackers",
-  "compare and split views"
- ],
- "careful": "The seahorse shape reads as a spa logo or children's product, and its mottled skin is too busy as a background.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Lined_Seahorse-_Hippocampus_erectus_(6042886100).jpg",
-  "author": "MattSullivan from Boston, MA, USA",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Lined seahorse"
+"name":"Lined seahorse",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A daily morning dance, a fixed brood time of 20 to 21 days, and two eyes that look in different directions at once.",
+"structures":[{"part":"a morning dance to renew the bond","holds":"A daily event that repeats.","use":"A streak calendar, a daily check-in ring, a morning habit tracker."},{"part":"20 to 21 days of incubation","holds":"A countdown of fixed length with a clear start and end.","use":"A trial period countdown, a 21-day challenge ring, a project clock with a due date."},{"part":"eyes that move independently","holds":"Two separate views of the same space.","use":"A split screen that compares two plans, a dual panel for two timelines, a side-by-side before and after."}],
+"look":"Mottled brown, cream and black skin on pale mint-aqua water with a red-orange ring around the eye, soft cool light with one warm spot.",
+"colours":["#B4F7E9 34%","#9EDBC4 17%","#5C4A27 8%","#91B297 8%","#3C2F1B 7%","#88652F 6%","#AE9256 6%","#1B1614 5%","#6E7667 5%","#D4C98B 5%"],
+"motion":"It swims upright with small fins and waits to ambush prey, so motion is small, slow and mostly waiting.",
+"fits":["habit and streak apps","countdown and goal trackers","compare and split views"],
+"careful":"The seahorse shape reads as a spa logo or children's product, and its mottled skin is too busy as a background.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Lined_Seahorse-_Hippocampus_erectus_(6042886100).jpg","author":"MattSullivan from Boston, MA, USA","licence":"CC BY 2.0"},
+"wikipedia":"Lined seahorse"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Horseshoe crab",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A body in three parts, spawning timed by tides, and growth that moves in steps with each moult.",
- "structures": [
-  {
-   "part": "three body parts, head, abdomen and tail",
-   "holds": "Three sections in a fixed order.",
-   "use": "A three-step process, a page split into header, body and footer, a plan in three tiers."
-  },
-  {
-   "part": "spawning tied to spring tides",
-   "holds": "A recurring event set by a calendar cycle.",
-   "use": "A tide or lunar calendar, recurring billing dates, an event schedule that follows a cycle."
-  },
-  {
-   "part": "moulting as it grows",
-   "holds": "Growth that arrives in steps instead of a smooth line.",
-   "use": "A step chart of milestones, level-up tiers, size badges that change at each stage."
-  }
- ],
- "look": "Smooth olive-brown shell with a copper edge on pale sand beside a large warm orange shell, soft earthy light.",
- "colours": [
-  {
-   "hex": "#65492A",
-   "share": "15%"
-  },
-  {
-   "hex": "#B39F83",
-   "share": "12%"
-  },
-  {
-   "hex": "#54381F",
-   "share": "12%"
-  },
-  {
-   "hex": "#755C3C",
-   "share": "11%"
-  },
-  {
-   "hex": "#8A7151",
-   "share": "11%"
-  },
-  {
-   "hex": "#A0896C",
-   "share": "10%"
-  },
-  {
-   "hex": "#C4B49D",
-   "share": "9%"
-  },
-  {
-   "hex": "#3B2511",
-   "share": "8%"
-  },
-  {
-   "hex": "#976030",
-   "share": "7%"
-  },
-  {
-   "hex": "#AD7844",
-   "share": "6%"
-  }
- ],
- "motion": "It grows by moulting in steps and spawns at the highest tides, so changes can arrive as distinct jumps timed to a cycle.",
- "fits": [
-  "event and calendar apps",
-  "tiered progress systems",
-  "science and history sites"
- ],
- "careful": "The dull brown shell and spiked tail read as armoured and unfriendly, and the fine spines look harsh.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg",
-  "author": "Hans Hillewaert",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Atlantic horseshoe crab"
+"name":"Horseshoe crab",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A body in three parts, spawning timed by tides, and growth that moves in steps with each moult.",
+"structures":[{"part":"three body parts, head, abdomen and tail","holds":"Three sections in a fixed order.","use":"A three-step process, a page split into header, body and footer, a plan in three tiers."},{"part":"spawning tied to spring tides","holds":"A recurring event set by a calendar cycle.","use":"A tide or lunar calendar, recurring billing dates, an event schedule that follows a cycle."},{"part":"moulting as it grows","holds":"Growth that arrives in steps instead of a smooth line.","use":"A step chart of milestones, level-up tiers, size badges that change at each stage."}],
+"look":"Smooth olive-brown shell with a copper edge on pale sand beside a large warm orange shell, soft earthy light.",
+"colours":["#65492A 15%","#B39F83 12%","#54381F 12%","#755C3C 11%","#8A7151 11%","#A0896C 10%","#C4B49D 9%","#3B2511 8%","#976030 7%","#AD7844 6%"],
+"motion":"It grows by moulting in steps and spawns at the highest tides, so changes can arrive as distinct jumps timed to a cycle.",
+"fits":["event and calendar apps","tiered progress systems","science and history sites"],
+"careful":"The dull brown shell and spiked tail read as armoured and unfriendly, and the fine spines look harsh.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg","author":"Hans Hillewaert","licence":"CC BY-SA 4.0"},
+"wikipedia":"Atlantic horseshoe crab"
 }

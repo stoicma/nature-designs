@@ -1,79 +1,14 @@
 {
- "name": "Giant panda",
- "kind": "animal",
- "habitat": "Forest",
- "line": "Black patches on a white coat, a slow life and scent marks on landmarks give a design a strong split and a trail of places.",
- "structures": [
-  {
-   "part": "black patches on a white coat",
-   "holds": "A strong two-tone split of one whole.",
-   "use": "Done and open tasks as black and white, a light and dark panel layout, a yes and no split in a poll."
-  },
-  {
-   "part": "a count of 1,864 rising across surveys",
-   "holds": "A small number that grows over repeated counts.",
-   "use": "Members counted by quarter, a pledge counter, a chart with a few large numbers."
-  },
-  {
-   "part": "scent marks on rocks and trees",
-   "holds": "Marks left at fixed places on a map.",
-   "use": "Pins on a map of where you have been, a checklist of visited places, a trail with marked stops."
-  }
- ],
- "look": "White fur with black patches and black legs on dull green foliage and brown ground, in soft overcast light.",
- "colours": [
-  {
-   "hex": "#616550",
-   "share": "16%"
-  },
-  {
-   "hex": "#4E5241",
-   "share": "14%"
-  },
-  {
-   "hex": "#111516",
-   "share": "14%"
-  },
-  {
-   "hex": "#737A63",
-   "share": "11%"
-  },
-  {
-   "hex": "#212924",
-   "share": "9%"
-  },
-  {
-   "hex": "#343F32",
-   "share": "9%"
-  },
-  {
-   "hex": "#899887",
-   "share": "9%"
-  },
-  {
-   "hex": "#A7B49A",
-   "share": "7%"
-  },
-  {
-   "hex": "#F3F3F0",
-   "share": "6%"
-  },
-  {
-   "hex": "#CCD2BB",
-   "share": "5%"
-  }
- ],
- "motion": "It is solitary and females rear cubs for 18 to 24 months, so change should be slow and calm, with no fast cuts.",
- "fits": [
-  "conservation and charity sites",
-  "children's education apps",
-  "travel and map apps"
- ],
- "careful": "Pure black on white can feel stark, so soften it with a mid grey and the leaf green around it.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
-  "author": "J. Patrick Fischer",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Giant panda"
+"name":"Giant panda",
+"kind":"animal",
+"habitat":"Forest",
+"line":"Black patches on a white coat, a slow life and scent marks on landmarks give a design a strong split and a trail of places.",
+"structures":[{"part":"black patches on a white coat","holds":"A strong two-tone split of one whole.","use":"Done and open tasks as black and white, a light and dark panel layout, a yes and no split in a poll."},{"part":"a count of 1,864 rising across surveys","holds":"A small number that grows over repeated counts.","use":"Members counted by quarter, a pledge counter, a chart with a few large numbers."},{"part":"scent marks on rocks and trees","holds":"Marks left at fixed places on a map.","use":"Pins on a map of where you have been, a checklist of visited places, a trail with marked stops."}],
+"look":"White fur with black patches and black legs on dull green foliage and brown ground, in soft overcast light.",
+"colours":["#616550 16%","#4E5241 14%","#111516 14%","#737A63 11%","#212924 9%","#343F32 9%","#899887 9%","#A7B49A 7%","#F3F3F0 6%","#CCD2BB 5%"],
+"motion":"It is solitary and females rear cubs for 18 to 24 months, so change should be slow and calm, with no fast cuts.",
+"fits":["conservation and charity sites","children's education apps","travel and map apps"],
+"careful":"Pure black on white can feel stark, so soften it with a mid grey and the leaf green around it.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG","author":"J. Patrick Fischer","licence":"CC BY-SA 3.0"},
+"wikipedia":"Giant panda"
 }

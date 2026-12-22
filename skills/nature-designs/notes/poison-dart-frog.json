@@ -1,79 +1,14 @@
 {
- "name": "Poison dart frog",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Small bright bodies in about 15 to 30 colour variants, set against dull leaf litter, with a toxin built up from diet.",
- "structures": [
-  {
-   "part": "15 to 30 colour morphs",
-   "holds": "One category with many variants.",
-   "use": "A theme picker with one colour per option, a product in many finishes, a tag system where each tag has its own colour."
-  },
-  {
-   "part": "toxin built from eaten mites and ants",
-   "holds": "A running total built from many small inputs.",
-   "use": "An intake meter, a budget filled by small purchases, a skill score built from many practice sessions."
-  },
-  {
-   "part": "bright body on dull leaf litter",
-   "holds": "One bright item against a muted baseline.",
-   "use": "A single alert colour on a grey dashboard, one overdue task in a muted list, a highlight on a map."
-  }
- ],
- "look": "A saturated orange-red body with blue-grey legs on dark olive and brown leaves, in warm side light.",
- "colours": [
-  {
-   "hex": "#836C2F",
-   "share": "26%"
-  },
-  {
-   "hex": "#0B0902",
-   "share": "19%"
-  },
-  {
-   "hex": "#71541D",
-   "share": "14%"
-  },
-  {
-   "hex": "#503A09",
-   "share": "11%"
-  },
-  {
-   "hex": "#302509",
-   "share": "10%"
-  },
-  {
-   "hex": "#B6C489",
-   "share": "8%"
-  },
-  {
-   "hex": "#F47829",
-   "share": "5%"
-  },
-  {
-   "hex": "#681505",
-   "share": "4%"
-  },
-  {
-   "hex": "#595763",
-   "share": "2%"
-  },
-  {
-   "hex": "#BE330E",
-   "share": "1%"
-  }
- ],
- "motion": "The frog calls at a low rate to save energy, so alerts and animations should be rare, small and short.",
- "fits": [
-  "allergy and ingredient checkers",
-  "product configurators",
-  "alert and warning systems"
- ],
- "careful": "Bright red on dark ground reads as danger, and if it is used on everything, every screen turns into a warning.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Strawberry_poison_dart_frog_(70539).jpg",
-  "author": "Rhododendrites",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Strawberry poison dart frog"
+"name":"Poison dart frog",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Small bright bodies in about 15 to 30 colour variants, set against dull leaf litter, with a toxin built up from diet.",
+"structures":[{"part":"15 to 30 colour morphs","holds":"One category with many variants.","use":"A theme picker with one colour per option, a product in many finishes, a tag system where each tag has its own colour."},{"part":"toxin built from eaten mites and ants","holds":"A running total built from many small inputs.","use":"An intake meter, a budget filled by small purchases, a skill score built from many practice sessions."},{"part":"bright body on dull leaf litter","holds":"One bright item against a muted baseline.","use":"A single alert colour on a grey dashboard, one overdue task in a muted list, a highlight on a map."}],
+"look":"A saturated orange-red body with blue-grey legs on dark olive and brown leaves, in warm side light.",
+"colours":["#836C2F 26%","#0B0902 19%","#71541D 14%","#503A09 11%","#302509 10%","#B6C489 8%","#F47829 5%","#681505 4%","#595763 2%","#BE330E 1%"],
+"motion":"The frog calls at a low rate to save energy, so alerts and animations should be rare, small and short.",
+"fits":["allergy and ingredient checkers","product configurators","alert and warning systems"],
+"careful":"Bright red on dark ground reads as danger, and if it is used on everything, every screen turns into a warning.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Strawberry_poison_dart_frog_(70539).jpg","author":"Rhododendrites","licence":"CC BY-SA 4.0"},
+"wikipedia":"Strawberry poison dart frog"
 }

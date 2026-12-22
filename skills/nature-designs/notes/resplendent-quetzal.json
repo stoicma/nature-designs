@@ -1,79 +1,14 @@
 {
- "name": "Resplendent quetzal",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Iridescent green plumes, a red lower breast and tail feathers longer than the body show how one rich colour and one long line can carry a design.",
- "structures": [
-  {
-   "part": "feathers that shift colour with the light",
-   "holds": "One value that shows several appearances depending on angle or state.",
-   "use": "A button that shifts hue on hover, a card with a sheen that follows the cursor, a status badge that changes shade by state."
-  },
-  {
-   "part": "tail streamers from 31 cm to 100.5 cm",
-   "holds": "A range with a wide spread around a median.",
-   "use": "A salary band with the median marked, a delivery time range, a rating spread with an average."
-  },
-  {
-   "part": "a move from the slopes to the canopy",
-   "holds": "A seasonal move between two vertical zones.",
-   "use": "A layered map with elevation bands, a seasonal price tier that moves up and down, a floor plan with levels."
-  }
- ],
- "look": "Bright emerald and lime green plumage with a small red patch and a white edge, against grey lichen on a dark trunk and a soft grey-green blur.",
- "colours": [
-  {
-   "hex": "#8C9597",
-   "share": "17%"
-  },
-  {
-   "hex": "#797E84",
-   "share": "16%"
-  },
-  {
-   "hex": "#676A71",
-   "share": "16%"
-  },
-  {
-   "hex": "#54565D",
-   "share": "15%"
-  },
-  {
-   "hex": "#9FAAAB",
-   "share": "14%"
-  },
-  {
-   "hex": "#3F4246",
-   "share": "11%"
-  },
-  {
-   "hex": "#C2CACB",
-   "share": "5%"
-  },
-  {
-   "hex": "#24292B",
-   "share": "4%"
-  },
-  {
-   "hex": "#58A459",
-   "share": "1%"
-  },
-  {
-   "hex": "#377039",
-   "share": "1%"
-  }
- ],
- "motion": "It is shy and quiet but hovers and stalls to pick fruit from the tips of branches, so motion in an interface can be mostly still, with a brief hover and settle on one item.",
- "fits": [
-  "luxury and heritage brands",
-  "travel and eco-tourism sites",
-  "gem and collectibles shops"
- ],
- "careful": "Bright green beside red can read as festive or as a traffic light, so use the red as a small accent and keep the long tail line as the main shape.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg",
-  "author": "lwolfartist",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Resplendent quetzal"
+"name":"Resplendent quetzal",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Iridescent green plumes, a red lower breast and tail feathers longer than the body show how one rich colour and one long line can carry a design.",
+"structures":[{"part":"feathers that shift colour with the light","holds":"One value that shows several appearances depending on angle or state.","use":"A button that shifts hue on hover, a card with a sheen that follows the cursor, a status badge that changes shade by state."},{"part":"tail streamers from 31 cm to 100.5 cm","holds":"A range with a wide spread around a median.","use":"A salary band with the median marked, a delivery time range, a rating spread with an average."},{"part":"a move from the slopes to the canopy","holds":"A seasonal move between two vertical zones.","use":"A layered map with elevation bands, a seasonal price tier that moves up and down, a floor plan with levels."}],
+"look":"Bright emerald and lime green plumage with a small red patch and a white edge, against grey lichen on a dark trunk and a soft grey-green blur.",
+"colours":["#8C9597 17%","#797E84 16%","#676A71 16%","#54565D 15%","#9FAAAB 14%","#3F4246 11%","#C2CACB 5%","#24292B 4%","#58A459 1%","#377039 1%"],
+"motion":"It is shy and quiet but hovers and stalls to pick fruit from the tips of branches, so motion in an interface can be mostly still, with a brief hover and settle on one item.",
+"fits":["luxury and heritage brands","travel and eco-tourism sites","gem and collectibles shops"],
+"careful":"Bright green beside red can read as festive or as a traffic light, so use the red as a small accent and keep the long tail line as the main shape.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg","author":"lwolfartist","licence":"CC BY 2.0"},
+"wikipedia":"Resplendent quetzal"
 }

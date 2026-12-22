@@ -1,79 +1,14 @@
 {
- "name": "Wheat",
- "kind": "plant",
- "habitat": "Fields",
- "line": "A jointed stem, a head of spikelets and one key flag leaf show how a design can carry many small units on a single straight line.",
- "structures": [
-  {
-   "part": "a head of spikelets on one stem",
-   "holds": "Small items grouped into units on one axis, with 20 to 100 flowers in spikelets of two to six.",
-   "use": "A survey as sections of two to six questions on one spine, a playlist grouped into small sets, a pricing table of tiers with a few items each."
-  },
-  {
-   "part": "a flag leaf that feeds the ear",
-   "holds": "One top-ranked source that matters most for one output.",
-   "use": "A dashboard where the top three drivers sit above the rest, a build pipeline with its critical step marked, a team page that shows who feeds the launch."
-  },
-  {
-   "part": "roots down to 2 metres against a stem energy store",
-   "holds": "A trade-off between two shares of one budget, where more for one side means less for the other.",
-   "use": "A budget split between growth and reserves, a phone mode that balances speed against battery, a week plan split between deep work and meetings."
-  }
- ],
- "look": "Golden yellow ears and straw stems against a clear pale blue sky, in low warm light with a soft blur behind the sharp ears.",
- "colours": [
-  {
-   "hex": "#B8D4EA",
-   "share": "17%"
-  },
-  {
-   "hex": "#815F31",
-   "share": "15%"
-  },
-  {
-   "hex": "#674B23",
-   "share": "12%"
-  },
-  {
-   "hex": "#D89F54",
-   "share": "11%"
-  },
-  {
-   "hex": "#96734D",
-   "share": "11%"
-  },
-  {
-   "hex": "#EDBA7C",
-   "share": "9%"
-  },
-  {
-   "hex": "#B27D38",
-   "share": "9%"
-  },
-  {
-   "hex": "#BE9163",
-   "share": "8%"
-  },
-  {
-   "hex": "#473417",
-   "share": "5%"
-  },
-  {
-   "hex": "#CBBCB2",
-   "share": "3%"
-  }
- ],
- "motion": "The grains ripen to a golden yellow over the season, so motion in an interface can be a slow colour shift that marks progress, with no sudden moves.",
- "fits": [
-  "farm and food apps",
-  "grocery and recipe sites",
-  "progress trackers"
- ],
- "careful": "Rows of identical stalks make a flat and dull page, so set one sharp ear in focus and let the rest blur.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg",
-  "author": "kallerna",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Wheat"
+"name":"Wheat",
+"kind":"plant",
+"habitat":"Fields",
+"line":"A jointed stem, a head of spikelets and one key flag leaf show how a design can carry many small units on a single straight line.",
+"structures":[{"part":"a head of spikelets on one stem","holds":"Small items grouped into units on one axis, with 20 to 100 flowers in spikelets of two to six.","use":"A survey as sections of two to six questions on one spine, a playlist grouped into small sets, a pricing table of tiers with a few items each."},{"part":"a flag leaf that feeds the ear","holds":"One top-ranked source that matters most for one output.","use":"A dashboard where the top three drivers sit above the rest, a build pipeline with its critical step marked, a team page that shows who feeds the launch."},{"part":"roots down to 2 metres against a stem energy store","holds":"A trade-off between two shares of one budget, where more for one side means less for the other.","use":"A budget split between growth and reserves, a phone mode that balances speed against battery, a week plan split between deep work and meetings."}],
+"look":"Golden yellow ears and straw stems against a clear pale blue sky, in low warm light with a soft blur behind the sharp ears.",
+"colours":["#B8D4EA 17%","#815F31 15%","#674B23 12%","#D89F54 11%","#96734D 11%","#EDBA7C 9%","#B27D38 9%","#BE9163 8%","#473417 5%","#CBBCB2 3%"],
+"motion":"The grains ripen to a golden yellow over the season, so motion in an interface can be a slow colour shift that marks progress, with no sudden moves.",
+"fits":["farm and food apps","grocery and recipe sites","progress trackers"],
+"careful":"Rows of identical stalks make a flat and dull page, so set one sharp ear in focus and let the rest blur.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg","author":"kallerna","licence":"CC BY-SA 4.0"},
+"wikipedia":"Wheat"
 }

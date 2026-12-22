@@ -1,71 +1,14 @@
 {
- "name": "Bengal tiger",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Stripes that read as bars on a baseline, and home ranges that sit inside other home ranges across a wide forest.",
- "structures": [
-  {
-   "part": "dark stripes on a light coat",
-   "holds": "Many bars standing on one baseline.",
-   "use": "A bar chart drawn as stripes, daily activity as stripes, a loading state as stripes."
-  },
-  {
-   "part": "nested home ranges",
-   "holds": "Small parts nested inside one large part.",
-   "use": "A manager's area holding team areas, nested budgets, a folder tree view."
-  },
-  {
-   "part": "tiger counts by country",
-   "holds": "A ranking with one large value and several small ones.",
-   "use": "Market share by country as bars, a ranked list of regions, users by country."
-  }
- ],
- "look": "A burnt orange coat with black stripes on dry straw-gold grass and green undergrowth, in warm, low sun.",
- "colours": [
-  {
-   "hex": "#9F885E",
-   "share": "34%"
-  },
-  {
-   "hex": "#49402C",
-   "share": "21%"
-  },
-  {
-   "hex": "#7F6F44",
-   "share": "12%"
-  },
-  {
-   "hex": "#B1966B",
-   "share": "9%"
-  },
-  {
-   "hex": "#585036",
-   "share": "9%"
-  },
-  {
-   "hex": "#6C6040",
-   "share": "8%"
-  },
-  {
-   "hex": "#CAAC84",
-   "share": "3%"
-  },
-  {
-   "hex": "#251E17",
-   "share": "3%"
-  }
- ],
- "motion": "Adults hunt alone and move between places over days, so motion can be steady and patient, with wide, unhurried travel.",
- "fits": [
-  "sports and fitness brands",
-  "maps and territory tools",
-  "conservation and charity sites"
- ],
- "careful": "Orange and black stripes read as warning or as a sports team, and a direct stare can feel aggressive.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
-  "author": "Tisha Mukherjee",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Bengal tiger"
+"name":"Bengal tiger",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Stripes that read as bars on a baseline, and home ranges that sit inside other home ranges across a wide forest.",
+"structures":[{"part":"dark stripes on a light coat","holds":"Many bars standing on one baseline.","use":"A bar chart drawn as stripes, daily activity as stripes, a loading state as stripes."},{"part":"nested home ranges","holds":"Small parts nested inside one large part.","use":"A manager's area holding team areas, nested budgets, a folder tree view."},{"part":"tiger counts by country","holds":"A ranking with one large value and several small ones.","use":"Market share by country as bars, a ranked list of regions, users by country."}],
+"look":"A burnt orange coat with black stripes on dry straw-gold grass and green undergrowth, in warm, low sun.",
+"colours":["#9F885E 34%","#49402C 21%","#7F6F44 12%","#B1966B 9%","#585036 9%","#6C6040 8%","#CAAC84 3%","#251E17 3%"],
+"motion":"Adults hunt alone and move between places over days, so motion can be steady and patient, with wide, unhurried travel.",
+"fits":["sports and fitness brands","maps and territory tools","conservation and charity sites"],
+"careful":"Orange and black stripes read as warning or as a sports team, and a direct stare can feel aggressive.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg","author":"Tisha Mukherjee","licence":"CC BY-SA 4.0"},
+"wikipedia":"Bengal tiger"
 }

@@ -1,75 +1,14 @@
 {
- "name": "Roman snail",
- "kind": "animal",
- "habitat": "Fields",
- "line": "A spiral shell of five to six whorls, a sealed opening for rest and a life measured in years give a design slow, patient pacing.",
- "structures": [
-  {
-   "part": "spiral shell of five to six whorls",
-   "holds": "A path that grows outward in turns.",
-   "use": "A year as a spiral, a long project as growing whorls, reading progress as a coil."
-  },
-  {
-   "part": "seal over the opening during hibernation",
-   "holds": "A paused state with the contents kept safe inside.",
-   "use": "A paused subscription as a sealed shell, a locked vault, a muted channel."
-  },
-  {
-   "part": "maturity at two to five years",
-   "holds": "One long span with a few milestones.",
-   "use": "A timeline in years with milestones, a loan or warranty period, a growth chart."
-  }
- ],
- "look": "Warm brown shell with darker brown stripes and a grey-beige textured body on a lush green grass blur, in soft warm daylight.",
- "colours": [
-  {
-   "hex": "#35470B",
-   "share": "18%"
-  },
-  {
-   "hex": "#496118",
-   "share": "16%"
-  },
-  {
-   "hex": "#957857",
-   "share": "14%"
-  },
-  {
-   "hex": "#AE967D",
-   "share": "12%"
-  },
-  {
-   "hex": "#7C5B38",
-   "share": "11%"
-  },
-  {
-   "hex": "#CCB995",
-   "share": "8%"
-  },
-  {
-   "hex": "#2C2B08",
-   "share": "8%"
-  },
-  {
-   "hex": "#643C1B",
-   "share": "6%"
-  },
-  {
-   "hex": "#67843C",
-   "share": "6%"
-  }
- ],
- "motion": "It matures over two to five years and seals its shell for long rests, so use slow, patient timing and let a sealed state open without hurry.",
- "fits": [
-  "savings and long-term goals",
-  "pause and focus apps",
-  "reading progress trackers"
- ],
- "careful": "A snail signals slowness, so a speed-sensitive product such as payments or speed tests will send the wrong message.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg",
-  "author": "Waugsberg",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Helix pomatia"
+"name":"Roman snail",
+"kind":"animal",
+"habitat":"Fields",
+"line":"A spiral shell of five to six whorls, a sealed opening for rest and a life measured in years give a design slow, patient pacing.",
+"structures":[{"part":"spiral shell of five to six whorls","holds":"A path that grows outward in turns.","use":"A year as a spiral, a long project as growing whorls, reading progress as a coil."},{"part":"seal over the opening during hibernation","holds":"A paused state with the contents kept safe inside.","use":"A paused subscription as a sealed shell, a locked vault, a muted channel."},{"part":"maturity at two to five years","holds":"One long span with a few milestones.","use":"A timeline in years with milestones, a loan or warranty period, a growth chart."}],
+"look":"Warm brown shell with darker brown stripes and a grey-beige textured body on a lush green grass blur, in soft warm daylight.",
+"colours":["#35470B 18%","#496118 16%","#957857 14%","#AE967D 12%","#7C5B38 11%","#CCB995 8%","#2C2B08 8%","#643C1B 6%","#67843C 6%"],
+"motion":"It matures over two to five years and seals its shell for long rests, so use slow, patient timing and let a sealed state open without hurry.",
+"fits":["savings and long-term goals","pause and focus apps","reading progress trackers"],
+"careful":"A snail signals slowness, so a speed-sensitive product such as payments or speed tests will send the wrong message.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg","author":"Waugsberg","licence":"CC BY-SA 3.0"},
+"wikipedia":"Helix pomatia"
 }

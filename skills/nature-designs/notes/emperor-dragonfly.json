@@ -1,75 +1,14 @@
 {
- "name": "Emperor dragonfly",
- "kind": "animal",
- "habitat": "Fields",
- "line": "A water-living larva, a flying adult and a guarded territory give a design two stages and clear ownership.",
- "structures": [
-  {
-   "part": "larva in the water, adult in the air",
-   "holds": "Two stages that live in two different places.",
-   "use": "A hidden build phase then a public launch, a project in draft then live, a split dashboard of below and above the surface."
-  },
-  {
-   "part": "territory held by the adult male",
-   "holds": "Regions that each have one owner.",
-   "use": "A map with zones owned by one user, a territory leaderboard, a shared workspace with owner marks."
-  },
-  {
-   "part": "a body made of a row of segments",
-   "holds": "Steps in order along one line.",
-   "use": "A ten-step progress bar, a vertical timeline, a stage tracker drawn as one body."
-  }
- ],
- "look": "Clear green-grey wings with fine dark veins and a cobalt blue banded body on a soft grass-green blur, in bright sunny daylight.",
- "colours": [
-  {
-   "hex": "#889A36",
-   "share": "42%"
-  },
-  {
-   "hex": "#9CA84F",
-   "share": "21%"
-  },
-  {
-   "hex": "#6D8525",
-   "share": "20%"
-  },
-  {
-   "hex": "#596F20",
-   "share": "8%"
-  },
-  {
-   "hex": "#918E87",
-   "share": "3%"
-  },
-  {
-   "hex": "#686865",
-   "share": "2%"
-  },
-  {
-   "hex": "#ABB0B3",
-   "share": "2%"
-  },
-  {
-   "hex": "#454433",
-   "share": "2%"
-  },
-  {
-   "hex": "#1B181B",
-   "share": "1%"
-  }
- ],
- "motion": "It flies high in search of prey and eats while flying, so use quick, continuous glides instead of stop and start motion.",
- "fits": [
-  "water and weather apps",
-  "project stage trackers",
-  "wetland and nature guides"
- ],
- "careful": "The fine wing veins look like noise at small sizes, and the strong blue can feel cold, so keep the veins for large areas.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Anax_imperator_qtl2.jpg",
-  "author": "Quartl",
-  "licence": "CC BY 3.0"
- },
- "wikipedia": "Emperor dragonfly"
+"name":"Emperor dragonfly",
+"kind":"animal",
+"habitat":"Fields",
+"line":"A water-living larva, a flying adult and a guarded territory give a design two stages and clear ownership.",
+"structures":[{"part":"larva in the water, adult in the air","holds":"Two stages that live in two different places.","use":"A hidden build phase then a public launch, a project in draft then live, a split dashboard of below and above the surface."},{"part":"territory held by the adult male","holds":"Regions that each have one owner.","use":"A map with zones owned by one user, a territory leaderboard, a shared workspace with owner marks."},{"part":"a body made of a row of segments","holds":"Steps in order along one line.","use":"A ten-step progress bar, a vertical timeline, a stage tracker drawn as one body."}],
+"look":"Clear green-grey wings with fine dark veins and a cobalt blue banded body on a soft grass-green blur, in bright sunny daylight.",
+"colours":["#889A36 42%","#9CA84F 21%","#6D8525 20%","#596F20 8%","#918E87 3%","#686865 2%","#ABB0B3 2%","#454433 2%","#1B181B 1%"],
+"motion":"It flies high in search of prey and eats while flying, so use quick, continuous glides instead of stop and start motion.",
+"fits":["water and weather apps","project stage trackers","wetland and nature guides"],
+"careful":"The fine wing veins look like noise at small sizes, and the strong blue can feel cold, so keep the veins for large areas.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Anax_imperator_qtl2.jpg","author":"Quartl","licence":"CC BY 3.0"},
+"wikipedia":"Emperor dragonfly"
 }

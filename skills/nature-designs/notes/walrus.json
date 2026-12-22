@@ -1,75 +1,14 @@
 {
- "name": "Walrus",
- "kind": "animal",
- "habitat": "Mountains",
- "line": "A bulky body with blubber, long tusks and whiskers, and a habit of hauling out on ice, teaches weight, protective layers and a few strong features.",
- "structures": [
-  {
-   "part": "a blubber layer under the skin",
-   "holds": "A protective layer over a core that stores energy and warmth.",
-   "use": "A card with a thick padding layer over a small note, a cache layer over a slow source, a savings buffer over spending."
-  },
-  {
-   "part": "two tusks used to pull the body out of the water",
-   "holds": "A pair of strong tools that bear the load.",
-   "use": "A pair of primary buttons that bear the main action, a two-column compare table, a pair of handles on a drawer."
-  },
-  {
-   "part": "a range that moves from the Chukchi Sea in summer to the Bering Sea in winter",
-   "holds": "A pair of places that swap by season.",
-   "use": "A travel planner with seasonal destinations, a pricing page with summer and winter rates, a map that moves a pin by season."
-  }
- ],
- "look": "Tan-brown wrinkled skin, pale ivory tusks and a dark muzzle in grey mist, with a pale blue iceberg behind and flat grey shore around.",
- "colours": [
-  {
-   "hex": "#CADDEA",
-   "share": "37%"
-  },
-  {
-   "hex": "#B1BDC7",
-   "share": "22%"
-  },
-  {
-   "hex": "#A9AFB3",
-   "share": "13%"
-  },
-  {
-   "hex": "#9D9C9A",
-   "share": "7%"
-  },
-  {
-   "hex": "#786660",
-   "share": "5%"
-  },
-  {
-   "hex": "#8B807A",
-   "share": "5%"
-  },
-  {
-   "hex": "#664B46",
-   "share": "4%"
-  },
-  {
-   "hex": "#4F2D2B",
-   "share": "4%"
-  },
-  {
-   "hex": "#321112",
-   "share": "3%"
-  }
- ],
- "motion": "It swims with sinuous whole-body movements and rests for long periods on shore and ice, so motion in an interface can be slow and heavy, with long rests and smooth rolling moves.",
- "fits": [
-  "outdoor and polar travel",
-  "insurance and protection products",
-  "documentary and nature media"
- ],
- "careful": "Deep wrinkles and a heavy face can read as gruff or tired, so use the soft grey mist and the pair of tusks as the signal and keep the face out of friendly consumer copy.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg",
-  "author": "Nixette",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Walrus"
+"name":"Walrus",
+"kind":"animal",
+"habitat":"Mountains",
+"line":"A bulky body with blubber, long tusks and whiskers, and a habit of hauling out on ice, teaches weight, protective layers and a few strong features.",
+"structures":[{"part":"a blubber layer under the skin","holds":"A protective layer over a core that stores energy and warmth.","use":"A card with a thick padding layer over a small note, a cache layer over a slow source, a savings buffer over spending."},{"part":"two tusks used to pull the body out of the water","holds":"A pair of strong tools that bear the load.","use":"A pair of primary buttons that bear the main action, a two-column compare table, a pair of handles on a drawer."},{"part":"a range that moves from the Chukchi Sea in summer to the Bering Sea in winter","holds":"A pair of places that swap by season.","use":"A travel planner with seasonal destinations, a pricing page with summer and winter rates, a map that moves a pin by season."}],
+"look":"Tan-brown wrinkled skin, pale ivory tusks and a dark muzzle in grey mist, with a pale blue iceberg behind and flat grey shore around.",
+"colours":["#CADDEA 37%","#B1BDC7 22%","#A9AFB3 13%","#9D9C9A 7%","#786660 5%","#8B807A 5%","#664B46 4%","#4F2D2B 4%","#321112 3%"],
+"motion":"It swims with sinuous whole-body movements and rests for long periods on shore and ice, so motion in an interface can be slow and heavy, with long rests and smooth rolling moves.",
+"fits":["outdoor and polar travel","insurance and protection products","documentary and nature media"],
+"careful":"Deep wrinkles and a heavy face can read as gruff or tired, so use the soft grey mist and the pair of tusks as the signal and keep the face out of friendly consumer copy.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg","author":"Nixette","licence":"CC BY-SA 4.0"},
+"wikipedia":"Walrus"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Nudibranch",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A striped body with a bright orange-red edge, where one border colour separates it from a close look-alike.",
- "structures": [
-  {
-   "part": "green stripes along a dark body",
-   "holds": "A set of parallel bands along one length.",
-   "use": "Striped progress bars, parallel timeline tracks, a layered ribbon chart."
-  },
-  {
-   "part": "a red-orange margin around the foot",
-   "holds": "One thing marked by its coloured edge.",
-   "use": "A selected card with an outline, an alert edge on a panel, an avatar ring that shows status."
-  },
-  {
-   "part": "one border that separates it from a look-alike",
-   "holds": "Two similar items that differ in one detail.",
-   "use": "A diff view that highlights one change, a plan comparison with one different row, a before and after with one marked difference."
-  }
- ],
- "look": "Dark green and black striped body with red-orange edges over a magenta-pink reef and cream and black sea squirts, saturated and bright.",
- "colours": [
-  {
-   "hex": "#07070A",
-   "share": "25%"
-  },
-  {
-   "hex": "#B26B73",
-   "share": "13%"
-  },
-  {
-   "hex": "#8A4E57",
-   "share": "12%"
-  },
-  {
-   "hex": "#292626",
-   "share": "11%"
-  },
-  {
-   "hex": "#653239",
-   "share": "9%"
-  },
-  {
-   "hex": "#384C46",
-   "share": "9%"
-  },
-  {
-   "hex": "#567568",
-   "share": "8%"
-  },
-  {
-   "hex": "#CA8DA2",
-   "share": "6%"
-  },
-  {
-   "hex": "#90A08D",
-   "share": "5%"
-  },
-  {
-   "hex": "#DDDAD7",
-   "share": "3%"
-  }
- ],
- "motion": "Colour carries this subject, so keep motion to a quiet fade.",
- "fits": [
-  "comparison and diff tools",
-  "colour and art sites",
-  "marine and dive guides"
- ],
- "careful": "Neon colours on a pink reef read as a toy, and red against green is hard for some viewers.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Nembrotha_kubaryana.jpg",
-  "author": "Nhobgood",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Nembrotha kubaryana"
+"name":"Nudibranch",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A striped body with a bright orange-red edge, where one border colour separates it from a close look-alike.",
+"structures":[{"part":"green stripes along a dark body","holds":"A set of parallel bands along one length.","use":"Striped progress bars, parallel timeline tracks, a layered ribbon chart."},{"part":"a red-orange margin around the foot","holds":"One thing marked by its coloured edge.","use":"A selected card with an outline, an alert edge on a panel, an avatar ring that shows status."},{"part":"one border that separates it from a look-alike","holds":"Two similar items that differ in one detail.","use":"A diff view that highlights one change, a plan comparison with one different row, a before and after with one marked difference."}],
+"look":"Dark green and black striped body with red-orange edges over a magenta-pink reef and cream and black sea squirts, saturated and bright.",
+"colours":["#07070A 25%","#B26B73 13%","#8A4E57 12%","#292626 11%","#653239 9%","#384C46 9%","#567568 8%","#CA8DA2 6%","#90A08D 5%","#DDDAD7 3%"],
+"motion":"Colour carries this subject, so keep motion to a quiet fade.",
+"fits":["comparison and diff tools","colour and art sites","marine and dive guides"],
+"careful":"Neon colours on a pink reef read as a toy, and red against green is hard for some viewers.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Nembrotha_kubaryana.jpg","author":"Nhobgood","licence":"CC BY-SA 3.0"},
+"wikipedia":"Nembrotha kubaryana"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Fly agaric",
- "kind": "fungus",
- "habitat": "Forest",
- "line": "Red caps with white warts, from small button to wide plate, give a design one loud signal and a growth series in one frame.",
- "structures": [
-  {
-   "part": "white warts on a red cap",
-   "holds": "Many small equal marks on one surface.",
-   "use": "A contribution grid as dots on a rounded card, a rating spread as small spots, completed tasks as a heatmap on a dome."
-  },
-  {
-   "part": "caps from small button to wide plate",
-   "holds": "One thing at several stages, in order.",
-   "use": "A plant or project as a row of cap sizes, a build pipeline from small to full, a level display that widens."
-  },
-  {
-   "part": "symbiosis with trees",
-   "holds": "Two partners that exchange with each other.",
-   "use": "A marketplace of buyers and sellers, a give and receive ledger, a shared budget between two people."
-  }
- ],
- "look": "A saturated red cap with white spots over dark green moss and grey lichen, in flat overcast light.",
- "colours": [
-  {
-   "hex": "#504C41",
-   "share": "16%"
-  },
-  {
-   "hex": "#6A6559",
-   "share": "15%"
-  },
-  {
-   "hex": "#38332A",
-   "share": "14%"
-  },
-  {
-   "hex": "#838170",
-   "share": "13%"
-  },
-  {
-   "hex": "#9FA190",
-   "share": "11%"
-  },
-  {
-   "hex": "#1B1813",
-   "share": "8%"
-  },
-  {
-   "hex": "#C3545F",
-   "share": "8%"
-  },
-  {
-   "hex": "#CAC5B4",
-   "share": "6%"
-  },
-  {
-   "hex": "#D9847A",
-   "share": "5%"
-  },
-  {
-   "hex": "#9C272D",
-   "share": "5%"
-  }
- ],
- "motion": "It fruits from the ground and a small button opens into a wide plate, so growth should read as opening outward and flattening in one direction.",
- "fits": [
-  "safety and warning labels",
-  "food and foraging guides",
-  "playful games"
- ],
- "careful": "Red with white spots reads as a children's book or a game and also signals poison, so on a serious product keep it to a small warning accent.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg",
-  "author": "Kieran Roy Powell",
-  "licence": "CC BY 4.0"
- },
- "wikipedia": "Amanita muscaria"
+"name":"Fly agaric",
+"kind":"fungus",
+"habitat":"Forest",
+"line":"Red caps with white warts, from small button to wide plate, give a design one loud signal and a growth series in one frame.",
+"structures":[{"part":"white warts on a red cap","holds":"Many small equal marks on one surface.","use":"A contribution grid as dots on a rounded card, a rating spread as small spots, completed tasks as a heatmap on a dome."},{"part":"caps from small button to wide plate","holds":"One thing at several stages, in order.","use":"A plant or project as a row of cap sizes, a build pipeline from small to full, a level display that widens."},{"part":"symbiosis with trees","holds":"Two partners that exchange with each other.","use":"A marketplace of buyers and sellers, a give and receive ledger, a shared budget between two people."}],
+"look":"A saturated red cap with white spots over dark green moss and grey lichen, in flat overcast light.",
+"colours":["#504C41 16%","#6A6559 15%","#38332A 14%","#838170 13%","#9FA190 11%","#1B1813 8%","#C3545F 8%","#CAC5B4 6%","#D9847A 5%","#9C272D 5%"],
+"motion":"It fruits from the ground and a small button opens into a wide plate, so growth should read as opening outward and flattening in one direction.",
+"fits":["safety and warning labels","food and foraging guides","playful games"],
+"careful":"Red with white spots reads as a children's book or a game and also signals poison, so on a serious product keep it to a small warning accent.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg","author":"Kieran Roy Powell","licence":"CC BY 4.0"},
+"wikipedia":"Amanita muscaria"
 }

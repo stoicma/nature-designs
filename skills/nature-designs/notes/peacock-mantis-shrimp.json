@@ -1,79 +1,14 @@
 {
- "name": "Peacock mantis shrimp",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A fast strike measured against all other animals, a U-shaped burrow, and blows repeated until the shell gives way.",
- "structures": [
-  {
-   "part": "the fastest recorded punch of any animal",
-   "holds": "One record value set against a baseline of others.",
-   "use": "A personal best marker against the average, a speed record flag, a benchmark bar with one outlier."
-  },
-  {
-   "part": "a U-shaped burrow",
-   "holds": "A path that goes in and comes back out near the start.",
-   "use": "A flow that leaves a screen and returns to it, a back and forth step view, a loop that finishes where it began."
-  },
-  {
-   "part": "repeated blows until the shell opens",
-   "holds": "Effort repeated until a threshold is reached.",
-   "use": "A progress meter filled by repeated taps, a streak of hits against a target, a health bar that drops with each action."
-  }
- ],
- "look": "Iridescent green, blue and red-orange on dark grey sand with pale speckles, with pink-lilac eyes, saturated colour on a dark neutral.",
- "colours": [
-  {
-   "hex": "#465861",
-   "share": "22%"
-  },
-  {
-   "hex": "#38464C",
-   "share": "22%"
-  },
-  {
-   "hex": "#262D33",
-   "share": "14%"
-  },
-  {
-   "hex": "#587079",
-   "share": "13%"
-  },
-  {
-   "hex": "#180E12",
-   "share": "13%"
-  },
-  {
-   "hex": "#78949A",
-   "share": "7%"
-  },
-  {
-   "hex": "#481A17",
-   "share": "4%"
-  },
-  {
-   "hex": "#BDCFCD",
-   "share": "2%"
-  },
-  {
-   "hex": "#686E2F",
-   "share": "2%"
-  },
-  {
-   "hex": "#96351B",
-   "share": "1%"
-  }
- ],
- "motion": "Its punch is the fastest recorded of any living animal, so motion can be a hard, instant strike after stillness, with almost no ease-in.",
- "fits": [
-  "gaming and sports apps",
-  "benchmark and speed tools",
-  "colour and optics products"
- ],
- "careful": "The rainbow shell colours read as a game or toy, and the strike and its nickname read as aggressive for a calm product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg",
-  "author": "Cédric Péneau",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Odontodactylus scyllarus"
+"name":"Peacock mantis shrimp",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A fast strike measured against all other animals, a U-shaped burrow, and blows repeated until the shell gives way.",
+"structures":[{"part":"the fastest recorded punch of any animal","holds":"One record value set against a baseline of others.","use":"A personal best marker against the average, a speed record flag, a benchmark bar with one outlier."},{"part":"a U-shaped burrow","holds":"A path that goes in and comes back out near the start.","use":"A flow that leaves a screen and returns to it, a back and forth step view, a loop that finishes where it began."},{"part":"repeated blows until the shell opens","holds":"Effort repeated until a threshold is reached.","use":"A progress meter filled by repeated taps, a streak of hits against a target, a health bar that drops with each action."}],
+"look":"Iridescent green, blue and red-orange on dark grey sand with pale speckles, with pink-lilac eyes, saturated colour on a dark neutral.",
+"colours":["#465861 22%","#38464C 22%","#262D33 14%","#587079 13%","#180E12 13%","#78949A 7%","#481A17 4%","#BDCFCD 2%","#686E2F 2%","#96351B 1%"],
+"motion":"Its punch is the fastest recorded of any living animal, so motion can be a hard, instant strike after stillness, with almost no ease-in.",
+"fits":["gaming and sports apps","benchmark and speed tools","colour and optics products"],
+"careful":"The rainbow shell colours read as a game or toy, and the strike and its nickname read as aggressive for a calm product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg","author":"Cédric Péneau","licence":"CC BY-SA 4.0"},
+"wikipedia":"Odontodactylus scyllarus"
 }

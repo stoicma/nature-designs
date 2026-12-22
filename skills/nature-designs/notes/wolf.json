@@ -1,75 +1,14 @@
 {
- "name": "Wolf",
- "kind": "animal",
- "habitat": "Forest",
- "line": "Pack structure by age, young that leave after one or two years and the howl give a design small teams in cold colours.",
- "structures": [
-  {
-   "part": "a pack of 5 to 11 family members",
-   "holds": "One group split into a few age bands.",
-   "use": "A team as three stacked bands, a family plan with adults and children, a seat list by role."
-  },
-  {
-   "part": "young that leave after 11 to 24 months",
-   "holds": "A time range that ends at a departure point.",
-   "use": "A trial period with a leave window, a mentoring programme timeline, a customer lifetime bar."
-  },
-  {
-   "part": "howling alone or in a group",
-   "holds": "A call that travels from one to many.",
-   "use": "A broadcast message to a group, a presence signal in a team chat, a status ping that reaches many."
-  }
- ],
- "look": "Mottled grey, tan and brown fur on white snow with bare dark twigs, in cold flat light.",
- "colours": [
-  {
-   "hex": "#E0E2E7",
-   "share": "58%"
-  },
-  {
-   "hex": "#B1AAA5",
-   "share": "7%"
-  },
-  {
-   "hex": "#A39588",
-   "share": "7%"
-  },
-  {
-   "hex": "#8D8174",
-   "share": "6%"
-  },
-  {
-   "hex": "#796C5E",
-   "share": "6%"
-  },
-  {
-   "hex": "#BFC0C6",
-   "share": "6%"
-  },
-  {
-   "hex": "#62564B",
-   "share": "5%"
-  },
-  {
-   "hex": "#4B3F36",
-   "share": "4%"
-  },
-  {
-   "hex": "#2F2621",
-   "share": "2%"
-  }
- ],
- "motion": "Packs may join for a while when prey is plentiful, so groups should form and dissolve quickly, with short joining motion.",
- "fits": [
-  "team and collaboration tools",
-  "family sharing apps",
-  "outdoor and winter brands"
- ],
- "careful": "Teeth and a steady stare read as aggressive, so in a calm product show fur, paws and group shapes instead of the face.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
-  "author": "Mas3cf",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Wolf"
+"name":"Wolf",
+"kind":"animal",
+"habitat":"Forest",
+"line":"Pack structure by age, young that leave after one or two years and the howl give a design small teams in cold colours.",
+"structures":[{"part":"a pack of 5 to 11 family members","holds":"One group split into a few age bands.","use":"A team as three stacked bands, a family plan with adults and children, a seat list by role."},{"part":"young that leave after 11 to 24 months","holds":"A time range that ends at a departure point.","use":"A trial period with a leave window, a mentoring programme timeline, a customer lifetime bar."},{"part":"howling alone or in a group","holds":"A call that travels from one to many.","use":"A broadcast message to a group, a presence signal in a team chat, a status ping that reaches many."}],
+"look":"Mottled grey, tan and brown fur on white snow with bare dark twigs, in cold flat light.",
+"colours":["#E0E2E7 58%","#B1AAA5 7%","#A39588 7%","#8D8174 6%","#796C5E 6%","#BFC0C6 6%","#62564B 5%","#4B3F36 4%","#2F2621 2%"],
+"motion":"Packs may join for a while when prey is plentiful, so groups should form and dissolve quickly, with short joining motion.",
+"fits":["team and collaboration tools","family sharing apps","outdoor and winter brands"],
+"careful":"Teeth and a steady stare read as aggressive, so in a calm product show fur, paws and group shapes instead of the face.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg","author":"Mas3cf","licence":"CC BY-SA 4.0"},
+"wikipedia":"Wolf"
 }

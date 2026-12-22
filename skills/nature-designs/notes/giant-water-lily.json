@@ -1,75 +1,14 @@
 {
- "name": "Giant water lily",
- "kind": "plant",
- "habitat": "Jungle",
- "line": "Leaves 3 metres wide that spread a heavy load, and flowers that open slowly from sunset over up to 48 hours.",
- "structures": [
-  {
-   "part": "wide floating leaf",
-   "holds": "A load shared evenly across many points.",
-   "use": "A workload spread across a week as one wide pad, a shared bill split evenly, a capacity meter."
-  },
-  {
-   "part": "flower that opens over 48 hours",
-   "holds": "One process that completes over a set span of time.",
-   "use": "A progress ring that opens like petals, a countdown for a limited offer, a download shown as a bloom."
-  },
-  {
-   "part": "all flowers in one phase per evening",
-   "holds": "A two-step sequence that flips for the whole plant at once.",
-   "use": "A day and night switch for the entire interface, a two-phase setup flow, a shift change."
-  }
- ],
- "look": "Pure white layered petals with a mirror reflection on dark blue-black water and a green pad in the corner, in soft, cool, even light.",
- "colours": [
-  {
-   "hex": "#191B16",
-   "share": "41%"
-  },
-  {
-   "hex": "#B9BABA",
-   "share": "12%"
-  },
-  {
-   "hex": "#575652",
-   "share": "10%"
-  },
-  {
-   "hex": "#D7D8D9",
-   "share": "9%"
-  },
-  {
-   "hex": "#444339",
-   "share": "8%"
-  },
-  {
-   "hex": "#273541",
-   "share": "7%"
-  },
-  {
-   "hex": "#6F7173",
-   "share": "6%"
-  },
-  {
-   "hex": "#979999",
-   "share": "5%"
-  },
-  {
-   "hex": "#64643A",
-   "share": "3%"
-  }
- ],
- "motion": "The flowers begin to open as the sun sets and take up to 48 hours to open fully, so opening should be very slow, with long easing.",
- "fits": [
-  "meditation and calm apps",
-  "spa and wellness brands",
-  "wedding and event sites"
- ],
- "careful": "Pale petals vanish on light pages, and the stillness can make a product feel passive, so it works best on a dark ground.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Victoria_amazonica_edit_1.jpg",
-  "author": "Bilby",
-  "licence": "CC BY 3.0"
- },
- "wikipedia": "Victoria amazonica"
+"name":"Giant water lily",
+"kind":"plant",
+"habitat":"Jungle",
+"line":"Leaves 3 metres wide that spread a heavy load, and flowers that open slowly from sunset over up to 48 hours.",
+"structures":[{"part":"wide floating leaf","holds":"A load shared evenly across many points.","use":"A workload spread across a week as one wide pad, a shared bill split evenly, a capacity meter."},{"part":"flower that opens over 48 hours","holds":"One process that completes over a set span of time.","use":"A progress ring that opens like petals, a countdown for a limited offer, a download shown as a bloom."},{"part":"all flowers in one phase per evening","holds":"A two-step sequence that flips for the whole plant at once.","use":"A day and night switch for the entire interface, a two-phase setup flow, a shift change."}],
+"look":"Pure white layered petals with a mirror reflection on dark blue-black water and a green pad in the corner, in soft, cool, even light.",
+"colours":["#191B16 41%","#B9BABA 12%","#575652 10%","#D7D8D9 9%","#444339 8%","#273541 7%","#6F7173 6%","#979999 5%","#64643A 3%"],
+"motion":"The flowers begin to open as the sun sets and take up to 48 hours to open fully, so opening should be very slow, with long easing.",
+"fits":["meditation and calm apps","spa and wellness brands","wedding and event sites"],
+"careful":"Pale petals vanish on light pages, and the stillness can make a product feel passive, so it works best on a dark ground.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Victoria_amazonica_edit_1.jpg","author":"Bilby","licence":"CC BY 3.0"},
+"wikipedia":"Victoria amazonica"
 }

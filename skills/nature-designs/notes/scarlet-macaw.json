@@ -1,79 +1,14 @@
 {
- "name": "Scarlet macaw",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Red, yellow and blue laid in clear bands across wing and tail, with a call that carries for many kilometres.",
- "structures": [
-  {
-   "part": "long graduated tail",
-   "holds": "A series of items in stepped lengths, short to long.",
-   "use": "A leaderboard as stepped bars, a tier list of plans, a set of sizes from short to long."
-  },
-  {
-   "part": "colour bands across the wing",
-   "holds": "Parts of a whole, stacked in order.",
-   "use": "A spending split as stacked colour bands, a week as bands of activity, a layered legend."
-  },
-  {
-   "part": "calls that carry for kilometres",
-   "holds": "One source and how far its signal reaches.",
-   "use": "An audience radius on a map, a broadcast status, a notification that goes to a whole group."
-  }
- ],
- "look": "A scarlet body with a yellow and blue wing on leafy green, with patches of pale sky behind, in bright daylight.",
- "colours": [
-  {
-   "hex": "#494C31",
-   "share": "22%"
-  },
-  {
-   "hex": "#363919",
-   "share": "19%"
-  },
-  {
-   "hex": "#5E613D",
-   "share": "18%"
-  },
-  {
-   "hex": "#7A7A59",
-   "share": "12%"
-  },
-  {
-   "hex": "#242711",
-   "share": "12%"
-  },
-  {
-   "hex": "#8C94AF",
-   "share": "5%"
-  },
-  {
-   "hex": "#AA9C6C",
-   "share": "4%"
-  },
-  {
-   "hex": "#C2C7D8",
-   "share": "3%"
-  },
-  {
-   "hex": "#4B5579",
-   "share": "3%"
-  },
-  {
-   "hex": "#BB4926",
-   "share": "2%"
-  }
- ],
- "motion": "It is seen as a single bird or a pair flying over the canopy, so movement can be sparse and wide, one bold element crossing at a steady pace.",
- "fits": [
-  "music and media apps",
-  "travel and tourism sites",
-  "language learning apps"
- ],
- "careful": "The full rainbow on one subject reads as a children's app or a party brand on a serious product, so use only one or two bands.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg",
-  "author": "Charles J. Sharp",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Scarlet macaw"
+"name":"Scarlet macaw",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Red, yellow and blue laid in clear bands across wing and tail, with a call that carries for many kilometres.",
+"structures":[{"part":"long graduated tail","holds":"A series of items in stepped lengths, short to long.","use":"A leaderboard as stepped bars, a tier list of plans, a set of sizes from short to long."},{"part":"colour bands across the wing","holds":"Parts of a whole, stacked in order.","use":"A spending split as stacked colour bands, a week as bands of activity, a layered legend."},{"part":"calls that carry for kilometres","holds":"One source and how far its signal reaches.","use":"An audience radius on a map, a broadcast status, a notification that goes to a whole group."}],
+"look":"A scarlet body with a yellow and blue wing on leafy green, with patches of pale sky behind, in bright daylight.",
+"colours":["#494C31 22%","#363919 19%","#5E613D 18%","#7A7A59 12%","#242711 12%","#8C94AF 5%","#AA9C6C 4%","#C2C7D8 3%","#4B5579 3%","#BB4926 2%"],
+"motion":"It is seen as a single bird or a pair flying over the canopy, so movement can be sparse and wide, one bold element crossing at a steady pace.",
+"fits":["music and media apps","travel and tourism sites","language learning apps"],
+"careful":"The full rainbow on one subject reads as a children's app or a party brand on a serious product, so use only one or two bands.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg","author":"Charles J. Sharp","licence":"CC BY-SA 4.0"},
+"wikipedia":"Scarlet macaw"
 }

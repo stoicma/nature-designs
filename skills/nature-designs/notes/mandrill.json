@@ -1,79 +1,14 @@
 {
- "name": "Mandrill",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Red and blue skin on the face, set against olive fur and a yellow beard, shows how colour can signal rank across a large group.",
- "structures": [
-  {
-   "part": "a horde of hundreds with dominant males at the centre",
-   "holds": "A core with an inner and an outer ring, ranked by distance from the centre.",
-   "use": "A leaderboard drawn as rings, a team map with a core and an edge, a priority inbox."
-  },
-  {
-   "part": "bright red and blue facial skin",
-   "holds": "A rank shown by the strength of a colour.",
-   "use": "A status badge whose colour deepens with level, a loyalty tier ring, a seller rating."
-  },
-  {
-   "part": "a horde that splits into two to four subgroups and then reunites",
-   "holds": "One group that forks and merges again.",
-   "use": "A shared workspace that splits into teams, a trip group that forks, a merged cart."
-  }
- ],
- "look": "Olive and charcoal fur, a yellow-orange beard, a red nose line with pale blue grooved cheeks, in soft daylight with blurred green leaves behind.",
- "colours": [
-  {
-   "hex": "#4F5046",
-   "share": "15%"
-  },
-  {
-   "hex": "#383838",
-   "share": "12%"
-  },
-  {
-   "hex": "#687543",
-   "share": "12%"
-  },
-  {
-   "hex": "#696562",
-   "share": "11%"
-  },
-  {
-   "hex": "#98A158",
-   "share": "10%"
-  },
-  {
-   "hex": "#85807B",
-   "share": "9%"
-  },
-  {
-   "hex": "#C1BDAF",
-   "share": "8%"
-  },
-  {
-   "hex": "#A29F9B",
-   "share": "8%"
-  },
-  {
-   "hex": "#1D1E21",
-   "share": "8%"
-  },
-  {
-   "hex": "#DBD9D4",
-   "share": "6%"
-  }
- ],
- "motion": "The horde moves together, splits into subgroups and joins again, and males come and go with the breeding season, so motion in an interface can be groups that drift apart and merge.",
- "fits": [
-  "ranked and gamified apps",
-  "community and loyalty platforms",
-  "team and org tools"
- ],
- "careful": "Bright red and blue side by side buzz and the face can read as aggressive, so use the two colours in small amounts and keep the animal out of serious products.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg",
-  "author": "Katma0601",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Mandrill"
+"name":"Mandrill",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Red and blue skin on the face, set against olive fur and a yellow beard, shows how colour can signal rank across a large group.",
+"structures":[{"part":"a horde of hundreds with dominant males at the centre","holds":"A core with an inner and an outer ring, ranked by distance from the centre.","use":"A leaderboard drawn as rings, a team map with a core and an edge, a priority inbox."},{"part":"bright red and blue facial skin","holds":"A rank shown by the strength of a colour.","use":"A status badge whose colour deepens with level, a loyalty tier ring, a seller rating."},{"part":"a horde that splits into two to four subgroups and then reunites","holds":"One group that forks and merges again.","use":"A shared workspace that splits into teams, a trip group that forks, a merged cart."}],
+"look":"Olive and charcoal fur, a yellow-orange beard, a red nose line with pale blue grooved cheeks, in soft daylight with blurred green leaves behind.",
+"colours":["#4F5046 15%","#383838 12%","#687543 12%","#696562 11%","#98A158 10%","#85807B 9%","#C1BDAF 8%","#A29F9B 8%","#1D1E21 8%","#DBD9D4 6%"],
+"motion":"The horde moves together, splits into subgroups and joins again, and males come and go with the breeding season, so motion in an interface can be groups that drift apart and merge.",
+"fits":["ranked and gamified apps","community and loyalty platforms","team and org tools"],
+"careful":"Bright red and blue side by side buzz and the face can read as aggressive, so use the two colours in small amounts and keep the animal out of serious products.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg","author":"Katma0601","licence":"CC BY-SA 4.0"},
+"wikipedia":"Mandrill"
 }

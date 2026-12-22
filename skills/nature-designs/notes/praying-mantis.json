@@ -1,71 +1,14 @@
 {
- "name": "Praying mantis",
- "kind": "animal",
- "habitat": "Fields",
- "line": "A calm resting pose that flips to a startling display, and colour that matches the grass, give a design hidden alerts and adaptive colour.",
- "structures": [
-  {
-   "part": "resting pose and the deimatic display",
-   "holds": "One calm state with a hidden alarm state.",
-   "use": "A quiet card that unfolds to reveal a warning, a security alert that expands, a status card with hidden eyespots."
-  },
-  {
-   "part": "green on fresh grass, brown on burnt grass",
-   "holds": "One thing set against its surroundings.",
-   "use": "A match score between an item and its background, a theme that adapts to a photo, a camouflaged or exposed marker."
-  },
-  {
-   "part": "female and male size ranges",
-   "holds": "Two ranges that overlap.",
-   "use": "Min and max range bars for two groups, a price range per plan, a salary band."
-  }
- ],
- "look": "Pale lime green body on a flat periwinkle blue ground with a deep plum cloth below, in soft bright light.",
- "colours": [
-  {
-   "hex": "#9AB3E7",
-   "share": "79%"
-  },
-  {
-   "hex": "#964067",
-   "share": "8%"
-  },
-  {
-   "hex": "#7C2E55",
-   "share": "4%"
-  },
-  {
-   "hex": "#5E613F",
-   "share": "2%"
-  },
-  {
-   "hex": "#C2CC73",
-   "share": "2%"
-  },
-  {
-   "hex": "#929A58",
-   "share": "2%"
-  },
-  {
-   "hex": "#7D819B",
-   "share": "1%"
-  },
-  {
-   "hex": "#312D23",
-   "share": "1%"
-  }
- ],
- "motion": "The head is very mobile and in a threat it spreads its wings and bends its legs to look larger, so a calm hold followed by a short sudden expansion and a slow return fits.",
- "fits": [
-  "security and alert tools",
-  "calm focus apps",
-  "outdoor and pest guides"
- ],
- "careful": "The raptorial legs and hunting stance can read as threatening, so use them sparingly on a health or friendly product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:European_praying_mantis_(Mantis_religiosa)_green_female_Dobruja.jpg",
-  "author": "Charles J. Sharp",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "European mantis"
+"name":"Praying mantis",
+"kind":"animal",
+"habitat":"Fields",
+"line":"A calm resting pose that flips to a startling display, and colour that matches the grass, give a design hidden alerts and adaptive colour.",
+"structures":[{"part":"resting pose and the deimatic display","holds":"One calm state with a hidden alarm state.","use":"A quiet card that unfolds to reveal a warning, a security alert that expands, a status card with hidden eyespots."},{"part":"green on fresh grass, brown on burnt grass","holds":"One thing set against its surroundings.","use":"A match score between an item and its background, a theme that adapts to a photo, a camouflaged or exposed marker."},{"part":"female and male size ranges","holds":"Two ranges that overlap.","use":"Min and max range bars for two groups, a price range per plan, a salary band."}],
+"look":"Pale lime green body on a flat periwinkle blue ground with a deep plum cloth below, in soft bright light.",
+"colours":["#9AB3E7 79%","#964067 8%","#7C2E55 4%","#5E613F 2%","#C2CC73 2%","#929A58 2%","#7D819B 1%","#312D23 1%"],
+"motion":"The head is very mobile and in a threat it spreads its wings and bends its legs to look larger, so a calm hold followed by a short sudden expansion and a slow return fits.",
+"fits":["security and alert tools","calm focus apps","outdoor and pest guides"],
+"careful":"The raptorial legs and hunting stance can read as threatening, so use them sparingly on a health or friendly product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:European_praying_mantis_(Mantis_religiosa)_green_female_Dobruja.jpg","author":"Charles J. Sharp","licence":"CC BY-SA 4.0"},
+"wikipedia":"European mantis"
 }

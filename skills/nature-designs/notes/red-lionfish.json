@@ -1,79 +1,14 @@
 {
- "name": "Red lionfish",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A hub of long spines fanning from one body, grouped by where they sit, and a spread across new waters.",
- "structures": [
-  {
-   "part": "spines fanning out from one body",
-   "holds": "Many lines radiating from a single centre.",
-   "use": "A radar chart of scores, a sunburst of categories, a fan menu of actions around a button."
-  },
-  {
-   "part": "13 dorsal, 2 pelvic and 3 anal spines",
-   "holds": "Counts grouped by position on one body.",
-   "use": "A stacked bar of counts by type, an inventory grouped by zone, a legend that shows how many fall in each group."
-  },
-  {
-   "part": "spread from the Indo-Pacific to new seas",
-   "holds": "A change that spreads outward from an origin over time.",
-   "use": "A map of adoption by region, a rollout tracker that lights up new places, an outbreak style spread view."
-  }
- ],
- "look": "White and dark red stripes with long banded fins against clear saturated turquoise, bright and cool.",
- "colours": [
-  {
-   "hex": "#33E4F9",
-   "share": "24%"
-  },
-  {
-   "hex": "#108EA2",
-   "share": "23%"
-  },
-  {
-   "hex": "#23C8DF",
-   "share": "22%"
-  },
-  {
-   "hex": "#1AA9BB",
-   "share": "19%"
-  },
-  {
-   "hex": "#38736F",
-   "share": "4%"
-  },
-  {
-   "hex": "#285351",
-   "share": "3%"
-  },
-  {
-   "hex": "#292B28",
-   "share": "2%"
-  },
-  {
-   "hex": "#6C5147",
-   "share": "2%"
-  },
-  {
-   "hex": "#8F8577",
-   "share": "2%"
-  },
-  {
-   "hex": "#97C4AE",
-   "share": "1%"
-  }
- ],
- "motion": "Larvae hatch 36 hours after fertilisation and the larval stage lasts about one month, so timing can start fast and then settle into long stages.",
- "fits": [
-  "radar and score dashboards",
-  "rollout and spread maps",
-  "safety and warning tools"
- ],
- "careful": "The venomous spines and invasive status read as danger, and red and white stripes can signal alarm on a calm product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg",
-  "author": "Jens Petersen,",
-  "licence": "CC BY 2.5"
- },
- "wikipedia": "Red lionfish"
+"name":"Red lionfish",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A hub of long spines fanning from one body, grouped by where they sit, and a spread across new waters.",
+"structures":[{"part":"spines fanning out from one body","holds":"Many lines radiating from a single centre.","use":"A radar chart of scores, a sunburst of categories, a fan menu of actions around a button."},{"part":"13 dorsal, 2 pelvic and 3 anal spines","holds":"Counts grouped by position on one body.","use":"A stacked bar of counts by type, an inventory grouped by zone, a legend that shows how many fall in each group."},{"part":"spread from the Indo-Pacific to new seas","holds":"A change that spreads outward from an origin over time.","use":"A map of adoption by region, a rollout tracker that lights up new places, an outbreak style spread view."}],
+"look":"White and dark red stripes with long banded fins against clear saturated turquoise, bright and cool.",
+"colours":["#33E4F9 24%","#108EA2 23%","#23C8DF 22%","#1AA9BB 19%","#38736F 4%","#285351 3%","#292B28 2%","#6C5147 2%","#8F8577 2%","#97C4AE 1%"],
+"motion":"Larvae hatch 36 hours after fertilisation and the larval stage lasts about one month, so timing can start fast and then settle into long stages.",
+"fits":["radar and score dashboards","rollout and spread maps","safety and warning tools"],
+"careful":"The venomous spines and invasive status read as danger, and red and white stripes can signal alarm on a calm product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg","author":"Jens Petersen,","licence":"CC BY 2.5"},
+"wikipedia":"Red lionfish"
 }

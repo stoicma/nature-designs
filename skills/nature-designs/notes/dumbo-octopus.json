@@ -1,79 +1,14 @@
 {
- "name": "Dumbo octopus",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A soft body with two ear-like fins that lives between 1,000 and 7,000 m, calm at rest and quick when disturbed.",
- "structures": [
-  {
-   "part": "a depth range of 1,000 to 7,000 m",
-   "holds": "A range with a lower and an upper limit.",
-   "use": "A price range slider, a healthy range band on a chart, a temperature range with both ends marked."
-  },
-  {
-   "part": "arms spread at rest, drawn in when disturbed",
-   "holds": "One thing with a relaxed state and a tight alert state.",
-   "use": "A calm dashboard that tightens when something goes wrong, a card that spreads out then contracts, an alert mode that pulls items together."
-  },
-  {
-   "part": "cirri that move food to the mouth",
-   "holds": "Many small inputs carried to one point.",
-   "use": "An inbox funnel, sources that feed into one total, an import queue that flows to one result."
-  }
- ],
- "look": "Soft lilac-pink and cream body with tan arms on near black, lit by one cool light.",
- "colours": [
-  {
-   "hex": "#0B0C0F",
-   "share": "72%"
-  },
-  {
-   "hex": "#C6C8D9",
-   "share": "4%"
-  },
-  {
-   "hex": "#E6ECE4",
-   "share": "4%"
-  },
-  {
-   "hex": "#756F66",
-   "share": "4%"
-  },
-  {
-   "hex": "#96A0D6",
-   "share": "3%"
-  },
-  {
-   "hex": "#BAB1AD",
-   "share": "3%"
-  },
-  {
-   "hex": "#978F84",
-   "share": "3%"
-  },
-  {
-   "hex": "#595144",
-   "share": "3%"
-  },
-  {
-   "hex": "#8185AA",
-   "share": "2%"
-  },
-  {
-   "hex": "#383124",
-   "share": "2%"
-  }
- ],
- "motion": "It crawls slowly along the seafloor and pushes off with a quick contraction when disturbed, so use slow easing by default and one fast push for alerts.",
- "fits": [
-  "calm dashboards",
-  "alert and monitoring tools",
-  "import and pipeline views"
- ],
- "careful": "The ear-like fins read as a cartoon mascot, and soft pastels on black can feel like a toy.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
-  "author": "NOAA Okeanos Explorer",
-  "licence": "Public domain"
- },
- "wikipedia": "Grimpoteuthis"
+"name":"Dumbo octopus",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A soft body with two ear-like fins that lives between 1,000 and 7,000 m, calm at rest and quick when disturbed.",
+"structures":[{"part":"a depth range of 1,000 to 7,000 m","holds":"A range with a lower and an upper limit.","use":"A price range slider, a healthy range band on a chart, a temperature range with both ends marked."},{"part":"arms spread at rest, drawn in when disturbed","holds":"One thing with a relaxed state and a tight alert state.","use":"A calm dashboard that tightens when something goes wrong, a card that spreads out then contracts, an alert mode that pulls items together."},{"part":"cirri that move food to the mouth","holds":"Many small inputs carried to one point.","use":"An inbox funnel, sources that feed into one total, an import queue that flows to one result."}],
+"look":"Soft lilac-pink and cream body with tan arms on near black, lit by one cool light.",
+"colours":["#0B0C0F 72%","#C6C8D9 4%","#E6ECE4 4%","#756F66 4%","#96A0D6 3%","#BAB1AD 3%","#978F84 3%","#595144 3%","#8185AA 2%","#383124 2%"],
+"motion":"It crawls slowly along the seafloor and pushes off with a quick contraction when disturbed, so use slow easing by default and one fast push for alerts.",
+"fits":["calm dashboards","alert and monitoring tools","import and pipeline views"],
+"careful":"The ear-like fins read as a cartoon mascot, and soft pastels on black can feel like a toy.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg","author":"NOAA Okeanos Explorer","licence":"Public domain"},
+"wikipedia":"Grimpoteuthis"
 }

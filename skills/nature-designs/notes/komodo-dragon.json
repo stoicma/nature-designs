@@ -1,75 +1,14 @@
 {
- "name": "Komodo dragon",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "The largest lizard, with a year of fixed breeding dates, slow growth over eight to eleven years and teeth that renew.",
- "structures": [
-  {
-   "part": "mating, laying and hatching dates",
-   "holds": "A row of dated events in one year.",
-   "use": "A year planner with fixed events, a seasonal campaign calendar, a farm calendar."
-  },
-  {
-   "part": "years from tree-dwelling young to adult",
-   "holds": "A path of stages that includes a shift of place.",
-   "use": "A level system where small starts become large, an account tier ladder, a child growth tracker."
-  },
-  {
-   "part": "about 60 teeth, often replaced",
-   "holds": "A set of many equal items that renew in turn.",
-   "use": "A rotating set of tasks, rolling subscription renewals, a calendar of rotating shifts."
-  }
- ],
- "look": "A grey-brown scaly body on pale grey gravel and dry soil, with a thin dry plant and a pink-yellow tongue, in flat, dull daylight.",
- "colours": [
-  {
-   "hex": "#9B8E80",
-   "share": "37%"
-  },
-  {
-   "hex": "#8C7F72",
-   "share": "16%"
-  },
-  {
-   "hex": "#B7AB9E",
-   "share": "12%"
-  },
-  {
-   "hex": "#7C7063",
-   "share": "12%"
-  },
-  {
-   "hex": "#695E52",
-   "share": "8%"
-  },
-  {
-   "hex": "#53493F",
-   "share": "5%"
-  },
-  {
-   "hex": "#393028",
-   "share": "4%"
-  },
-  {
-   "hex": "#1B140E",
-   "share": "3%"
-  },
-  {
-   "hex": "#CDC7C0",
-   "share": "2%"
-  }
- ],
- "motion": "It ambushes prey and takes years to mature, so motion can be a long wait with one short burst, and long growth shown across months.",
- "fits": [
-  "outdoor and expedition brands",
-  "security and risk tools",
-  "gaming and fantasy products"
- ],
- "careful": "The fearsome reputation, the teeth and the flicking tongue read as menace, so it fits dark games better than health or family products.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg",
-  "author": "James Jolokia (james1203)",
-  "licence": "CC BY 4.0"
- },
- "wikipedia": "Komodo dragon"
+"name":"Komodo dragon",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"The largest lizard, with a year of fixed breeding dates, slow growth over eight to eleven years and teeth that renew.",
+"structures":[{"part":"mating, laying and hatching dates","holds":"A row of dated events in one year.","use":"A year planner with fixed events, a seasonal campaign calendar, a farm calendar."},{"part":"years from tree-dwelling young to adult","holds":"A path of stages that includes a shift of place.","use":"A level system where small starts become large, an account tier ladder, a child growth tracker."},{"part":"about 60 teeth, often replaced","holds":"A set of many equal items that renew in turn.","use":"A rotating set of tasks, rolling subscription renewals, a calendar of rotating shifts."}],
+"look":"A grey-brown scaly body on pale grey gravel and dry soil, with a thin dry plant and a pink-yellow tongue, in flat, dull daylight.",
+"colours":["#9B8E80 37%","#8C7F72 16%","#B7AB9E 12%","#7C7063 12%","#695E52 8%","#53493F 5%","#393028 4%","#1B140E 3%","#CDC7C0 2%"],
+"motion":"It ambushes prey and takes years to mature, so motion can be a long wait with one short burst, and long growth shown across months.",
+"fits":["outdoor and expedition brands","security and risk tools","gaming and fantasy products"],
+"careful":"The fearsome reputation, the teeth and the flicking tongue read as menace, so it fits dark games better than health or family products.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg","author":"James Jolokia (james1203)","licence":"CC BY 4.0"},
+"wikipedia":"Komodo dragon"
 }

@@ -1,71 +1,14 @@
 {
- "name": "Blue whale",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "The largest animal ever expands its throat to take huge mouthfuls and only lunges at the densest krill patches.",
- "structures": [
-  {
-   "part": "throat grooves that let the skin expand",
-   "holds": "A compact fold that opens to many times its size and then closes.",
-   "use": "An accordion section that opens a long list, a card that expands to full detail, a sidebar that folds away."
-  },
-  {
-   "part": "feeding only in the thickest krill patches",
-   "holds": "A threshold, where effort pays off only above a minimum density.",
-   "use": "A heatmap that marks busy zones, an alert that fires above a set level, a map filter that shows only hot spots."
-  },
-  {
-   "part": "a light and dark wax layer laid in the ear each year",
-   "holds": "A stack of layers in time order, one per year, that gives an age.",
-   "use": "A history list with one row per year, a tree ring view of account age, a savings log by year."
-  }
- ],
- "look": "Blue-grey back on near-black deep blue water, with white spray and pale turquoise light under the surface near the head, seen from above.",
- "colours": [
-  {
-   "hex": "#0F1F26",
-   "share": "75%"
-  },
-  {
-   "hex": "#223139",
-   "share": "8%"
-  },
-  {
-   "hex": "#334047",
-   "share": "7%"
-  },
-  {
-   "hex": "#485458",
-   "share": "3%"
-  },
-  {
-   "hex": "#636E6F",
-   "share": "3%"
-  },
-  {
-   "hex": "#888B89",
-   "share": "2%"
-  },
-  {
-   "hex": "#B7B2AD",
-   "share": "1%"
-  },
-  {
-   "hex": "#E5E0D9",
-   "share": "1%"
-  }
- ],
- "motion": "It swims slowly at 2 to 8 km/h and speeds up only to lunge or flee, so motion in an interface can be slow and calm with one fast burst when it matters.",
- "fits": [
-  "data dashboards for large volumes",
-  "ocean and climate tools",
-  "storage and cloud products"
- ],
- "careful": "A huge dark empty field makes a screen feel cold and remote, so add one light anchor and keep key controls close to the centre.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
-  "author": "NOAA Photo Library",
-  "licence": "Public domain"
- },
- "wikipedia": "Blue whale"
+"name":"Blue whale",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"The largest animal ever expands its throat to take huge mouthfuls and only lunges at the densest krill patches.",
+"structures":[{"part":"throat grooves that let the skin expand","holds":"A compact fold that opens to many times its size and then closes.","use":"An accordion section that opens a long list, a card that expands to full detail, a sidebar that folds away."},{"part":"feeding only in the thickest krill patches","holds":"A threshold, where effort pays off only above a minimum density.","use":"A heatmap that marks busy zones, an alert that fires above a set level, a map filter that shows only hot spots."},{"part":"a light and dark wax layer laid in the ear each year","holds":"A stack of layers in time order, one per year, that gives an age.","use":"A history list with one row per year, a tree ring view of account age, a savings log by year."}],
+"look":"Blue-grey back on near-black deep blue water, with white spray and pale turquoise light under the surface near the head, seen from above.",
+"colours":["#0F1F26 75%","#223139 8%","#334047 7%","#485458 3%","#636E6F 3%","#888B89 2%","#B7B2AD 1%","#E5E0D9 1%"],
+"motion":"It swims slowly at 2 to 8 km/h and speeds up only to lunge or flee, so motion in an interface can be slow and calm with one fast burst when it matters.",
+"fits":["data dashboards for large volumes","ocean and climate tools","storage and cloud products"],
+"careful":"A huge dark empty field makes a screen feel cold and remote, so add one light anchor and keep key controls close to the centre.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg","author":"NOAA Photo Library","licence":"Public domain"},
+"wikipedia":"Blue whale"
 }

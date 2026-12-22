@@ -1,71 +1,14 @@
 {
- "name": "Common pheasant",
- "kind": "animal",
- "habitat": "Fields",
- "line": "One loud male next to a plain female, a very long tail and a colour change at ten weeks give a design strong contrasts.",
- "structures": [
-  {
-   "part": "bright male beside a mottled brown female",
-   "holds": "Two items compared, one loud and one quiet.",
-   "use": "A plan comparison with one featured tier and one plain, a before and after pair, a recommended item beside its alternatives."
-  },
-  {
-   "part": "a tail of almost 50 cm",
-   "holds": "One part that takes up a large share of the whole.",
-   "use": "A long bar where one segment fills half the total, rent as half a budget, file size by type."
-  },
-  {
-   "part": "bright feathers at about ten weeks",
-   "holds": "A timeline with one milestone where the look changes.",
-   "use": "A progress line where colour appears at one milestone, a level-up at week 10, a trial that turns into a paid plan."
-  }
- ],
- "look": "Copper, gold and chestnut feathers with a green-blue head and red face on a flat pale-brown soil ground, in soft even daylight.",
- "colours": [
-  {
-   "hex": "#B9A698",
-   "share": "68%"
-  },
-  {
-   "hex": "#A18D7F",
-   "share": "14%"
-  },
-  {
-   "hex": "#907C6E",
-   "share": "8%"
-  },
-  {
-   "hex": "#796257",
-   "share": "4%"
-  },
-  {
-   "hex": "#5B3D36",
-   "share": "2%"
-  },
-  {
-   "hex": "#35201C",
-   "share": "2%"
-  },
-  {
-   "hex": "#A46A4F",
-   "share": "1%"
-  },
-  {
-   "hex": "#874039",
-   "share": "1%"
-  }
- ],
- "motion": "Juveniles look like the female until bright feathers grow at about ten weeks, so hold a plain state and reveal colour once at a milestone.",
- "fits": [
-  "luxury and heritage brands",
-  "pricing and plan comparisons",
-  "nature guides"
- ],
- "careful": "The body carries many colours at once and the full palette reads as loud, so take only two of them.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_Oulu_20200524_02.jpg",
-  "author": "Estormiz",
-  "licence": "CC0"
- },
- "wikipedia": "Common pheasant"
+"name":"Common pheasant",
+"kind":"animal",
+"habitat":"Fields",
+"line":"One loud male next to a plain female, a very long tail and a colour change at ten weeks give a design strong contrasts.",
+"structures":[{"part":"bright male beside a mottled brown female","holds":"Two items compared, one loud and one quiet.","use":"A plan comparison with one featured tier and one plain, a before and after pair, a recommended item beside its alternatives."},{"part":"a tail of almost 50 cm","holds":"One part that takes up a large share of the whole.","use":"A long bar where one segment fills half the total, rent as half a budget, file size by type."},{"part":"bright feathers at about ten weeks","holds":"A timeline with one milestone where the look changes.","use":"A progress line where colour appears at one milestone, a level-up at week 10, a trial that turns into a paid plan."}],
+"look":"Copper, gold and chestnut feathers with a green-blue head and red face on a flat pale-brown soil ground, in soft even daylight.",
+"colours":["#B9A698 68%","#A18D7F 14%","#907C6E 8%","#796257 4%","#5B3D36 2%","#35201C 2%","#A46A4F 1%","#874039 1%"],
+"motion":"Juveniles look like the female until bright feathers grow at about ten weeks, so hold a plain state and reveal colour once at a milestone.",
+"fits":["luxury and heritage brands","pricing and plan comparisons","nature guides"],
+"careful":"The body carries many colours at once and the full palette reads as loud, so take only two of them.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_Oulu_20200524_02.jpg","author":"Estormiz","licence":"CC0"},
+"wikipedia":"Common pheasant"
 }

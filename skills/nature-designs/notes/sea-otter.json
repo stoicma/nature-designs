@@ -1,75 +1,14 @@
 {
- "name": "Sea otter",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "Dense fur that traps a layer of air, rafts of animals resting together and a rock used to open shells show layers, groups and tools in design.",
- "structures": [
-  {
-   "part": "fur with long guard hairs over short underfur",
-   "holds": "Two layers, a tough outer one that keeps an inner one dry.",
-   "use": "A privacy layer over sensitive data, a summary card over a detail drawer, a settings page with a basic layer and an advanced layer."
-  },
-  {
-   "part": "rafts of 10 to 100 animals",
-   "holds": "Many members in one group, with size from tens to thousands.",
-   "use": "Chat groups by interest, a trip planner for a group, a team space for each shift."
-  },
-  {
-   "part": "foraging periods in the morning, afternoon and around midnight, with rest in between",
-   "holds": "A repeating daily schedule with peaks and rests.",
-   "use": "A daily activity chart with morning and afternoon peaks, a food log by meal, a work timer with focus blocks and breaks."
-  }
- ],
- "look": "Pale cream and sand face fur, dark brown wet body fur and blue-green water, in warm low light on the face.",
- "colours": [
-  {
-   "hex": "#4D5A63",
-   "share": "26%"
-  },
-  {
-   "hex": "#3B484E",
-   "share": "17%"
-  },
-  {
-   "hex": "#606D77",
-   "share": "14%"
-  },
-  {
-   "hex": "#33302E",
-   "share": "11%"
-  },
-  {
-   "hex": "#1B1716",
-   "share": "9%"
-  },
-  {
-   "hex": "#87725C",
-   "share": "7%"
-  },
-  {
-   "hex": "#B09373",
-   "share": "6%"
-  },
-  {
-   "hex": "#604F3C",
-   "share": "6%"
-  },
-  {
-   "hex": "#D8B991",
-   "share": "5%"
-  }
- ],
- "motion": "It floats on its back, sculls with its feet and rolls in the water to wash its fur, so motion in an interface can be a slow float with a playful roll as feedback.",
- "fits": [
-  "wildlife and ocean charities",
-  "family and children's apps",
-  "outdoor and surf brands"
- ],
- "careful": "The soft face reads as cute and can make serious content look light, so keep it off finance and legal screens and use the fur texture and the raft layout instead.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg",
-  "author": "Marshal Hedin from San Diego",
-  "licence": "CC BY-SA 2.0"
- },
- "wikipedia": "Sea otter"
+"name":"Sea otter",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"Dense fur that traps a layer of air, rafts of animals resting together and a rock used to open shells show layers, groups and tools in design.",
+"structures":[{"part":"fur with long guard hairs over short underfur","holds":"Two layers, a tough outer one that keeps an inner one dry.","use":"A privacy layer over sensitive data, a summary card over a detail drawer, a settings page with a basic layer and an advanced layer."},{"part":"rafts of 10 to 100 animals","holds":"Many members in one group, with size from tens to thousands.","use":"Chat groups by interest, a trip planner for a group, a team space for each shift."},{"part":"foraging periods in the morning, afternoon and around midnight, with rest in between","holds":"A repeating daily schedule with peaks and rests.","use":"A daily activity chart with morning and afternoon peaks, a food log by meal, a work timer with focus blocks and breaks."}],
+"look":"Pale cream and sand face fur, dark brown wet body fur and blue-green water, in warm low light on the face.",
+"colours":["#4D5A63 26%","#3B484E 17%","#606D77 14%","#33302E 11%","#1B1716 9%","#87725C 7%","#B09373 6%","#604F3C 6%","#D8B991 5%"],
+"motion":"It floats on its back, sculls with its feet and rolls in the water to wash its fur, so motion in an interface can be a slow float with a playful roll as feedback.",
+"fits":["wildlife and ocean charities","family and children's apps","outdoor and surf brands"],
+"careful":"The soft face reads as cute and can make serious content look light, so keep it off finance and legal screens and use the fur texture and the raft layout instead.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg","author":"Marshal Hedin from San Diego","licence":"CC BY-SA 2.0"},
+"wikipedia":"Sea otter"
 }

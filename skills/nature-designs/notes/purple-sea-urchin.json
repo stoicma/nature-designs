@@ -1,75 +1,14 @@
 {
- "name": "Purple sea urchin",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A round body with spines out from the centre, a seasonal peak in autumn, and a life that can reach 70 years.",
- "structures": [
-  {
-   "part": "a round test with radiating spines",
-   "holds": "Many equal lines from one centre.",
-   "use": "A radial chart, a sunburst of categories, a dial with spokes."
-  },
-  {
-   "part": "gonad growth peaking in September and October",
-   "holds": "A season with one clear peak.",
-   "use": "A seasonal chart with the peak month highlighted, a harvest calendar, a best time to buy marker."
-  },
-  {
-   "part": "a life of up to 70 years",
-   "holds": "One very long span.",
-   "use": "A lifetime view with one spine per year, a long-term goal bar, a counter of years held."
-  }
- ],
- "look": "Saturated violet and magenta spines with pale tips on a mottled brown, orange and cream reef, lit by bright flash.",
- "colours": [
-  {
-   "hex": "#C5A078",
-   "share": "17%"
-  },
-  {
-   "hex": "#2E171F",
-   "share": "16%"
-  },
-  {
-   "hex": "#9A765A",
-   "share": "14%"
-  },
-  {
-   "hex": "#5B2352",
-   "share": "10%"
-  },
-  {
-   "hex": "#624739",
-   "share": "10%"
-  },
-  {
-   "hex": "#87448A",
-   "share": "9%"
-  },
-  {
-   "hex": "#E7CFBE",
-   "share": "9%"
-  },
-  {
-   "hex": "#B173BD",
-   "share": "8%"
-  },
-  {
-   "hex": "#D2A9DC",
-   "share": "7%"
-  }
- ],
- "motion": "It lives a slow life of up to 70 years, so keep changes slow and let a year be the unit.",
- "fits": [
-  "radial data dashboards",
-  "seasonal planners",
-  "long-term savings tools"
- ],
- "careful": "Sharp spines and saturated purple read as prickly, which is wrong for a gentle product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Urchin_(9398869414).jpg",
-  "author": "Ed Bierman from CA, usa",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Strongylocentrotus purpuratus"
+"name":"Purple sea urchin",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A round body with spines out from the centre, a seasonal peak in autumn, and a life that can reach 70 years.",
+"structures":[{"part":"a round test with radiating spines","holds":"Many equal lines from one centre.","use":"A radial chart, a sunburst of categories, a dial with spokes."},{"part":"gonad growth peaking in September and October","holds":"A season with one clear peak.","use":"A seasonal chart with the peak month highlighted, a harvest calendar, a best time to buy marker."},{"part":"a life of up to 70 years","holds":"One very long span.","use":"A lifetime view with one spine per year, a long-term goal bar, a counter of years held."}],
+"look":"Saturated violet and magenta spines with pale tips on a mottled brown, orange and cream reef, lit by bright flash.",
+"colours":["#C5A078 17%","#2E171F 16%","#9A765A 14%","#5B2352 10%","#624739 10%","#87448A 9%","#E7CFBE 9%","#B173BD 8%","#D2A9DC 7%"],
+"motion":"It lives a slow life of up to 70 years, so keep changes slow and let a year be the unit.",
+"fits":["radial data dashboards","seasonal planners","long-term savings tools"],
+"careful":"Sharp spines and saturated purple read as prickly, which is wrong for a gentle product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Urchin_(9398869414).jpg","author":"Ed Bierman from CA, usa","licence":"CC BY 2.0"},
+"wikipedia":"Strongylocentrotus purpuratus"
 }

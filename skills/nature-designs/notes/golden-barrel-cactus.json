@@ -1,79 +1,14 @@
 {
- "name": "Golden barrel cactus",
- "kind": "plant",
- "habitat": "Savannah",
- "line": "A round body with 21 to 35 ribs and rows of yellow spines, holding all the plant's water in one sphere.",
- "structures": [
-  {
-   "part": "21 to 35 pronounced ribs",
-   "holds": "Many equal segments around one centre.",
-   "use": "A pie of equal slices, a radial menu, a fitness dial with a segment for each day."
-  },
-  {
-   "part": "radial and central spines in a set pattern",
-   "holds": "A layered pattern of small marks around a point.",
-   "use": "A progress ring with tick marks, a dial with minor and major marks, a clock face."
-  },
-  {
-   "part": "flowers that appear only after many years",
-   "holds": "A long wait ending in one rare event.",
-   "use": "A milestone badge after years, a rare reward in a loyalty programme, a first goal reached after months."
-  }
- ],
- "look": "Deep green ribs with pale gold spines against grey stone, bright, direct, strong light.",
- "colours": [
-  {
-   "hex": "#7A715D",
-   "share": "14%"
-  },
-  {
-   "hex": "#605C46",
-   "share": "13%"
-  },
-  {
-   "hex": "#958A71",
-   "share": "12%"
-  },
-  {
-   "hex": "#474634",
-   "share": "12%"
-  },
-  {
-   "hex": "#B2A688",
-   "share": "11%"
-  },
-  {
-   "hex": "#D0C59E",
-   "share": "11%"
-  },
-  {
-   "hex": "#2A2F23",
-   "share": "10%"
-  },
-  {
-   "hex": "#101915",
-   "share": "8%"
-  },
-  {
-   "hex": "#EEE5C8",
-   "share": "7%"
-  },
-  {
-   "hex": "#7F9246",
-   "share": "2%"
-  }
- ],
- "motion": "It reaches flowering only after many years and the flowers last three days, so use a long slow build and a short bright reward.",
- "fits": [
-  "radial dials and dashboards",
-  "loyalty and milestone programmes",
-  "clock and timer apps"
- ],
- "careful": "The spines signal pain and danger, so keep them as small ticks and avoid sharp edges on touch targets.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Echinocactus_grusonii_(aka).jpg",
-  "author": "André Karwath aka Aka",
-  "licence": "CC BY-SA 2.5"
- },
- "wikipedia": "Kroenleinia grusonii"
+"name":"Golden barrel cactus",
+"kind":"plant",
+"habitat":"Savannah",
+"line":"A round body with 21 to 35 ribs and rows of yellow spines, holding all the plant's water in one sphere.",
+"structures":[{"part":"21 to 35 pronounced ribs","holds":"Many equal segments around one centre.","use":"A pie of equal slices, a radial menu, a fitness dial with a segment for each day."},{"part":"radial and central spines in a set pattern","holds":"A layered pattern of small marks around a point.","use":"A progress ring with tick marks, a dial with minor and major marks, a clock face."},{"part":"flowers that appear only after many years","holds":"A long wait ending in one rare event.","use":"A milestone badge after years, a rare reward in a loyalty programme, a first goal reached after months."}],
+"look":"Deep green ribs with pale gold spines against grey stone, bright, direct, strong light.",
+"colours":["#7A715D 14%","#605C46 13%","#958A71 12%","#474634 12%","#B2A688 11%","#D0C59E 11%","#2A2F23 10%","#101915 8%","#EEE5C8 7%","#7F9246 2%"],
+"motion":"It reaches flowering only after many years and the flowers last three days, so use a long slow build and a short bright reward.",
+"fits":["radial dials and dashboards","loyalty and milestone programmes","clock and timer apps"],
+"careful":"The spines signal pain and danger, so keep them as small ticks and avoid sharp edges on touch targets.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Echinocactus_grusonii_(aka).jpg","author":"André Karwath aka Aka","licence":"CC BY-SA 2.5"},
+"wikipedia":"Kroenleinia grusonii"
 }

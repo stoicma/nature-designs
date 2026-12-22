@@ -1,75 +1,14 @@
 {
- "name": "Giant sequoia",
- "kind": "plant",
- "habitat": "Forest",
- "line": "The largest trees on Earth, with thick fire-resistant bark and ages past 3,000 years, give a design scale, rings and a protective shell.",
- "structures": [
-  {
-   "part": "heights of 50 to 85 metres",
-   "holds": "One huge item against a small human baseline.",
-   "use": "A scale bar with a person icon, one giant number against the typical, a hero stat beside small comparisons."
-  },
-  {
-   "part": "an oldest tree of about 3,200 years",
-   "holds": "A long run of years read as rings.",
-   "use": "Tenure as rings, a long project history, a ledger of decades."
-  },
-  {
-   "part": "bark up to 90 cm thick",
-   "holds": "One thick shell around a core.",
-   "use": "A privacy layer around a core record, a safe with thick walls, an insured balance."
-  }
- ],
- "look": "A red-orange trunk under a dark green crown against blue sky, with dark conifers around, in bright sun and cool shade.",
- "colours": [
-  {
-   "hex": "#25311D",
-   "share": "20%"
-  },
-  {
-   "hex": "#444A32",
-   "share": "17%"
-  },
-  {
-   "hex": "#666743",
-   "share": "13%"
-  },
-  {
-   "hex": "#151814",
-   "share": "12%"
-  },
-  {
-   "hex": "#898D52",
-   "share": "9%"
-  },
-  {
-   "hex": "#9EBCF4",
-   "share": "8%"
-  },
-  {
-   "hex": "#7F848C",
-   "share": "7%"
-  },
-  {
-   "hex": "#E4E9EC",
-   "share": "7%"
-  },
-  {
-   "hex": "#BDB795",
-   "share": "7%"
-  }
- ],
- "motion": "The cones stay green and closed for up to 20 years and open mostly through insect damage or fire heat, so change is very slow and then sudden.",
- "fits": [
-  "pension and long-term savings apps",
-  "history and archive sites",
-  "environment and climate tools"
- ],
- "careful": "The shape forces a narrow tall crop, and without a human figure for scale it reads as an ordinary tree.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg",
-  "author": "Mike Murphy (talk · contribs)",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Sequoiadendron giganteum"
+"name":"Giant sequoia",
+"kind":"plant",
+"habitat":"Forest",
+"line":"The largest trees on Earth, with thick fire-resistant bark and ages past 3,000 years, give a design scale, rings and a protective shell.",
+"structures":[{"part":"heights of 50 to 85 metres","holds":"One huge item against a small human baseline.","use":"A scale bar with a person icon, one giant number against the typical, a hero stat beside small comparisons."},{"part":"an oldest tree of about 3,200 years","holds":"A long run of years read as rings.","use":"Tenure as rings, a long project history, a ledger of decades."},{"part":"bark up to 90 cm thick","holds":"One thick shell around a core.","use":"A privacy layer around a core record, a safe with thick walls, an insured balance."}],
+"look":"A red-orange trunk under a dark green crown against blue sky, with dark conifers around, in bright sun and cool shade.",
+"colours":["#25311D 20%","#444A32 17%","#666743 13%","#151814 12%","#898D52 9%","#9EBCF4 8%","#7F848C 7%","#E4E9EC 7%","#BDB795 7%"],
+"motion":"The cones stay green and closed for up to 20 years and open mostly through insect damage or fire heat, so change is very slow and then sudden.",
+"fits":["pension and long-term savings apps","history and archive sites","environment and climate tools"],
+"careful":"The shape forces a narrow tall crop, and without a human figure for scale it reads as an ordinary tree.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg","author":"Mike Murphy (talk · contribs)","licence":"CC BY-SA 3.0"},
+"wikipedia":"Sequoiadendron giganteum"
 }

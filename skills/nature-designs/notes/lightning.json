@@ -1,79 +1,14 @@
 {
- "name": "Lightning",
- "kind": "place",
- "habitat": "Places",
- "line": "One bright branching channel forms in a split second between two charged regions and heats the air to about 30,000 degrees Celsius.",
- "structures": [
-  {
-   "part": "a discharge channel that seeks the least blocked path",
-   "holds": "A path from one point to another that takes the least blocked way.",
-   "use": "A route finder, a shortest path in a flow chart, a payment path."
-  },
-  {
-   "part": "three forms by where it happens: in a cloud, between clouds, or cloud to ground",
-   "holds": "Three types sorted by where the start and end sit.",
-   "use": "A filter with three tabs, a message type split, a transfer between two accounts."
-  },
-  {
-   "part": "a lightning rod that carries a strike safely to the ground",
-   "holds": "A designated safe path that takes a surge away from what matters.",
-   "use": "A rate limit that catches a spike, a safeguard on a delete action, a backup warning."
-  }
- ],
- "look": "Deep violet and purple storm clouds lit from within, with white-blue bolts, a green light on a small tower and warm orange rail posts on a dark pier over a dark sea.",
- "colours": [
-  {
-   "hex": "#514B75",
-   "share": "20%"
-  },
-  {
-   "hex": "#655C8A",
-   "share": "19%"
-  },
-  {
-   "hex": "#7A72A4",
-   "share": "15%"
-  },
-  {
-   "hex": "#292437",
-   "share": "11%"
-  },
-  {
-   "hex": "#3D3955",
-   "share": "11%"
-  },
-  {
-   "hex": "#170F14",
-   "share": "8%"
-  },
-  {
-   "hex": "#9590BE",
-   "share": "8%"
-  },
-  {
-   "hex": "#BFBEDB",
-   "share": "3%"
-  },
-  {
-   "hex": "#422523",
-   "share": "2%"
-  },
-  {
-   "hex": "#354F5C",
-   "share": "2%"
-  }
- ],
- "motion": "A flash is near-instant and thunder follows, so motion in an interface can be a single sharp flash and then a slower echo after it.",
- "fits": [
-  "alerts and monitoring tools",
-  "energy and utility apps",
-  "weather and storm trackers"
- ],
- "careful": "Constant bolts and flashes feel alarming, so use one flash rarely for a real event and keep everything else calm.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
-  "author": "Maxime Raynal from France",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Lightning"
+"name":"Lightning",
+"kind":"place",
+"habitat":"Places",
+"line":"One bright branching channel forms in a split second between two charged regions and heats the air to about 30,000 degrees Celsius.",
+"structures":[{"part":"a discharge channel that seeks the least blocked path","holds":"A path from one point to another that takes the least blocked way.","use":"A route finder, a shortest path in a flow chart, a payment path."},{"part":"three forms by where it happens: in a cloud, between clouds, or cloud to ground","holds":"Three types sorted by where the start and end sit.","use":"A filter with three tabs, a message type split, a transfer between two accounts."},{"part":"a lightning rod that carries a strike safely to the ground","holds":"A designated safe path that takes a surge away from what matters.","use":"A rate limit that catches a spike, a safeguard on a delete action, a backup warning."}],
+"look":"Deep violet and purple storm clouds lit from within, with white-blue bolts, a green light on a small tower and warm orange rail posts on a dark pier over a dark sea.",
+"colours":["#514B75 20%","#655C8A 19%","#7A72A4 15%","#292437 11%","#3D3955 11%","#170F14 8%","#9590BE 8%","#BFBEDB 3%","#422523 2%","#354F5C 2%"],
+"motion":"A flash is near-instant and thunder follows, so motion in an interface can be a single sharp flash and then a slower echo after it.",
+"fits":["alerts and monitoring tools","energy and utility apps","weather and storm trackers"],
+"careful":"Constant bolts and flashes feel alarming, so use one flash rarely for a real event and keep everything else calm.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg","author":"Maxime Raynal from France","licence":"CC BY 2.0"},
+"wikipedia":"Lightning"
 }

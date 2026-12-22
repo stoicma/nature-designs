@@ -1,79 +1,14 @@
 {
- "name": "Sunda pangolin",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Overlapping rows of keratin scales that close into a ball when danger comes, on a shy animal that feeds at night.",
- "structures": [
-  {
-   "part": "rows of keratin scales",
-   "holds": "Many equal plates arranged in rows.",
-   "use": "A set of tags or achievements as scales, a card stack with overlap, a tile-style gallery."
-  },
-  {
-   "part": "rolling into a ball",
-   "holds": "An open state and a closed state of one thing.",
-   "use": "A privacy mode that curls the screen shut, a card that collapses to a summary, a locked wallet state."
-  },
-  {
-   "part": "mother's range shrinking during care",
-   "holds": "An area that narrows over a set period.",
-   "use": "A map circle that narrows over three months, a budget radius that shrinks as a goal nears, a leave tracker."
-  }
- ],
- "look": "A brown scaled body with a pale pink snout on a dark forest floor of dry fronds and mossy logs, in dim, warm flash light.",
- "colours": [
-  {
-   "hex": "#977554",
-   "share": "13%"
-  },
-  {
-   "hex": "#644C30",
-   "share": "13%"
-  },
-  {
-   "hex": "#7F6043",
-   "share": "13%"
-  },
-  {
-   "hex": "#0F0B07",
-   "share": "13%"
-  },
-  {
-   "hex": "#AF8B69",
-   "share": "13%"
-  },
-  {
-   "hex": "#4D3822",
-   "share": "11%"
-  },
-  {
-   "hex": "#C8A685",
-   "share": "9%"
-  },
-  {
-   "hex": "#322115",
-   "share": "9%"
-  },
-  {
-   "hex": "#E7CBAA",
-   "share": "4%"
-  },
-  {
-   "hex": "#5E1B0D",
-   "share": "1%"
-  }
- ],
- "motion": "It rolls into a ball when in danger, so a protective state can be one quick tightening, held until the danger passes.",
- "fits": [
-  "privacy and security apps",
-  "insurance and protection products",
-  "packaging and craft brands"
- ],
- "careful": "Brown on brown loses contrast in a dim photo, so the scale pattern needs one light accent to stay readable.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Pangolin_borneo.jpg",
-  "author": "Piekfrosch, German Wikipedia",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Sunda pangolin"
+"name":"Sunda pangolin",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Overlapping rows of keratin scales that close into a ball when danger comes, on a shy animal that feeds at night.",
+"structures":[{"part":"rows of keratin scales","holds":"Many equal plates arranged in rows.","use":"A set of tags or achievements as scales, a card stack with overlap, a tile-style gallery."},{"part":"rolling into a ball","holds":"An open state and a closed state of one thing.","use":"A privacy mode that curls the screen shut, a card that collapses to a summary, a locked wallet state."},{"part":"mother's range shrinking during care","holds":"An area that narrows over a set period.","use":"A map circle that narrows over three months, a budget radius that shrinks as a goal nears, a leave tracker."}],
+"look":"A brown scaled body with a pale pink snout on a dark forest floor of dry fronds and mossy logs, in dim, warm flash light.",
+"colours":["#977554 13%","#644C30 13%","#7F6043 13%","#0F0B07 13%","#AF8B69 13%","#4D3822 11%","#C8A685 9%","#322115 9%","#E7CBAA 4%","#5E1B0D 1%"],
+"motion":"It rolls into a ball when in danger, so a protective state can be one quick tightening, held until the danger passes.",
+"fits":["privacy and security apps","insurance and protection products","packaging and craft brands"],
+"careful":"Brown on brown loses contrast in a dim photo, so the scale pattern needs one light accent to stay readable.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Pangolin_borneo.jpg","author":"Piekfrosch, German Wikipedia","licence":"CC BY-SA 3.0"},
+"wikipedia":"Sunda pangolin"
 }

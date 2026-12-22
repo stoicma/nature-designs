@@ -1,79 +1,14 @@
 {
- "name": "Leafy seadragon",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A body with leaf-shaped growths that only hide it, tiny clear fins that do the moving, and a colour that follows its state.",
- "structures": [
-  {
-   "part": "leaf-like protrusions used only as camouflage",
-   "holds": "A central stem with many small side branches.",
-   "use": "A conversation thread with replies, a timeline with side events, a mind map with branching notes."
-  },
-  {
-   "part": "colour set by diet, age, place and stress",
-   "holds": "One output set by several inputs.",
-   "use": "A score broken into its causes, a mood colour built from sleep and stress, a status colour that reflects context."
-  },
-  {
-   "part": "almost transparent fins that barely move",
-   "holds": "A calm surface with a small signal of ongoing work.",
-   "use": "A quiet screen with one small pulsing dot, a background sync that shows a faint ripple, a calm dashboard with a single live marker."
-  }
- ],
- "look": "Amber, gold and olive-brown leaf shapes with purple edges on deep teal-blue water, low warm light on cool dark.",
- "colours": [
-  {
-   "hex": "#070D22",
-   "share": "25%"
-  },
-  {
-   "hex": "#0B2642",
-   "share": "18%"
-  },
-  {
-   "hex": "#164764",
-   "share": "16%"
-  },
-  {
-   "hex": "#186787",
-   "share": "15%"
-  },
-  {
-   "hex": "#6B4F37",
-   "share": "6%"
-  },
-  {
-   "hex": "#96763E",
-   "share": "4%"
-  },
-  {
-   "hex": "#7E6E69",
-   "share": "4%"
-  },
-  {
-   "hex": "#443029",
-   "share": "4%"
-  },
-  {
-   "hex": "#A79784",
-   "share": "4%"
-  },
-  {
-   "hex": "#D6BC75",
-   "share": "3%"
-  }
- ],
- "motion": "It moves sedately on tiny clear fins that undulate, so motion should be slow and small, like drifting seaweed.",
- "fits": [
-  "calm wellbeing apps",
-  "threaded discussion tools",
-  "status and sync indicators"
- ],
- "careful": "The busy, irregular outline makes layouts noisy, and because it is camouflage, a screen that copies it hides its own controls.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg",
-  "author": "James Rosindell",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Leafy seadragon"
+"name":"Leafy seadragon",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A body with leaf-shaped growths that only hide it, tiny clear fins that do the moving, and a colour that follows its state.",
+"structures":[{"part":"leaf-like protrusions used only as camouflage","holds":"A central stem with many small side branches.","use":"A conversation thread with replies, a timeline with side events, a mind map with branching notes."},{"part":"colour set by diet, age, place and stress","holds":"One output set by several inputs.","use":"A score broken into its causes, a mood colour built from sleep and stress, a status colour that reflects context."},{"part":"almost transparent fins that barely move","holds":"A calm surface with a small signal of ongoing work.","use":"A quiet screen with one small pulsing dot, a background sync that shows a faint ripple, a calm dashboard with a single live marker."}],
+"look":"Amber, gold and olive-brown leaf shapes with purple edges on deep teal-blue water, low warm light on cool dark.",
+"colours":["#070D22 25%","#0B2642 18%","#164764 16%","#186787 15%","#6B4F37 6%","#96763E 4%","#7E6E69 4%","#443029 4%","#A79784 4%","#D6BC75 3%"],
+"motion":"It moves sedately on tiny clear fins that undulate, so motion should be slow and small, like drifting seaweed.",
+"fits":["calm wellbeing apps","threaded discussion tools","status and sync indicators"],
+"careful":"The busy, irregular outline makes layouts noisy, and because it is camouflage, a screen that copies it hides its own controls.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg","author":"James Rosindell","licence":"CC BY-SA 4.0"},
+"wikipedia":"Leafy seadragon"
 }

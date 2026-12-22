@@ -1,71 +1,14 @@
 {
- "name": "Common starling",
- "kind": "animal",
- "habitat": "Fields",
- "line": "Large flocks, a speckled coat that wears down over the year and a bill that changes colour give a design shared motion and seasonal change.",
- "structures": [
-  {
-   "part": "flock that wheels and turns in unison",
-   "holds": "Many equal items moving as one group.",
-   "use": "A live crowd of users as dots, a cluster of notifications that moves together, a flock-style loading state."
-  },
-  {
-   "part": "white feather tips wearing off",
-   "holds": "A count that falls over time.",
-   "use": "A freshness meter that goes from spotted to plain, remaining time as spots that disappear, a warranty counting down."
-  },
-  {
-   "part": "bill dark in winter, yellow in summer",
-   "holds": "One signal that switches between two seasonal states.",
-   "use": "A season mark shown by accent colour, a theme tied to the time of year, a status chip."
-  }
- ],
- "look": "Black-green plumage glossed purple and green with cream flecks and a yellow bill on a sunlit lawn, in bright, crisp daylight.",
- "colours": [
-  {
-   "hex": "#969D68",
-   "share": "35%"
-  },
-  {
-   "hex": "#818D4A",
-   "share": "18%"
-  },
-  {
-   "hex": "#ADB181",
-   "share": "18%"
-  },
-  {
-   "hex": "#6A743C",
-   "share": "10%"
-  },
-  {
-   "hex": "#C7C7A6",
-   "share": "7%"
-  },
-  {
-   "hex": "#505353",
-   "share": "5%"
-  },
-  {
-   "hex": "#6D7071",
-   "share": "4%"
-  },
-  {
-   "hex": "#32363D",
-   "share": "3%"
-  }
- ],
- "motion": "Flocks take off almost together and turn in unison, so items should start and ease together instead of one by one.",
- "fits": [
-  "live activity and crowd maps",
-  "audio and voice apps",
-  "social and community feeds"
- ],
- "careful": "Oil-slick black only works with gradients, and flat black cards lose all the character.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Common_starling_(Sturnus_vulgaris)_breeding_male_Marken.jpg",
-  "author": "Charles J. Sharp",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Common starling"
+"name":"Common starling",
+"kind":"animal",
+"habitat":"Fields",
+"line":"Large flocks, a speckled coat that wears down over the year and a bill that changes colour give a design shared motion and seasonal change.",
+"structures":[{"part":"flock that wheels and turns in unison","holds":"Many equal items moving as one group.","use":"A live crowd of users as dots, a cluster of notifications that moves together, a flock-style loading state."},{"part":"white feather tips wearing off","holds":"A count that falls over time.","use":"A freshness meter that goes from spotted to plain, remaining time as spots that disappear, a warranty counting down."},{"part":"bill dark in winter, yellow in summer","holds":"One signal that switches between two seasonal states.","use":"A season mark shown by accent colour, a theme tied to the time of year, a status chip."}],
+"look":"Black-green plumage glossed purple and green with cream flecks and a yellow bill on a sunlit lawn, in bright, crisp daylight.",
+"colours":["#969D68 35%","#818D4A 18%","#ADB181 18%","#6A743C 10%","#C7C7A6 7%","#505353 5%","#6D7071 4%","#32363D 3%"],
+"motion":"Flocks take off almost together and turn in unison, so items should start and ease together instead of one by one.",
+"fits":["live activity and crowd maps","audio and voice apps","social and community feeds"],
+"careful":"Oil-slick black only works with gradients, and flat black cards lose all the character.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Common_starling_(Sturnus_vulgaris)_breeding_male_Marken.jpg","author":"Charles J. Sharp","licence":"CC BY-SA 4.0"},
+"wikipedia":"Common starling"
 }

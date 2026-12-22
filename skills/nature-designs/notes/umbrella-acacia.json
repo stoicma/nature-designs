@@ -1,75 +1,14 @@
 {
- "name": "Umbrella acacia",
- "kind": "plant",
- "habitat": "Savannah",
- "line": "A flat wide canopy on one slim trunk, with paired thorns and coiled pods, built for shade and dry spells.",
- "structures": [
-  {
-   "part": "a broad flat canopy on one trunk",
-   "holds": "A small visible base holding a much wider top.",
-   "use": "A top navigation bar spreading over page content, a dashboard header that covers many cards, a shaded section above a list."
-  },
-  {
-   "part": "paired thorns, one long and one short",
-   "holds": "Two linked items that always come together.",
-   "use": "A before and after pair on a card, a plan and its actual figure, two-column comparisons."
-  },
-  {
-   "part": "tolerance of drought, heat and frost",
-   "holds": "A range with limits on both ends.",
-   "use": "A safe operating range gauge, a temperature or stress band, a budget with a floor and a ceiling."
-  }
- ],
- "look": "Olive green canopy over a dark twisted trunk and dry golden grass under a pale white sky, hazy and soft.",
- "colours": [
-  {
-   "hex": "#FDFDF3",
-   "share": "25%"
-  },
-  {
-   "hex": "#D8B374",
-   "share": "18%"
-  },
-  {
-   "hex": "#907B47",
-   "share": "14%"
-  },
-  {
-   "hex": "#76623C",
-   "share": "12%"
-  },
-  {
-   "hex": "#AF9453",
-   "share": "11%"
-  },
-  {
-   "hex": "#5B4731",
-   "share": "8%"
-  },
-  {
-   "hex": "#35261D",
-   "share": "5%"
-  },
-  {
-   "hex": "#D7D0C9",
-   "share": "3%"
-  },
-  {
-   "hex": "#AD9F90",
-   "share": "3%"
-  }
- ],
- "motion": "It grows slowly in poor conditions, so transitions are gentle and patient.",
- "fits": [
-  "shade and shelter products",
-  "environment and weather apps",
-  "navigation-heavy dashboards"
- ],
- "careful": "A wide flat canopy sets a strong horizontal and a dull palette, which can make a lively product look tired.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Vachellia_(ex_Acacia)_tortilis.jpg",
-  "author": "Robur.q",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Vachellia tortilis"
+"name":"Umbrella acacia",
+"kind":"plant",
+"habitat":"Savannah",
+"line":"A flat wide canopy on one slim trunk, with paired thorns and coiled pods, built for shade and dry spells.",
+"structures":[{"part":"a broad flat canopy on one trunk","holds":"A small visible base holding a much wider top.","use":"A top navigation bar spreading over page content, a dashboard header that covers many cards, a shaded section above a list."},{"part":"paired thorns, one long and one short","holds":"Two linked items that always come together.","use":"A before and after pair on a card, a plan and its actual figure, two-column comparisons."},{"part":"tolerance of drought, heat and frost","holds":"A range with limits on both ends.","use":"A safe operating range gauge, a temperature or stress band, a budget with a floor and a ceiling."}],
+"look":"Olive green canopy over a dark twisted trunk and dry golden grass under a pale white sky, hazy and soft.",
+"colours":["#FDFDF3 25%","#D8B374 18%","#907B47 14%","#76623C 12%","#AF9453 11%","#5B4731 8%","#35261D 5%","#D7D0C9 3%","#AD9F90 3%"],
+"motion":"It grows slowly in poor conditions, so transitions are gentle and patient.",
+"fits":["shade and shelter products","environment and weather apps","navigation-heavy dashboards"],
+"careful":"A wide flat canopy sets a strong horizontal and a dull palette, which can make a lively product look tired.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Vachellia_(ex_Acacia)_tortilis.jpg","author":"Robur.q","licence":"CC BY-SA 3.0"},
+"wikipedia":"Vachellia tortilis"
 }

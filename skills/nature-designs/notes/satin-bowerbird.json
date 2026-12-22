@@ -1,79 +1,14 @@
 {
- "name": "Satin bowerbird",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "A glossy blue-black bird set between two walls of twigs, with a slow climb to full adult colour over seven or eight years.",
- "structures": [
-  {
-   "part": "twig walls with blue items on the ground",
-   "holds": "One chosen item set between two framing walls.",
-   "use": "A hero product framed between two columns, a profile centred in a corridor, a detail view with strong gutters."
-  },
-  {
-   "part": "seven or eight years to adult colour",
-   "holds": "A ladder of stages with a long wait for the last.",
-   "use": "A level system with a slow final tier, an account age bar, a skill ladder."
-  },
-  {
-   "part": "nesting steps from egg to dispersal",
-   "holds": "A timeline of dated steps.",
-   "use": "A lifecycle timeline, a project plan with fixed lags, a growth tracker."
-  }
- ],
- "look": "A glossy blue-black bird in the dark centre between pale straw-coloured twigs, with blue bits on the ground and bright green foliage behind, in shaded, saturated light.",
- "colours": [
-  {
-   "hex": "#2B2C1E",
-   "share": "18%"
-  },
-  {
-   "hex": "#0F0F10",
-   "share": "17%"
-  },
-  {
-   "hex": "#564D3B",
-   "share": "14%"
-  },
-  {
-   "hex": "#817A55",
-   "share": "12%"
-  },
-  {
-   "hex": "#1C4712",
-   "share": "9%"
-  },
-  {
-   "hex": "#2E6E1F",
-   "share": "9%"
-  },
-  {
-   "hex": "#449C28",
-   "share": "7%"
-  },
-  {
-   "hex": "#AEB48C",
-   "share": "7%"
-  },
-  {
-   "hex": "#64D126",
-   "share": "4%"
-  },
-  {
-   "hex": "#3E77B9",
-   "share": "4%"
-  }
- ],
- "motion": "It takes years to reach full colour, so change is slow and quiet progress beats sudden effects.",
- "fits": [
-  "profile and dating apps",
-  "gift and collectible shops",
-  "art and craft marketplaces"
- ],
- "careful": "A black bird on dark green has low contrast, and the blue is only a small accent, so one blue accent must carry the whole design.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_at_Bower_6533.jpg",
-  "author": "JJ Harrison",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Satin bowerbird"
+"name":"Satin bowerbird",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"A glossy blue-black bird set between two walls of twigs, with a slow climb to full adult colour over seven or eight years.",
+"structures":[{"part":"twig walls with blue items on the ground","holds":"One chosen item set between two framing walls.","use":"A hero product framed between two columns, a profile centred in a corridor, a detail view with strong gutters."},{"part":"seven or eight years to adult colour","holds":"A ladder of stages with a long wait for the last.","use":"A level system with a slow final tier, an account age bar, a skill ladder."},{"part":"nesting steps from egg to dispersal","holds":"A timeline of dated steps.","use":"A lifecycle timeline, a project plan with fixed lags, a growth tracker."}],
+"look":"A glossy blue-black bird in the dark centre between pale straw-coloured twigs, with blue bits on the ground and bright green foliage behind, in shaded, saturated light.",
+"colours":["#2B2C1E 18%","#0F0F10 17%","#564D3B 14%","#817A55 12%","#1C4712 9%","#2E6E1F 9%","#449C28 7%","#AEB48C 7%","#64D126 4%","#3E77B9 4%"],
+"motion":"It takes years to reach full colour, so change is slow and quiet progress beats sudden effects.",
+"fits":["profile and dating apps","gift and collectible shops","art and craft marketplaces"],
+"careful":"A black bird on dark green has low contrast, and the blue is only a small accent, so one blue accent must carry the whole design.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_at_Bower_6533.jpg","author":"JJ Harrison","licence":"CC BY-SA 4.0"},
+"wikipedia":"Satin bowerbird"
 }

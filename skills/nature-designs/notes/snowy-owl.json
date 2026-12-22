@@ -1,79 +1,14 @@
 {
- "name": "Snowy owl",
- "kind": "animal",
- "habitat": "Mountains",
- "line": "A white owl with fine dark flecks and bright yellow eyes gives a design a clean ground with one sharp focus point.",
- "structures": [
-  {
-   "part": "flecks of dark brown on white",
-   "holds": "Scattered small marks on a clear base, in different amounts.",
-   "use": "A sparse dot chart of events, a rating scale shown by fleck density, a gallery of items by activity."
-  },
-  {
-   "part": "a clutch of 5 to 11 eggs hatching at different times",
-   "holds": "Many items in a staggered order of time.",
-   "use": "A batch of tasks starting one after another, a release schedule in waves, a stack of uploads in different stages."
-  },
-  {
-   "part": "lemming numbers deciding breeding",
-   "holds": "One value that drives another.",
-   "use": "A sales number that drives a stock order, a traffic level that sets server size, a lead count against a goal."
-  }
- ],
- "look": "Pure white plumage with small dark flecks and bright yellow eyes against pale snow and muted brown reeds, in cold, soft, bright light.",
- "colours": [
-  {
-   "hex": "#C6C2B9",
-   "share": "13%"
-  },
-  {
-   "hex": "#6E665F",
-   "share": "12%"
-  },
-  {
-   "hex": "#D3D1CD",
-   "share": "12%"
-  },
-  {
-   "hex": "#E0E0DF",
-   "share": "12%"
-  },
-  {
-   "hex": "#EBEDF0",
-   "share": "12%"
-  },
-  {
-   "hex": "#7D756C",
-   "share": "11%"
-  },
-  {
-   "hex": "#908677",
-   "share": "9%"
-  },
-  {
-   "hex": "#A0998D",
-   "share": "7%"
-  },
-  {
-   "hex": "#B3ADA4",
-   "share": "7%"
-  },
-  {
-   "hex": "#5D564E",
-   "share": "5%"
-  }
- ],
- "motion": "It wanders and sometimes irrupts south in large numbers, so motion can drift quietly and then arrive in a sudden burst of many items.",
- "fits": [
-  "minimalist reading apps",
-  "notes and journaling tools",
-  "wildlife and winter brands"
- ],
- "careful": "An all-white palette is low in contrast and can wash out, so keep the yellow eye colour as the single focus and use dark type.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg",
-  "author": "Bill Bouton from San Luis Obispo, CA, USA",
-  "licence": "CC BY-SA 2.0"
- },
- "wikipedia": "Snowy owl"
+"name":"Snowy owl",
+"kind":"animal",
+"habitat":"Mountains",
+"line":"A white owl with fine dark flecks and bright yellow eyes gives a design a clean ground with one sharp focus point.",
+"structures":[{"part":"flecks of dark brown on white","holds":"Scattered small marks on a clear base, in different amounts.","use":"A sparse dot chart of events, a rating scale shown by fleck density, a gallery of items by activity."},{"part":"a clutch of 5 to 11 eggs hatching at different times","holds":"Many items in a staggered order of time.","use":"A batch of tasks starting one after another, a release schedule in waves, a stack of uploads in different stages."},{"part":"lemming numbers deciding breeding","holds":"One value that drives another.","use":"A sales number that drives a stock order, a traffic level that sets server size, a lead count against a goal."}],
+"look":"Pure white plumage with small dark flecks and bright yellow eyes against pale snow and muted brown reeds, in cold, soft, bright light.",
+"colours":["#C6C2B9 13%","#6E665F 12%","#D3D1CD 12%","#E0E0DF 12%","#EBEDF0 12%","#7D756C 11%","#908677 9%","#A0998D 7%","#B3ADA4 7%","#5D564E 5%"],
+"motion":"It wanders and sometimes irrupts south in large numbers, so motion can drift quietly and then arrive in a sudden burst of many items.",
+"fits":["minimalist reading apps","notes and journaling tools","wildlife and winter brands"],
+"careful":"An all-white palette is low in contrast and can wash out, so keep the yellow eye colour as the single focus and use dark type.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg","author":"Bill Bouton from San Luis Obispo, CA, USA","licence":"CC BY-SA 2.0"},
+"wikipedia":"Snowy owl"
 }

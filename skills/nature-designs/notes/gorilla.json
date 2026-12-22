@@ -1,75 +1,14 @@
 {
- "name": "Gorilla",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "Zones stacked by height, a day in four blocks and a unique nose print for each animal.",
- "structures": [
-  {
-   "part": "vegetation zones by altitude",
-   "holds": "Bands stacked in order by height.",
-   "use": "A hike as height bands, storage tiers as a stack, a menu grouped by price levels."
-  },
-  {
-   "part": "forage, rest, forage, rest",
-   "holds": "A cycle of four blocks in one day.",
-   "use": "A day plan in four blocks, a meal and rest schedule, a work and break rhythm on a clock."
-  },
-  {
-   "part": "unique nose prints",
-   "holds": "Many items, each identified by its own mark.",
-   "use": "Profiles identified by a pattern avatar, a device list with unique marks, a fingerprint-style ID badge."
-  }
- ],
- "look": "Black fur with a grey sheen on a broad dark body, set in soft green leaves and shaded, damp light.",
- "colours": [
-  {
-   "hex": "#90987E",
-   "share": "16%"
-  },
-  {
-   "hex": "#AFB99F",
-   "share": "15%"
-  },
-  {
-   "hex": "#555155",
-   "share": "13%"
-  },
-  {
-   "hex": "#6E7951",
-   "share": "11%"
-  },
-  {
-   "hex": "#3A373D",
-   "share": "11%"
-  },
-  {
-   "hex": "#D2DAC9",
-   "share": "10%"
-  },
-  {
-   "hex": "#746E79",
-   "share": "9%"
-  },
-  {
-   "hex": "#95AE5B",
-   "share": "8%"
-  },
-  {
-   "hex": "#1C1B1F",
-   "share": "7%"
-  }
- ],
- "motion": "It spends the day eating and resting in long blocks, so motion should be slow and weighty, with a firm settle.",
- "fits": [
-  "wildlife and conservation sites",
-  "fitness and strength brands",
-  "family group apps"
- ],
- "careful": "A black mass on dark green kills text contrast, and the stern pose can read as threatening, so keep large light areas.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Susa_group,_mountain_gorilla.jpg",
-  "author": "d_proffer (Flickr: deepphoto)",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Mountain gorilla"
+"name":"Gorilla",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"Zones stacked by height, a day in four blocks and a unique nose print for each animal.",
+"structures":[{"part":"vegetation zones by altitude","holds":"Bands stacked in order by height.","use":"A hike as height bands, storage tiers as a stack, a menu grouped by price levels."},{"part":"forage, rest, forage, rest","holds":"A cycle of four blocks in one day.","use":"A day plan in four blocks, a meal and rest schedule, a work and break rhythm on a clock."},{"part":"unique nose prints","holds":"Many items, each identified by its own mark.","use":"Profiles identified by a pattern avatar, a device list with unique marks, a fingerprint-style ID badge."}],
+"look":"Black fur with a grey sheen on a broad dark body, set in soft green leaves and shaded, damp light.",
+"colours":["#90987E 16%","#AFB99F 15%","#555155 13%","#6E7951 11%","#3A373D 11%","#D2DAC9 10%","#746E79 9%","#95AE5B 8%","#1C1B1F 7%"],
+"motion":"It spends the day eating and resting in long blocks, so motion should be slow and weighty, with a firm settle.",
+"fits":["wildlife and conservation sites","fitness and strength brands","family group apps"],
+"careful":"A black mass on dark green kills text contrast, and the stern pose can read as threatening, so keep large light areas.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Susa_group,_mountain_gorilla.jpg","author":"d_proffer (Flickr: deepphoto)","licence":"CC BY 2.0"},
+"wikipedia":"Mountain gorilla"
 }

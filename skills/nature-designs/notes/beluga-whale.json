@@ -1,71 +1,14 @@
 {
- "name": "Beluga whale",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A smooth white body with no dorsal fin and a deformable melon on the head shows how a calm shape can still be expressive.",
- "structures": [
-  {
-   "part": "pods of two to 25 whales that change members",
-   "holds": "Loose groups with moving membership, sorted into three types: nurseries, bachelors and mixed.",
-   "use": "A chat list with changing members, a team tab sorted by type, a friend circle view."
-  },
-  {
-   "part": "a calf that turns from grey to white over seven to nine years",
-   "holds": "A colour scale that tracks age from dark to light.",
-   "use": "A level badge that fades from dark to pale as a user grows, a progress ring that lightens with mastery, an account age label."
-  },
-  {
-   "part": "skin that thickens in winter and is shed in summer",
-   "holds": "A cycle of build up and renewal tied to the season.",
-   "use": "A seasonal clean-up reminder, a cache refresh, a yearly reset of goals."
-  }
- ],
- "look": "A pale white body with soft grey shading, lit evenly against a pure black background.",
- "colours": [
-  {
-   "hex": "#010203",
-   "share": "75%"
-  },
-  {
-   "hex": "#A1AAB8",
-   "share": "5%"
-  },
-  {
-   "hex": "#BDC4D4",
-   "share": "5%"
-  },
-  {
-   "hex": "#808B99",
-   "share": "4%"
-  },
-  {
-   "hex": "#54666F",
-   "share": "4%"
-  },
-  {
-   "hex": "#E1E1F0",
-   "share": "3%"
-  },
-  {
-   "hex": "#3B4E55",
-   "share": "2%"
-  },
-  {
-   "hex": "#26363C",
-   "share": "1%"
-  }
- ],
- "motion": "Belugas swim slowly, nod their heads, and surface and dive together in sync, so motion in an interface can be slow, soft and shared between elements.",
- "fits": [
-  "chat and community apps",
-  "kids and family learning",
-  "health and skincare products"
- ],
- "careful": "White on pure black has very high contrast and the form can look ghostly, so soften the black and give the white a little warm grey.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg",
-  "author": "Javier Yaya Tur (CAC, S. A.)",
-  "licence": "CC BY 2.0"
- },
- "wikipedia": "Beluga whale"
+"name":"Beluga whale",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A smooth white body with no dorsal fin and a deformable melon on the head shows how a calm shape can still be expressive.",
+"structures":[{"part":"pods of two to 25 whales that change members","holds":"Loose groups with moving membership, sorted into three types: nurseries, bachelors and mixed.","use":"A chat list with changing members, a team tab sorted by type, a friend circle view."},{"part":"a calf that turns from grey to white over seven to nine years","holds":"A colour scale that tracks age from dark to light.","use":"A level badge that fades from dark to pale as a user grows, a progress ring that lightens with mastery, an account age label."},{"part":"skin that thickens in winter and is shed in summer","holds":"A cycle of build up and renewal tied to the season.","use":"A seasonal clean-up reminder, a cache refresh, a yearly reset of goals."}],
+"look":"A pale white body with soft grey shading, lit evenly against a pure black background.",
+"colours":["#010203 75%","#A1AAB8 5%","#BDC4D4 5%","#808B99 4%","#54666F 4%","#E1E1F0 3%","#3B4E55 2%","#26363C 1%"],
+"motion":"Belugas swim slowly, nod their heads, and surface and dive together in sync, so motion in an interface can be slow, soft and shared between elements.",
+"fits":["chat and community apps","kids and family learning","health and skincare products"],
+"careful":"White on pure black has very high contrast and the form can look ghostly, so soften the black and give the white a little warm grey.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg","author":"Javier Yaya Tur (CAC, S. A.)","licence":"CC BY 2.0"},
+"wikipedia":"Beluga whale"
 }

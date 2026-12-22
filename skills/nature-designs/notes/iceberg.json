@@ -1,79 +1,14 @@
 {
- "name": "Iceberg",
- "kind": "place",
- "habitat": "Places",
- "line": "Most of the mass sits below the surface, so one small visible part stands for a much larger unseen whole.",
- "structures": [
-  {
-   "part": "the tip above the water",
-   "holds": "A small visible summary of a much larger hidden mass.",
-   "use": "A health score above the night's detail, an account balance above its transactions, a headline number above its sources."
-  },
-  {
-   "part": "ice that is white, blue, green or black",
-   "holds": "Categories told apart by colour.",
-   "use": "Items by status in colour, layers tagged by source, a storage view where colour shows file type."
-  },
-  {
-   "part": "a piece broken off a glacier into open water",
-   "holds": "A part that splits from a bigger whole and drifts on its own.",
-   "use": "A shared bill split in two, a branch of a project, a copy of a file that becomes its own."
-  }
- ],
- "look": "White snow above turquoise ice under dark navy water, with a clear blue sky, cold and bright.",
- "colours": [
-  {
-   "hex": "#010B12",
-   "share": "21%"
-  },
-  {
-   "hex": "#03222C",
-   "share": "13%"
-  },
-  {
-   "hex": "#9AA5AC",
-   "share": "12%"
-  },
-  {
-   "hex": "#E8E4E0",
-   "share": "10%"
-  },
-  {
-   "hex": "#84919E",
-   "share": "10%"
-  },
-  {
-   "hex": "#647FA3",
-   "share": "8%"
-  },
-  {
-   "hex": "#CAC7C5",
-   "share": "7%"
-  },
-  {
-   "hex": "#5B7F82",
-   "share": "7%"
-  },
-  {
-   "hex": "#2E626B",
-   "share": "6%"
-  },
-  {
-   "hex": "#163D4D",
-   "share": "6%"
-  }
- ],
- "motion": "The ice floats freely in open water, so motion can be a slow drift with no sharp stops.",
- "fits": [
-  "health and sleep scores",
-  "finance summaries",
-  "reports with a headline number"
- ],
- "careful": "Cold white and teal can make a friendly product feel remote, so keep one warm colour for buttons.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg",
-  "author": "AWeith",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Iceberg"
+"name":"Iceberg",
+"kind":"place",
+"habitat":"Places",
+"line":"Most of the mass sits below the surface, so one small visible part stands for a much larger unseen whole.",
+"structures":[{"part":"the tip above the water","holds":"A small visible summary of a much larger hidden mass.","use":"A health score above the night's detail, an account balance above its transactions, a headline number above its sources."},{"part":"ice that is white, blue, green or black","holds":"Categories told apart by colour.","use":"Items by status in colour, layers tagged by source, a storage view where colour shows file type."},{"part":"a piece broken off a glacier into open water","holds":"A part that splits from a bigger whole and drifts on its own.","use":"A shared bill split in two, a branch of a project, a copy of a file that becomes its own."}],
+"look":"White snow above turquoise ice under dark navy water, with a clear blue sky, cold and bright.",
+"colours":["#010B12 21%","#03222C 13%","#9AA5AC 12%","#E8E4E0 10%","#84919E 10%","#647FA3 8%","#CAC7C5 7%","#5B7F82 7%","#2E626B 6%","#163D4D 6%"],
+"motion":"The ice floats freely in open water, so motion can be a slow drift with no sharp stops.",
+"fits":["health and sleep scores","finance summaries","reports with a headline number"],
+"careful":"Cold white and teal can make a friendly product feel remote, so keep one warm colour for buttons.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg","author":"AWeith","licence":"CC BY-SA 4.0"},
+"wikipedia":"Iceberg"
 }

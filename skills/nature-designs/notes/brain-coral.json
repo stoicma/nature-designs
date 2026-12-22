@@ -1,79 +1,14 @@
 {
- "name": "Brain coral",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "Genetically identical polyps build one hard grooved dome, so a single surface holds many small units that act as one body.",
- "structures": [
-  {
-   "part": "polyps in one colony",
-   "holds": "Many identical small units that make one shape.",
-   "use": "A habit grid where each day is a cell, a team page with one tile per person, a photo wall."
-  },
-  {
-   "part": "grooves across the hard surface",
-   "holds": "A texture of raised and cut lines that gives grip.",
-   "use": "A grip texture on a slider handle, a pattern on a drag area, a ridged edge on a dial."
-  },
-  {
-   "part": "tentacles that open at night and cover the grooves by day",
-   "holds": "Two states of one surface, open and closed, tied to the time of day.",
-   "use": "A card that opens at night, a day and night mode, a shop sign that switches between open and closed."
-  }
- ],
- "look": "A golden olive brown dome with a dense pattern of dark pits and pale ridges, set against grey, rough rock in soft underwater light.",
- "colours": [
-  {
-   "hex": "#554C2E",
-   "share": "16%"
-  },
-  {
-   "hex": "#35301C",
-   "share": "15%"
-  },
-  {
-   "hex": "#16140F",
-   "share": "13%"
-  },
-  {
-   "hex": "#7B6E42",
-   "share": "12%"
-  },
-  {
-   "hex": "#8B8C87",
-   "share": "10%"
-  },
-  {
-   "hex": "#DDCE86",
-   "share": "8%"
-  },
-  {
-   "hex": "#B2B4AD",
-   "share": "8%"
-  },
-  {
-   "hex": "#AE9A5C",
-   "share": "7%"
-  },
-  {
-   "hex": "#656767",
-   "share": "7%"
-  },
-  {
-   "hex": "#E4E6DD",
-   "share": "4%"
-  }
- ],
- "motion": "Tentacles reach out at night to catch food and fold over the grooves by day, so motion in an interface can be a slow open and close tied to the time of day.",
- "fits": [
-  "habit and streak trackers",
-  "team and community pages",
-  "tactile hardware and tool brands"
- ],
- "careful": "A dense winding pattern looks busy and can read as a maze, so use it as one texture on one surface and keep text on flat areas.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Favites_abdita.jpg",
-  "author": "NPS - Larry Basch",
-  "licence": "Public domain"
- },
- "wikipedia": "Brain coral"
+"name":"Brain coral",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"Genetically identical polyps build one hard grooved dome, so a single surface holds many small units that act as one body.",
+"structures":[{"part":"polyps in one colony","holds":"Many identical small units that make one shape.","use":"A habit grid where each day is a cell, a team page with one tile per person, a photo wall."},{"part":"grooves across the hard surface","holds":"A texture of raised and cut lines that gives grip.","use":"A grip texture on a slider handle, a pattern on a drag area, a ridged edge on a dial."},{"part":"tentacles that open at night and cover the grooves by day","holds":"Two states of one surface, open and closed, tied to the time of day.","use":"A card that opens at night, a day and night mode, a shop sign that switches between open and closed."}],
+"look":"A golden olive brown dome with a dense pattern of dark pits and pale ridges, set against grey, rough rock in soft underwater light.",
+"colours":["#554C2E 16%","#35301C 15%","#16140F 13%","#7B6E42 12%","#8B8C87 10%","#DDCE86 8%","#B2B4AD 8%","#AE9A5C 7%","#656767 7%","#E4E6DD 4%"],
+"motion":"Tentacles reach out at night to catch food and fold over the grooves by day, so motion in an interface can be a slow open and close tied to the time of day.",
+"fits":["habit and streak trackers","team and community pages","tactile hardware and tool brands"],
+"careful":"A dense winding pattern looks busy and can read as a maze, so use it as one texture on one surface and keep text on flat areas.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Favites_abdita.jpg","author":"NPS - Larry Basch","licence":"Public domain"},
+"wikipedia":"Brain coral"
 }

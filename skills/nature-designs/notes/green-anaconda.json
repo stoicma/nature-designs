@@ -1,71 +1,14 @@
 {
- "name": "Green anaconda",
- "kind": "animal",
- "habitat": "Jungle",
- "line": "The world's heaviest snake gives a design a stretching jaw, a long blotched body and a slow recovery after one big event.",
- "structures": [
-  {
-   "part": "jaws that splay open",
-   "holds": "A capacity that stretches past its normal size.",
-   "use": "A storage bar that stretches when you go over the plan, a budget that bends past its limit, an input that grows with its text."
-  },
-  {
-   "part": "dark blotches along the body",
-   "holds": "Many marks in order along one path.",
-   "use": "A timeline of events as blotches along a body, a route with stops, a long scroll with a mark per section."
-  },
-  {
-   "part": "days of digestion after a meal",
-   "holds": "One big spike followed by a long slow decay.",
-   "use": "A budget recovering after a large spend, energy after a workout, server load after a launch."
-  }
- ],
- "look": "Olive and pale green coils with dark blue-grey blotches on bare red-orange earth, in hard, bright daylight.",
- "colours": [
-  {
-   "hex": "#80563A",
-   "share": "62%"
-  },
-  {
-   "hex": "#7B8E7F",
-   "share": "9%"
-  },
-  {
-   "hex": "#627974",
-   "share": "8%"
-  },
-  {
-   "hex": "#4B605C",
-   "share": "6%"
-  },
-  {
-   "hex": "#93A594",
-   "share": "5%"
-  },
-  {
-   "hex": "#583E23",
-   "share": "4%"
-  },
-  {
-   "hex": "#6E704B",
-   "share": "4%"
-  },
-  {
-   "hex": "#2B2C22",
-   "share": "2%"
-  }
- ],
- "motion": "It floats, strikes, coils and squeezes, then digests for days, so motion can be a still wait, a sudden strike, then slow, heavy movement.",
- "fits": [
-  "logistics and shipping tools",
-  "finance and budgeting apps",
-  "outdoor and wilderness brands"
- ],
- "careful": "A coiled, squeezing snake reads as a threat or a trap, so it can suggest lock-in or subscriptions that grip users.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg",
-  "author": "MKAMPIS",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Green anaconda"
+"name":"Green anaconda",
+"kind":"animal",
+"habitat":"Jungle",
+"line":"The world's heaviest snake gives a design a stretching jaw, a long blotched body and a slow recovery after one big event.",
+"structures":[{"part":"jaws that splay open","holds":"A capacity that stretches past its normal size.","use":"A storage bar that stretches when you go over the plan, a budget that bends past its limit, an input that grows with its text."},{"part":"dark blotches along the body","holds":"Many marks in order along one path.","use":"A timeline of events as blotches along a body, a route with stops, a long scroll with a mark per section."},{"part":"days of digestion after a meal","holds":"One big spike followed by a long slow decay.","use":"A budget recovering after a large spend, energy after a workout, server load after a launch."}],
+"look":"Olive and pale green coils with dark blue-grey blotches on bare red-orange earth, in hard, bright daylight.",
+"colours":["#80563A 62%","#7B8E7F 9%","#627974 8%","#4B605C 6%","#93A594 5%","#583E23 4%","#6E704B 4%","#2B2C22 2%"],
+"motion":"It floats, strikes, coils and squeezes, then digests for days, so motion can be a still wait, a sudden strike, then slow, heavy movement.",
+"fits":["logistics and shipping tools","finance and budgeting apps","outdoor and wilderness brands"],
+"careful":"A coiled, squeezing snake reads as a threat or a trap, so it can suggest lock-in or subscriptions that grip users.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg","author":"MKAMPIS","licence":"CC BY-SA 4.0"},
+"wikipedia":"Green anaconda"
 }

@@ -1,75 +1,14 @@
 {
- "name": "Sociable weaver",
- "kind": "animal",
- "habitat": "Savannah",
- "line": "One large nest built by the whole colony, a shared roof over many small private chambers.",
- "structures": [
-  {
-   "part": "a large compound community nest",
-   "holds": "Many small units under one shared roof.",
-   "use": "A co-working space booking board, a block of flats as a grid of units, a shared plan with many members."
-  },
-  {
-   "part": "nest built from stiff grass",
-   "holds": "One structure built from many small pieces added over time.",
-   "use": "A shared document built by many editors, a collection page that grows by additions, a wall of notes."
-  },
-  {
-   "part": "insects as 80 percent of the diet",
-   "holds": "One part of a whole that dominates it.",
-   "use": "A diet split with a large slice, a budget with one main category, a usage share bar."
-  }
- ],
- "look": "Warm tan bird on a brown thorny branch against a pale blue and dusty pink sky, bright dry light.",
- "colours": [
-  {
-   "hex": "#B1948A",
-   "share": "36%"
-  },
-  {
-   "hex": "#BDE0F9",
-   "share": "32%"
-  },
-  {
-   "hex": "#C5CED8",
-   "share": "6%"
-  },
-  {
-   "hex": "#C8B8AD",
-   "share": "5%"
-  },
-  {
-   "hex": "#9F7859",
-   "share": "5%"
-  },
-  {
-   "hex": "#8A5635",
-   "share": "5%"
-  },
-  {
-   "hex": "#643C29",
-   "share": "5%"
-  },
-  {
-   "hex": "#C69B6B",
-   "share": "4%"
-  },
-  {
-   "hex": "#3E251B",
-   "share": "3%"
-  }
- ],
- "motion": "The nest is built up over time, so use gradual build-up where each addition settles in place.",
- "fits": [
-  "community and housing apps",
-  "shared workspace tools",
-  "collaborative notebooks"
- ],
- "careful": "Thorns and dry brown make a screen feel harsh, so soften the thorn motif and keep plenty of space.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Sociable_weaver_(Philetairus_socius).jpg",
-  "author": "Charles J. Sharp",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Sociable weaver"
+"name":"Sociable weaver",
+"kind":"animal",
+"habitat":"Savannah",
+"line":"One large nest built by the whole colony, a shared roof over many small private chambers.",
+"structures":[{"part":"a large compound community nest","holds":"Many small units under one shared roof.","use":"A co-working space booking board, a block of flats as a grid of units, a shared plan with many members."},{"part":"nest built from stiff grass","holds":"One structure built from many small pieces added over time.","use":"A shared document built by many editors, a collection page that grows by additions, a wall of notes."},{"part":"insects as 80 percent of the diet","holds":"One part of a whole that dominates it.","use":"A diet split with a large slice, a budget with one main category, a usage share bar."}],
+"look":"Warm tan bird on a brown thorny branch against a pale blue and dusty pink sky, bright dry light.",
+"colours":["#B1948A 36%","#BDE0F9 32%","#C5CED8 6%","#C8B8AD 5%","#9F7859 5%","#8A5635 5%","#643C29 5%","#C69B6B 4%","#3E251B 3%"],
+"motion":"The nest is built up over time, so use gradual build-up where each addition settles in place.",
+"fits":["community and housing apps","shared workspace tools","collaborative notebooks"],
+"careful":"Thorns and dry brown make a screen feel harsh, so soften the thorn motif and keep plenty of space.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Sociable_weaver_(Philetairus_socius).jpg","author":"Charles J. Sharp","licence":"CC BY-SA 4.0"},
+"wikipedia":"Sociable weaver"
 }

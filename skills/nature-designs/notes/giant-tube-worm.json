@@ -1,79 +1,14 @@
 {
- "name": "Giant tube worm",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "A fast-growing colony around a hot vent, with tubes that seal shut at a touch.",
- "structures": [
-  {
-   "part": "the fastest growth of any marine invertebrate",
-   "holds": "A steep rise over a short period.",
-   "use": "A launch week curve, an onboarding ramp that climbs quickly, a speed run progress bar."
-  },
-  {
-   "part": "retracting the plume and sealing the tube",
-   "holds": "One thing that closes fully when touched.",
-   "use": "A lock screen, a card that shuts on tap, a secure mode that seals sensitive data."
-  },
-  {
-   "part": "clusters around a hydrothermal vent",
-   "holds": "Many items grouped around one central source.",
-   "use": "Customers clustered around a store on a map, tasks gathered around a project, a heat view around one point."
-  }
- ],
- "look": "Rust-red and rose tubes with white tips on near-black water with faint blue specks, a warm red on dark.",
- "colours": [
-  {
-   "hex": "#07070E",
-   "share": "44%"
-  },
-  {
-   "hex": "#131523",
-   "share": "14%"
-  },
-  {
-   "hex": "#242131",
-   "share": "9%"
-  },
-  {
-   "hex": "#8F625A",
-   "share": "6%"
-  },
-  {
-   "hex": "#6D4646",
-   "share": "6%"
-  },
-  {
-   "hex": "#483138",
-   "share": "6%"
-  },
-  {
-   "hex": "#EFF2F0",
-   "share": "5%"
-  },
-  {
-   "hex": "#C77B6A",
-   "share": "4%"
-  },
-  {
-   "hex": "#C3BEC9",
-   "share": "3%"
-  },
-  {
-   "hex": "#918D96",
-   "share": "3%"
-  }
- ],
- "motion": "It grows very fast but retracts its plume the moment it is touched, so let growth run long and a touch response be quick and complete.",
- "fits": [
-  "growth and launch dashboards",
-  "security and privacy tools",
-  "map and cluster views"
- ],
- "careful": "Red tubes with white tips can look like flesh or candles, and the worm has no mouth, so it is an odd symbol for a friendly product.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Campagne_HOT_-_Vers_g%C3%A9ants_(Riftia_pachyptila)_(Ifremer_00530-64223_-_52381).jpg",
-  "author": "null",
-  "licence": "CC BY 4.0"
- },
- "wikipedia": "Riftia"
+"name":"Giant tube worm",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"A fast-growing colony around a hot vent, with tubes that seal shut at a touch.",
+"structures":[{"part":"the fastest growth of any marine invertebrate","holds":"A steep rise over a short period.","use":"A launch week curve, an onboarding ramp that climbs quickly, a speed run progress bar."},{"part":"retracting the plume and sealing the tube","holds":"One thing that closes fully when touched.","use":"A lock screen, a card that shuts on tap, a secure mode that seals sensitive data."},{"part":"clusters around a hydrothermal vent","holds":"Many items grouped around one central source.","use":"Customers clustered around a store on a map, tasks gathered around a project, a heat view around one point."}],
+"look":"Rust-red and rose tubes with white tips on near-black water with faint blue specks, a warm red on dark.",
+"colours":["#07070E 44%","#131523 14%","#242131 9%","#8F625A 6%","#6D4646 6%","#483138 6%","#EFF2F0 5%","#C77B6A 4%","#C3BEC9 3%","#918D96 3%"],
+"motion":"It grows very fast but retracts its plume the moment it is touched, so let growth run long and a touch response be quick and complete.",
+"fits":["growth and launch dashboards","security and privacy tools","map and cluster views"],
+"careful":"Red tubes with white tips can look like flesh or candles, and the worm has no mouth, so it is an odd symbol for a friendly product.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Campagne_HOT_-_Vers_g%C3%A9ants_(Riftia_pachyptila)_(Ifremer_00530-64223_-_52381).jpg","author":"null","licence":"CC BY 4.0"},
+"wikipedia":"Riftia"
 }

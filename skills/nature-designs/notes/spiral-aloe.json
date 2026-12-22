@@ -1,79 +1,14 @@
 {
- "name": "Spiral aloe",
- "kind": "plant",
- "habitat": "Savannah",
- "line": "Leaves wind in five spiral rows of about 21, with red flower spikes on a branched stem.",
- "structures": [
-  {
-   "part": "five spiral rows with about 21 leaves per turn",
-   "holds": "A repeating cycle that rotates as it grows.",
-   "use": "A weekly habit spiral, a clock-like pattern of repeats, a calendar wound into a coil."
-  },
-  {
-   "part": "a branched flower stem",
-   "holds": "A tree of stems with flowers at the tips.",
-   "use": "A decision tree with results at the ends, a content map with branches, a menu with submenus."
-  },
-  {
-   "part": "a mountain home with snow in winter",
-   "holds": "A range of seasons with big shifts.",
-   "use": "A summer and winter usage chart, a seasonal product line, a temperature range gauge."
-  }
- ],
- "look": "Grey-green leaves with dark tips under red and orange flower spikes on a soft green garden ground, bright, even light.",
- "colours": [
-  {
-   "hex": "#616D3B",
-   "share": "16%"
-  },
-  {
-   "hex": "#B1AB7E",
-   "share": "14%"
-  },
-  {
-   "hex": "#6B8D3E",
-   "share": "14%"
-  },
-  {
-   "hex": "#98845C",
-   "share": "14%"
-  },
-  {
-   "hex": "#88AC45",
-   "share": "13%"
-  },
-  {
-   "hex": "#414F1D",
-   "share": "10%"
-  },
-  {
-   "hex": "#B6D368",
-   "share": "8%"
-  },
-  {
-   "hex": "#D2D6AA",
-   "share": "8%"
-  },
-  {
-   "hex": "#C35330",
-   "share": "3%"
-  },
-  {
-   "hex": "#1B2009",
-   "share": "2%"
-  }
- ],
- "motion": "Each leaf adds to a regular spiral, so use steady, rotating steps that repeat at the same angle and speed.",
- "fits": [
-  "habit and routine trackers",
-  "plant and garden apps",
-  "calendar and cycle tools"
- ],
- "careful": "Sharp serrated leaves look hard, and the red flowers give a strong accent that can clash with an already busy palette.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Aloe_polyphylla_3.jpg",
-  "author": "Stan Shebs",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Aloe polyphylla"
+"name":"Spiral aloe",
+"kind":"plant",
+"habitat":"Savannah",
+"line":"Leaves wind in five spiral rows of about 21, with red flower spikes on a branched stem.",
+"structures":[{"part":"five spiral rows with about 21 leaves per turn","holds":"A repeating cycle that rotates as it grows.","use":"A weekly habit spiral, a clock-like pattern of repeats, a calendar wound into a coil."},{"part":"a branched flower stem","holds":"A tree of stems with flowers at the tips.","use":"A decision tree with results at the ends, a content map with branches, a menu with submenus."},{"part":"a mountain home with snow in winter","holds":"A range of seasons with big shifts.","use":"A summer and winter usage chart, a seasonal product line, a temperature range gauge."}],
+"look":"Grey-green leaves with dark tips under red and orange flower spikes on a soft green garden ground, bright, even light.",
+"colours":["#616D3B 16%","#B1AB7E 14%","#6B8D3E 14%","#98845C 14%","#88AC45 13%","#414F1D 10%","#B6D368 8%","#D2D6AA 8%","#C35330 3%","#1B2009 2%"],
+"motion":"Each leaf adds to a regular spiral, so use steady, rotating steps that repeat at the same angle and speed.",
+"fits":["habit and routine trackers","plant and garden apps","calendar and cycle tools"],
+"careful":"Sharp serrated leaves look hard, and the red flowers give a strong accent that can clash with an already busy palette.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Aloe_polyphylla_3.jpg","author":"Stan Shebs","licence":"CC BY-SA 3.0"},
+"wikipedia":"Aloe polyphylla"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Sacred lotus",
- "kind": "plant",
- "habitat": "Jungle",
- "line": "Seeds that sleep for years then sprout, petals that fan around a yellow centre and flowers that hold their own temperature.",
- "structures": [
-  {
-   "part": "seeds dormant for many years",
-   "holds": "A store that stays dormant until a trigger wakes it.",
-   "use": "A savings pot that wakes on a date, an archived project that reopens, a dormant account reactivated."
-  },
-  {
-   "part": "flowers, seeds and rhizomes harvested",
-   "holds": "One whole made of parts, each with a different use.",
-   "use": "A product breakdown by part, a recipe by plant part, a budget by use."
-  },
-  {
-   "part": "flowers that regulate their temperature",
-   "holds": "One thing kept near a target level.",
-   "use": "A thermostat dial, a daily goal ring that holds near target, a focus meter kept steady."
-  }
- ],
- "look": "Pink-tipped white petals around a yellow centre among broad green leaves and grey-blue pond water, in soft, bright daylight.",
- "colours": [
-  {
-   "hex": "#174012",
-   "share": "20%"
-  },
-  {
-   "hex": "#3C6E3B",
-   "share": "19%"
-  },
-  {
-   "hex": "#0B1F06",
-   "share": "12%"
-  },
-  {
-   "hex": "#5C6C78",
-   "share": "11%"
-  },
-  {
-   "hex": "#8A9F73",
-   "share": "10%"
-  },
-  {
-   "hex": "#D6BABC",
-   "share": "9%"
-  },
-  {
-   "hex": "#D594AA",
-   "share": "8%"
-  },
-  {
-   "hex": "#EADECA",
-   "share": "6%"
-  },
-  {
-   "hex": "#CA6488",
-   "share": "4%"
-  },
-  {
-   "hex": "#F1D94D",
-   "share": "3%"
-  }
- ],
- "motion": "Seeds stay dormant for years and then sprout when floods come, so motion can be a long hold followed by a single opening.",
- "fits": [
-  "meditation and calm apps",
-  "wellness and yoga studios",
-  "cultural and heritage sites"
- ],
- "careful": "Soft pink petals invite a spa or wedding look, and the lotus carries religious meaning in several faiths, so decorative use can be careless.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg",
-  "author": "T.Voekler",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Nelumbo nucifera"
+"name":"Sacred lotus",
+"kind":"plant",
+"habitat":"Jungle",
+"line":"Seeds that sleep for years then sprout, petals that fan around a yellow centre and flowers that hold their own temperature.",
+"structures":[{"part":"seeds dormant for many years","holds":"A store that stays dormant until a trigger wakes it.","use":"A savings pot that wakes on a date, an archived project that reopens, a dormant account reactivated."},{"part":"flowers, seeds and rhizomes harvested","holds":"One whole made of parts, each with a different use.","use":"A product breakdown by part, a recipe by plant part, a budget by use."},{"part":"flowers that regulate their temperature","holds":"One thing kept near a target level.","use":"A thermostat dial, a daily goal ring that holds near target, a focus meter kept steady."}],
+"look":"Pink-tipped white petals around a yellow centre among broad green leaves and grey-blue pond water, in soft, bright daylight.",
+"colours":["#174012 20%","#3C6E3B 19%","#0B1F06 12%","#5C6C78 11%","#8A9F73 10%","#D6BABC 9%","#D594AA 8%","#EADECA 6%","#CA6488 4%","#F1D94D 3%"],
+"motion":"Seeds stay dormant for years and then sprout when floods come, so motion can be a long hold followed by a single opening.",
+"fits":["meditation and calm apps","wellness and yoga studios","cultural and heritage sites"],
+"careful":"Soft pink petals invite a spa or wedding look, and the lotus carries religious meaning in several faiths, so decorative use can be careless.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg","author":"T.Voekler","licence":"CC BY-SA 3.0"},
+"wikipedia":"Nelumbo nucifera"
 }

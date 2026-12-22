@@ -1,75 +1,14 @@
 {
- "name": "Diatom",
- "kind": "alga",
- "habitat": "Underwater",
- "line": "A single cell in a glass shell of pores, ribs and spines, found alone or in ribbons and fans, shows pattern, symmetry and repeated units.",
- "structures": [
-  {
-   "part": "a silica shell with pores, ribs and spines",
-   "holds": "A fine pattern repeated across a surface, built from small marks.",
-   "use": "A ribbed texture on a data bar, a pattern background that marks a section, a row of ticks around a dial."
-  },
-  {
-   "part": "colonies as ribbons, fans, zigzags or stars",
-   "holds": "Single units chained into a larger shape, with the link pattern set by type.",
-   "use": "A breadcrumb chain, a step ribbon that shows progress, a zigzag timeline of linked cards."
-  },
-  {
-   "part": "a population that doubles about every 24 hours",
-   "holds": "A count that grows by doubling over a fixed period.",
-   "use": "A growth chart with a doubling curve, a referral tracker where each user brings two more, a savings projection with compound steps."
-  }
- ],
- "look": "Pale blue-white glass shapes with thin bright edges and amber patches on a deep black ground, lit as if from behind.",
- "colours": [
-  {
-   "hex": "#0E1018",
-   "share": "17%"
-  },
-  {
-   "hex": "#4A6875",
-   "share": "12%"
-  },
-  {
-   "hex": "#88C0D7",
-   "share": "11%"
-  },
-  {
-   "hex": "#314953",
-   "share": "11%"
-  },
-  {
-   "hex": "#53A3D1",
-   "share": "11%"
-  },
-  {
-   "hex": "#89998D",
-   "share": "11%"
-  },
-  {
-   "hex": "#192B30",
-   "share": "11%"
-  },
-  {
-   "hex": "#4C83A4",
-   "share": "10%"
-  },
-  {
-   "hex": "#C5D7D6",
-   "share": "7%"
-  }
- ],
- "motion": "Movement is mostly passive, carried by currents and turbulence, and some cells glide along surfaces, so motion in an interface can be a slow drift with soft glides along a line.",
- "fits": [
-  "science and education tools",
-  "texture and pattern libraries",
-  "water and environment dashboards"
- ],
- "careful": "Dense overlapping shapes on black look busy and are hard to read, so show one or two shapes at a time with clear space and keep text off the pattern.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg",
-  "author": "Prof. Gordon T. Taylor, Stony Brook University",
-  "licence": "Public domain"
- },
- "wikipedia": "Diatom"
+"name":"Diatom",
+"kind":"alga",
+"habitat":"Underwater",
+"line":"A single cell in a glass shell of pores, ribs and spines, found alone or in ribbons and fans, shows pattern, symmetry and repeated units.",
+"structures":[{"part":"a silica shell with pores, ribs and spines","holds":"A fine pattern repeated across a surface, built from small marks.","use":"A ribbed texture on a data bar, a pattern background that marks a section, a row of ticks around a dial."},{"part":"colonies as ribbons, fans, zigzags or stars","holds":"Single units chained into a larger shape, with the link pattern set by type.","use":"A breadcrumb chain, a step ribbon that shows progress, a zigzag timeline of linked cards."},{"part":"a population that doubles about every 24 hours","holds":"A count that grows by doubling over a fixed period.","use":"A growth chart with a doubling curve, a referral tracker where each user brings two more, a savings projection with compound steps."}],
+"look":"Pale blue-white glass shapes with thin bright edges and amber patches on a deep black ground, lit as if from behind.",
+"colours":["#0E1018 17%","#4A6875 12%","#88C0D7 11%","#314953 11%","#53A3D1 11%","#89998D 11%","#192B30 11%","#4C83A4 10%","#C5D7D6 7%"],
+"motion":"Movement is mostly passive, carried by currents and turbulence, and some cells glide along surfaces, so motion in an interface can be a slow drift with soft glides along a line.",
+"fits":["science and education tools","texture and pattern libraries","water and environment dashboards"],
+"careful":"Dense overlapping shapes on black look busy and are hard to read, so show one or two shapes at a time with clear space and keep text off the pattern.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg","author":"Prof. Gordon T. Taylor, Stony Brook University","licence":"Public domain"},
+"wikipedia":"Diatom"
 }

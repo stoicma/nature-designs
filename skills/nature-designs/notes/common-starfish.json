@@ -1,75 +1,14 @@
 {
- "name": "Common starfish",
- "kind": "animal",
- "habitat": "Underwater",
- "line": "Five arms around one centre, tube feet below and a sense of smell teach radial layouts and a body that reaches out from a hub.",
- "structures": [
-  {
-   "part": "five arms around a central disc",
-   "holds": "A fixed set of branches of equal rank around one hub.",
-   "use": "A home screen with five tiles around a main action, a radial menu, a profile hub with five linked areas."
-  },
-  {
-   "part": "a fold of stomach pushed through a 1 mm gap",
-   "holds": "A large thing that opens out from a very small entry point.",
-   "use": "A card that grows from a small preview, a one-line form that unfolds more fields, a preview that opens into a full panel."
-  },
-  {
-   "part": "larvae that drift for 87 days before settling",
-   "holds": "A life cycle in stages, from eggs to drifting larva to a settled juvenile to an adult.",
-   "use": "An onboarding path from signup to settled user, a subscription life cycle, a seasonal content calendar."
-  }
- ],
- "look": "An orange body with paler cream arm tips and rows of cream spines, set against a flat black background in even bright light.",
- "colours": [
-  {
-   "hex": "#000000",
-   "share": "78%"
-  },
-  {
-   "hex": "#CF8C5C",
-   "share": "5%"
-  },
-  {
-   "hex": "#E0A476",
-   "share": "4%"
-  },
-  {
-   "hex": "#B77647",
-   "share": "4%"
-  },
-  {
-   "hex": "#A75625",
-   "share": "3%"
-  },
-  {
-   "hex": "#F0C292",
-   "share": "3%"
-  },
-  {
-   "hex": "#893512",
-   "share": "2%"
-  },
-  {
-   "hex": "#392921",
-   "share": "1%"
-  },
-  {
-   "hex": "#6C5542",
-   "share": "1%"
-  }
- ],
- "motion": "It detects the smell of prey and crawls towards it on its tube feet, so motion in an interface can be slow and directed towards a target, with no jumps.",
- "fits": [
-  "navigation hubs",
-  "marine and aquarium sites",
-  "onboarding flows"
- ],
- "careful": "A five-point star reads as a rating or favourite button, so keep the arms thick and uneven and use the shape for layout only.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg",
-  "author": "Hans Hillewaert",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Common starfish"
+"name":"Common starfish",
+"kind":"animal",
+"habitat":"Underwater",
+"line":"Five arms around one centre, tube feet below and a sense of smell teach radial layouts and a body that reaches out from a hub.",
+"structures":[{"part":"five arms around a central disc","holds":"A fixed set of branches of equal rank around one hub.","use":"A home screen with five tiles around a main action, a radial menu, a profile hub with five linked areas."},{"part":"a fold of stomach pushed through a 1 mm gap","holds":"A large thing that opens out from a very small entry point.","use":"A card that grows from a small preview, a one-line form that unfolds more fields, a preview that opens into a full panel."},{"part":"larvae that drift for 87 days before settling","holds":"A life cycle in stages, from eggs to drifting larva to a settled juvenile to an adult.","use":"An onboarding path from signup to settled user, a subscription life cycle, a seasonal content calendar."}],
+"look":"An orange body with paler cream arm tips and rows of cream spines, set against a flat black background in even bright light.",
+"colours":["#000000 78%","#CF8C5C 5%","#E0A476 4%","#B77647 4%","#A75625 3%","#F0C292 3%","#893512 2%","#392921 1%","#6C5542 1%"],
+"motion":"It detects the smell of prey and crawls towards it on its tube feet, so motion in an interface can be slow and directed towards a target, with no jumps.",
+"fits":["navigation hubs","marine and aquarium sites","onboarding flows"],
+"careful":"A five-point star reads as a rating or favourite button, so keep the arms thick and uneven and use the shape for layout only.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg","author":"Hans Hillewaert","licence":"CC BY-SA 4.0"},
+"wikipedia":"Common starfish"
 }

@@ -1,75 +1,14 @@
 {
- "name": "Bird's nest fungus",
- "kind": "fungus",
- "habitat": "Forest",
- "line": "A tiny cup of egg-like bodies that rain splashes out gives a design a container, a trigger and a sealed state that opens.",
- "structures": [
-  {
-   "part": "tiny eggs held in a cup",
-   "holds": "A few equal items held in one container.",
-   "use": "A set of saved items in a cup, a wallet of cards, a bucket of tags."
-  },
-  {
-   "part": "raindrops that splash the eggs out",
-   "holds": "An event that sends items outward.",
-   "use": "A tap that scatters items to a map, a share button that sends out copies, a drop that fires a notification."
-  },
-  {
-   "part": "a lid over the cup when young",
-   "holds": "A sealed state that opens later.",
-   "use": "A locked card that opens on a date, a gift to open later, a sealed time capsule."
-  }
- ],
- "look": "Brown-grey fluted cups with pale grey eggs on bright green moss with a few gold pine needles, in bright diffuse light.",
- "colours": [
-  {
-   "hex": "#0F0C02",
-   "share": "21%"
-  },
-  {
-   "hex": "#3E350E",
-   "share": "17%"
-  },
-  {
-   "hex": "#252106",
-   "share": "15%"
-  },
-  {
-   "hex": "#464E0B",
-   "share": "12%"
-  },
-  {
-   "hex": "#5F6B16",
-   "share": "10%"
-  },
-  {
-   "hex": "#734F28",
-   "share": "8%"
-  },
-  {
-   "hex": "#A27C4E",
-   "share": "7%"
-  },
-  {
-   "hex": "#D0B476",
-   "share": "5%"
-  },
-  {
-   "hex": "#849029",
-   "share": "5%"
-  }
- ],
- "motion": "Falling drops dislodge the eggs and eject them, so motion is a sharp pop out after a trigger, then stillness.",
- "fits": [
-  "storage and collection apps",
-  "time capsule and gift tools",
-  "weather and rain apps"
- ],
- "careful": "The cup is under a centimetre wide, so at normal size the detail is lost and the eggs can read as pebbles.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:2012-10-22_Cyathus_striatus_(Huds.)_Willd_274333.jpg",
-  "author": "John Roper (madjack74), Mushroom Observer",
-  "licence": "CC BY-SA 3.0"
- },
- "wikipedia": "Cyathus striatus"
+"name":"Bird's nest fungus",
+"kind":"fungus",
+"habitat":"Forest",
+"line":"A tiny cup of egg-like bodies that rain splashes out gives a design a container, a trigger and a sealed state that opens.",
+"structures":[{"part":"tiny eggs held in a cup","holds":"A few equal items held in one container.","use":"A set of saved items in a cup, a wallet of cards, a bucket of tags."},{"part":"raindrops that splash the eggs out","holds":"An event that sends items outward.","use":"A tap that scatters items to a map, a share button that sends out copies, a drop that fires a notification."},{"part":"a lid over the cup when young","holds":"A sealed state that opens later.","use":"A locked card that opens on a date, a gift to open later, a sealed time capsule."}],
+"look":"Brown-grey fluted cups with pale grey eggs on bright green moss with a few gold pine needles, in bright diffuse light.",
+"colours":["#0F0C02 21%","#3E350E 17%","#252106 15%","#464E0B 12%","#5F6B16 10%","#734F28 8%","#A27C4E 7%","#D0B476 5%","#849029 5%"],
+"motion":"Falling drops dislodge the eggs and eject them, so motion is a sharp pop out after a trigger, then stillness.",
+"fits":["storage and collection apps","time capsule and gift tools","weather and rain apps"],
+"careful":"The cup is under a centimetre wide, so at normal size the detail is lost and the eggs can read as pebbles.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:2012-10-22_Cyathus_striatus_(Huds.)_Willd_274333.jpg","author":"John Roper (madjack74), Mushroom Observer","licence":"CC BY-SA 3.0"},
+"wikipedia":"Cyathus striatus"
 }

@@ -1,79 +1,14 @@
 {
- "name": "Golden eagle",
- "kind": "animal",
- "habitat": "Mountains",
- "line": "A wide wing, a large territory and a nest on a cliff give a design a high view with one clear target in it.",
- "structures": [
-  {
-   "part": "a home range up to 200 km2",
-   "holds": "One large area with a single point at its centre.",
-   "use": "A map with a home pin and a radius, a delivery zone, a coverage area for a service."
-  },
-  {
-   "part": "a nest on a high cliff",
-   "holds": "A fixed base that the bird returns to year after year.",
-   "use": "A home screen as a base you return to, a saved place list, a pinned item that stays at the top."
-  },
-  {
-   "part": "feathers fanned along the wing",
-   "holds": "A row of equal long items spread in an even fan.",
-   "use": "A week of seven days as feather bars, a gauge of segments, a timeline of steps in a campaign."
-  }
- ],
- "look": "Dark brown and golden-tan plumage with pale patches against a deep blue sky streaked with white cloud, in clean bright light.",
- "colours": [
-  {
-   "hex": "#92B3E4",
-   "share": "38%"
-  },
-  {
-   "hex": "#81A2D6",
-   "share": "15%"
-  },
-  {
-   "hex": "#AEC6E8",
-   "share": "10%"
-  },
-  {
-   "hex": "#D2DDED",
-   "share": "7%"
-  },
-  {
-   "hex": "#6986B8",
-   "share": "7%"
-  },
-  {
-   "hex": "#6B5E59",
-   "share": "6%"
-  },
-  {
-   "hex": "#887A74",
-   "share": "6%"
-  },
-  {
-   "hex": "#4D4543",
-   "share": "5%"
-  },
-  {
-   "hex": "#AA9D93",
-   "share": "4%"
-  },
-  {
-   "hex": "#292628",
-   "share": "3%"
-  }
- ],
- "motion": "It hunts with agility and speed, so motion can glide long and then close in fast on one target with a sharp, decisive ease.",
- "fits": [
-  "map and travel apps",
-  "logistics and delivery tools",
-  "outdoor and aviation brands"
- ],
- "careful": "Talons and a hunter's gaze can feel predatory, which hurts a friendly or caring product, so use the wing shape and not the head.",
- "photo": {
-  "page": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
-  "author": "Giles Laurent",
-  "licence": "CC BY-SA 4.0"
- },
- "wikipedia": "Golden eagle"
+"name":"Golden eagle",
+"kind":"animal",
+"habitat":"Mountains",
+"line":"A wide wing, a large territory and a nest on a cliff give a design a high view with one clear target in it.",
+"structures":[{"part":"a home range up to 200 km2","holds":"One large area with a single point at its centre.","use":"A map with a home pin and a radius, a delivery zone, a coverage area for a service."},{"part":"a nest on a high cliff","holds":"A fixed base that the bird returns to year after year.","use":"A home screen as a base you return to, a saved place list, a pinned item that stays at the top."},{"part":"feathers fanned along the wing","holds":"A row of equal long items spread in an even fan.","use":"A week of seven days as feather bars, a gauge of segments, a timeline of steps in a campaign."}],
+"look":"Dark brown and golden-tan plumage with pale patches against a deep blue sky streaked with white cloud, in clean bright light.",
+"colours":["#92B3E4 38%","#81A2D6 15%","#AEC6E8 10%","#D2DDED 7%","#6986B8 7%","#6B5E59 6%","#887A74 6%","#4D4543 5%","#AA9D93 4%","#292628 3%"],
+"motion":"It hunts with agility and speed, so motion can glide long and then close in fast on one target with a sharp, decisive ease.",
+"fits":["map and travel apps","logistics and delivery tools","outdoor and aviation brands"],
+"careful":"Talons and a hunter's gaze can feel predatory, which hurts a friendly or caring product, so use the wing shape and not the head.",
+"photo":{"page":"https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg","author":"Giles Laurent","licence":"CC BY-SA 4.0"},
+"wikipedia":"Golden eagle"
 }
