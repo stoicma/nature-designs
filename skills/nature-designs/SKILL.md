@@ -70,6 +70,8 @@ Write each sheet on its own, without the other sheets in view. If you can start 
 
 Before you build, show the person each direction: the subject, a link to its photo page with the author and the licence, the three feeling words, the one idea, and the colours. Let them choose, or build all three as separate pages when they asked for options.
 
+Write this in your reply, not only in your own notes. It also holds when the person tells you to pick yourself: your final reply then lists all three directions, says which one you built and why, and only then describes the page.
+
 Do not mix two sheets into one page: one subject always wins, and the mix reads as neither. Taking one idea from a second direction into the chosen one is fine when the person asks for it.
 
 ## Step 7. Build from a sheet
