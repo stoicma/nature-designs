@@ -1,7 +1,7 @@
 {
   "name": "nature-designs",
   "displayName": "Nature Designs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Your AI-made app looks generic? Get three design directions of its own, each taken from a natural subject whose structure fits your content. Every direction has a layout idea, colours from a real photo and one signature motion. Claude builds the one you pick.",
   "author": { "name": "Marko Stokić", "url": "https://stokic.ai" },
   "homepage": "https://stokic.ai/nature",

@@ -4,13 +4,13 @@ Your app works, but it looks like every other AI-made app. This skill gives it a
 
 A language model needs a starting point, or it falls back to the average design. Nature is full of layouts that already work: comb cells pack many equal items, a river delta splits one thing into many, rock layers keep time in order. The skill reads the real content of your screen, finds natural subjects with the same structure, and turns each one into a direction you can build from.
 
-| Honeybee | Canyon | Daisy |
-|---|---|---|
-| ![A honeybee on a flower](assets/honeybee.jpg) | ![A canyon with a river](assets/canyon.jpg) | ![A daisy](assets/daisy.jpg) |
-| ![A workout tracker with its sets in comb cells](assets/honeybee-screen.jpg) | ![A health app with the week as seven ledges of rock](assets/canyon-screen.jpg) | ![A health app with the week as seven rays around a disc](assets/daisy-screen.jpg) |
-| The sets of a workout sit in comb cells. | A week of health scores is seven ledges of rock. | The same week is seven rays around a disc. |
+Three examples:
 
-The two health screens hold the same content. Only the subject changed.
+- **Honeybee:** the sets of a workout sit in comb cells.
+- **Canyon:** a week of health scores is seven ledges of rock.
+- **Daisy:** the same week is seven rays around a disc.
+
+The two health screens hold the same content. Only the subject changed. See examples with pictures at https://stokic.ai/nature.
 
 ## What to ask
 
@@ -65,11 +65,5 @@ Questions and problems: [open an issue](https://github.com/stoicma/nature-design
 The skill is under the [MIT licence](LICENSE). The photos are not. Each has its own licence.
 
 The colours in the notes were measured from photos on Wikimedia Commons. Each note names the photo page, the author and the licence. The notes were written from Wikipedia articles and the photos.
-
-The three photos on this page are cropped and made smaller, and stay under their original licences:
-
-- [Honeybee](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg) by Andreas Trepte, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
-- [Canyon](https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg) by Lennart Sikkema, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-- [Daisy](https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg) by Stefan.lefnaer, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Made by [Marko Stokić](https://stokic.ai).
